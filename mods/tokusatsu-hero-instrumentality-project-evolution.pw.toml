@@ -1,0 +1,13 @@
+name = "Tokusatsu Hero Instrumentality Project Evolution 1.3.5"
+filename = "Tokusatsu Hero Instrumentality Project-Evolution-1.3.5-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vaTubpre/versions/U3xpF6Tp/Tokusatsu%20Hero%20Instrumentality%20Project-Evolution-1.3.5-all.jar"
+hash-format = "sha512"
+hash = "a35ec9094411d2a3090b331edf4a1188d183b32727df297d944d8826afa8b685a8b51f36661233462c078d7fd93f074efa9d69cc39b946c260f14e4d580b12cd"
+
+[update]
+[update.modrinth]
+mod-id = "vaTubpre"
+version = "U3xpF6Tp"

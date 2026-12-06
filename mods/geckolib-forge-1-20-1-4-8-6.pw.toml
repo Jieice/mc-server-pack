@@ -1,0 +1,13 @@
+name = "Forge 1.20.1"
+filename = "geckolib-forge-1.20.1-4.8.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+hash-format = "sha512"
+hash = "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e"
+
+[update]
+[update.modrinth]
+mod-id = "8BmcQJ2H"
+version = "l8N3pwg6"

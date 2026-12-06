@@ -1,0 +1,13 @@
+name = "[Forge 1.20.1] Faewulf's Lib v1.4.0"
+filename = "faewulf_lib-forge-1.20.1-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/q4N9H96q/versions/ocmSZ2t8/faewulf_lib-forge-1.20.1-1.4.0.jar"
+hash-format = "sha512"
+hash = "b93cc669fefcae09acae0997c3758d08115ed698838810374f3e9f44e50cc45e46d02677ec465dee293f9f24918d3c1d4e5e318b43fee3cd0b4745f4d5197f5e"
+
+[update]
+[update.modrinth]
+mod-id = "q4N9H96q"
+version = "ocmSZ2t8"

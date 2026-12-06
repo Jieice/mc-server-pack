@@ -1,0 +1,13 @@
+name = "1.20.1-Arclight-ServerPack"
+author = "Jieice"
+version = "2026-12-06-1718"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fd49682771d0b12c09276abeb3e67c323e30fe2e374f51e18652eac4ad9b2db7"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"

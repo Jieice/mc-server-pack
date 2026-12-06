@@ -1,0 +1,13 @@
+name = "[FORGE][1.20.1] Ultimate Car Mod 1.20.1-1.0.42"
+filename = "car-forge-1.20.1-1.0.42.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DCPUF5Rv/versions/ImfnHW7F/car-forge-1.20.1-1.0.42.jar"
+hash-format = "sha512"
+hash = "4bb1939fcabc23c3139b0dc34997d587920aceab3640eaf368f7fd00721d69dcfb286578969078fffba498cf38b7d592196eb705d2bcc3953ddadb103993e169"
+
+[update]
+[update.modrinth]
+mod-id = "DCPUF5Rv"
+version = "ImfnHW7F"
