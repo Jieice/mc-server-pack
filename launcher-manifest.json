@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "packName": "星穹方块 · Arclight 1.20.1",
-  "packSubtitle": "原版建筑主世界 × 模组冒险世界 × 插件小游戏",
-  "packVersion": "2026-12-07-0157",
+  "packSubtitle": "建筑主世界 × 模组冒险 × 僵尸猎场与休闲俱乐部",
+  "packVersion": "2026-12-07-club-1",
   "mcVersion": "1.20.1",
   "forgeVersion": "47.4.28",
   "versionId": "服务器",
   "serverHost": "play.simpfun.cn",
   "serverPort": 18027,
-  "announcement": "欢迎来到 Arclight 1.20.1 联机服！\n• 双世界体验：原版建筑主世界（不刷模组怪）+ 模组冒险世界（时钟菜单一键传送）\n• 核心玩法：机械动力 / 航空学飞船 / 卓越前线枪械 / Alex生物 / 假面骑士&奥特曼 / 麻将 / 开车 / 跳舞 / 搬东西 / 骑队友\n• 特色小游戏：CF僵尸猎场（倒地救援+复活币）、打网球、连锁挖矿、正盗版皮肤（/skin set <正版ID>）\n• 光影提示：已自动内置 9 款精选光影，进游戏按 K 或在视频设置里一键切换。",
+  "announcement": "星穹方块 · 玩法体验版\n• 时钟菜单：主世界 / 模组世界 / 独立猎场与休闲游戏入口\n• 僵尸猎场：三个厂区、十二波、倒地救援、Boss预警冲击\n• 休闲：1V1网球、双人九球、斗地主、21点、麻将入口\n• 首次开放需服主重启服务器并设置场地；斗地主3人，21点2人\n• 新增专属菜单图标；进服时接受服务器资源包即可使用\n• 更新资源会自动同步 Mod、材质包、光影；启动器 v1.4.0 请使用群内新版",
   "managedDirs": [
     "mods",
     "shaderpacks",
@@ -496,6 +496,28 @@
         "https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/options.txt",
         "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/options.txt"
       ]
+    },
+    {
+      "path": "resourcepacks/StarCube-Menu-1.0.zip",
+      "category": "resourcepacks",
+      "name": "星穹方块菜单美术 1.0",
+      "size": 1878561,
+      "sha256": "af4fee99521b13f46f48815d3806b5c75a9bdc3c9fff6b9edd73639badb42662",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip"
+      ]
     }
-  ]
+  ],
+  "javaRuntime": {
+    "sha256": "739d8f2fd286dc2736d55cc8c9260980baefd275ad48cda242335bb0f08e0795",
+    "size": 43874958,
+    "urls": [
+      "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/739d8f2f-java17-windows-x64.zip",
+      "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/739d8f2f-java17-windows-x64.zip",
+      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/739d8f2f-java17-windows-x64.zip"
+    ]
+  }
 }

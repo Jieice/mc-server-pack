@@ -18,6 +18,7 @@ import { execFileSync } from 'child_process';
 const REPO_DIR = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 const DEFAULT_VER_DIR = 'D:/Game/MC/.minecraft/versions/服务器';
 const FORGE_RT_ZIP = 'C:/Users/Jieic/WorkBuddy/2026-12-06-19-52-20/forge-1.20.1-47.4.28-runtime.zip';
+const JAVA_RT_ZIP = path.resolve(REPO_DIR, '../mc-instance-sync/deploy/StarCubeSync/runtime/java17-windows-x64.zip');
 const GH_EXE = 'C:/Program Files/GitHub CLI/gh.exe';
 const GH_REPO = 'Jieice/mc-server-pack';
 const RELEASE_TAG = 'pack-assets';
@@ -284,6 +285,15 @@ async function main() {
     };
   }
 
+  const javaSha256 = hashFile(JAVA_RT_ZIP, 'sha256');
+  const javaAsset = safeAssetName(javaSha256, 'java17-windows-x64.zip');
+  uploadReleaseAsset(JAVA_RT_ZIP, javaAsset, existingAssets);
+  const javaRuntime = {
+    sha256: javaSha256,
+    size: fs.statSync(JAVA_RT_ZIP).size,
+    urls: releaseUrls(javaAsset)
+  };
+
   // Write Packwiz index.toml & pack.toml
   indexEntries.sort((a, b) => a.file.localeCompare(b.file));
   const indexLines = ['hash-format = "sha256"', ''];
@@ -347,6 +357,7 @@ async function main() {
     announcement: prevAnnounce,
     managedDirs: ['mods', 'shaderpacks', 'resourcepacks'],
     forgeRuntime,
+    javaRuntime,
     files: manifestFiles
   };
 
