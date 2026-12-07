@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-stable-1",
+  "packVersion": "2026-12-07-fabric-stable-2",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -15,7 +15,7 @@
     "shaderpacks",
     "resourcepacks"
   ],
-  "announcement": "正式服已升级至 Fabric 1.21.1。请退出游戏，在现有 v1.7.0 启动器内更新资源；启动器会安装 Java 21 与 Fabric 核心，并自动清理旧 Forge 模组，无需重新下载 EXE。枪械、军车军机保留卓越前线，建筑保留方块小镇，料理保留森罗厨房与酒馆，动物保留 Naturalist，保留东方女仆。模组世界使用 FreeTerraForged 宏伟大世界地形；棋牌、球类与猎场继续由插件提供。",
+  "announcement": "本次加入真正的卡片菜单、猎场信息面板及方块小镇配套材质。请退出游戏，在现有启动器更新资源后进入；不需要重新下载 EXE。服务器同步修复自动装备、补给重开、球类背包保护和模组世界陆地出生点。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -893,6 +893,19 @@
         "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-1.0.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 猎场信息 / 方块小镇资源修复",
+      "size": 10789481,
+      "sha256": "a584587348e66bf1bd584a71117262625bf350f6f8b0fd373f726bf10e045e79",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a584587348e6-starcube-menu-client-1.0.0.jar",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a584587348e6-starcube-menu-client-1.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a584587348e6-starcube-menu-client-1.0.0.jar"
       ]
     }
   ],
