@@ -1,12 +1,12 @@
 name = "1.20.1-Arclight-ServerPack"
 author = "Jieice"
-version = "2026-12-07-0157"
+version = "2026-12-07-club-2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fe00dce46c277cc0d10f20fa03a93c8c162fe3ac5af5abef6b71e3cf01e09265"
+hash = "dd27bc073be2ae65e3d4539fab466546441b8686d54e840f6ffcabda665ced98"
 
 [versions]
 forge = "47.4.28"

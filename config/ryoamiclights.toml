@@ -1,0 +1,9 @@
+mode = "fast"
+
+[light_sources]
+entities = true
+self = true
+block_entities = true
+water_sensitive_check = true
+creeper = "simple"
+tnt = "off"

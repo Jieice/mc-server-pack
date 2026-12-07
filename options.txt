@@ -63,8 +63,8 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources"]
-incompatibleResourcePacks:["file/Stay True 1.21.5.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/DetailedAnimationsXJustExpressions - 1.21.10 - 1.21.11 v15.zip"]
+resourcePacks:["vanilla","mod_resources","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/DetailedAnimationsReworked - V1.15.zip","file/StarCube-Menu-1.0.zip"]
+incompatibleResourcePacks:[]
 lastServer:
 lang:zh_cn
 chatVisibility:0

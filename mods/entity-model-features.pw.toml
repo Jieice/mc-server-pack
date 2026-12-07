@@ -1,0 +1,12 @@
+name = "[EMF] Entity Model Features"
+filename = "entity_model_features-3.3.15-1.20.1-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/brOw5TUQ/entity_model_features-3.3.15-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "f7dfb5f9decb98dec98893d3ed52ebb3478dcca37117f00245fa835add171fd78b7bae8d8097ac377c1e8e5a3d7eadbe9cc4018f0dbd83c03a0dbadc275527f4"
+
+[update.modrinth]
+mod-id = "4I1XuqiY"
+version = "brOw5TUQ"

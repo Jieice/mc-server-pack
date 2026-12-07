@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Arclight 1.20.1",
   "packSubtitle": "建筑主世界 × 模组冒险 × 僵尸猎场与休闲俱乐部",
-  "packVersion": "2026-12-07-club-1",
+  "packVersion": "2026-12-07-club-2",
   "mcVersion": "1.20.1",
   "forgeVersion": "47.4.28",
   "versionId": "服务器",
   "serverHost": "play.simpfun.cn",
   "serverPort": 18027,
-  "announcement": "星穹方块 · 玩法体验版\n• 时钟菜单：主世界 / 模组世界 / 独立猎场与休闲游戏入口\n• 僵尸猎场：三个厂区、十二波、倒地救援、Boss预警冲击\n• 休闲：1V1网球、双人九球、斗地主、21点、麻将入口\n• 首次开放需服主重启服务器并设置场地；斗地主3人，21点2人\n• 新增专属菜单图标；进服时接受服务器资源包即可使用\n• 更新资源会自动同步 Mod、材质包、光影；启动器 v1.4.0 请使用群内新版",
+  "announcement": "星穹方块 · 俱乐部更新\n• 启动器 v1.5.0：单 EXE 自动补环境，复用本机 PCL/HMCL 常见目录中的相同资源\n• 新增 10 个 Forge 1.20.1 优化／外观 Mod，替换兼容版生物动画资源包\n• 主世界死亡不掉落、防爆、防火；RPG／C4等爆炸武器禁用（服务器重启后生效）\n• 修复模组世界入口；首次重启自动建猎场、网球场、九球台与麻将区\n• 旧玩家可在资源包设置启用 DetailedAnimationsReworked；原按键与画面设置保留\n• 斗地主3人，21点／网球／九球2人；游戏关闭后再同步资源",
   "managedDirs": [
     "mods",
     "shaderpacks",
@@ -426,17 +426,6 @@
       ]
     },
     {
-      "path": "resourcepacks/DetailedAnimationsXJustExpressions - 1.21.10 - 1.21.11 v15.zip",
-      "category": "resourcepacks",
-      "name": "Detailed Animations Reworked X Just Expressions Community Fork",
-      "size": 165678,
-      "sha256": "9af2f3f2f57506f4afac5fe7fdce547982395895e2f8c2f4dda0336c496aa06f",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/9pR04wDX/versions/IezkpK5r/DetailedAnimationsXJustExpressions%20-%201.21.10%20-%201.21.11%20v15.zip"
-      ]
-    },
-    {
       "path": "resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
       "category": "resourcepacks",
       "name": "MandalasGUI 1.20.1 - 1.21.10",
@@ -445,32 +434,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/h6zxsNVF/versions/Z2ajDlEE/MandalasGUI%2BDakmode_1.21.6_v2.1.zip"
-      ]
-    },
-    {
-      "path": "resourcepacks/Stay True 1.21.5.zip",
-      "category": "resourcepacks",
-      "name": "Stay True 1.21.5.zip",
-      "size": 2252799,
-      "sha256": "c61397d8e9d1f15e069f718c0bd61c5c347be1f3e18603ea576dccb570302c82",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c61397d8-Stay_True_1.21.5.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c61397d8-Stay_True_1.21.5.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c61397d8-Stay_True_1.21.5.zip"
-      ]
-    },
-    {
-      "path": "resourcepacks/staytrue1.21.11-hotfix.zip",
-      "category": "resourcepacks",
-      "name": "staytrue1.21.11-hotfix.zip",
-      "size": 586456,
-      "sha256": "d7e24ff154dfac3c7699b5866a2afa42cd628f664259b5b5fa3e679f47c6d27a",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d7e24ff1-staytrue1.21.11-hotfix.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d7e24ff1-staytrue1.21.11-hotfix.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d7e24ff1-staytrue1.21.11-hotfix.zip"
       ]
     },
     {
@@ -489,8 +452,8 @@
       "path": "options.txt",
       "category": "config",
       "name": "options.txt",
-      "size": 6885,
-      "sha256": "ec15606a6ad3e81c3694bb6bd48e80da6b9921f21b1cdea1d3aa0f5458e634ac",
+      "size": 6863,
+      "sha256": "3f34739533b32618c43186f57bda02d9cc8b7f4fd941e872708b6eca95e98b77",
       "preserve": true,
       "urls": [
         "https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/options.txt",
@@ -508,6 +471,138 @@
         "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip",
         "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip"
+      ]
+    },
+    {
+      "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "category": "mods",
+      "name": "ImmediatelyFast 1.5.5+1.20.4-forge",
+      "size": 532063,
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar"
+      ]
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+      "category": "mods",
+      "name": "Dynamic FPS 3.11.4",
+      "size": 402345,
+      "sha256": "b0ecdf3a0619208441062ceeebce79256223ac4e341844a09a6859170d671920",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_model_features-3.3.15-1.20.1-forge.jar",
+      "category": "mods",
+      "name": "[EMF] Entity Model Features 3.3.15-forge-1.20.1",
+      "size": 851125,
+      "sha256": "f8dff1cff32c44a9d699ea429b0e48193175341331571da2c3d13ecb9756d9f3",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/4I1XuqiY/versions/brOw5TUQ/entity_model_features-3.3.15-1.20.1-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.8-1.20.1-forge.jar",
+      "category": "mods",
+      "name": "[ETF] Entity Texture Features 7.2.8-forge-1.20.1",
+      "size": 1010541,
+      "sha256": "818871aa5407d5f55a18d0b36e77dad40b5bbce339464ec5995fc326eeba4939",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/BVzZfTc1/versions/8746skVG/entity_texture_features-7.2.8-1.20.1-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/skinlayers3d-forge-1.11.4-mc1.20.1.jar",
+      "category": "mods",
+      "name": "3D Skin Layers 1.11.4",
+      "size": 2096322,
+      "sha256": "df839af815c55fff84136136bc02868d93771f4a7fcbbf9a9f9d0e04c0d29904",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/zV5r3pPn/versions/6NG8MGVh/skinlayers3d-forge-1.11.4-mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/leawind_third_person-v2.2.0-mc1.20-1.20.1-forge.jar",
+      "category": "mods",
+      "name": "Leawind's Third Person 2.2.0",
+      "size": 347536,
+      "sha256": "43876b65c1b79992104a21ce1347a9ee455f23950d81dd448ccf8e218169ac86",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/S3D3QF0M/versions/nCkriW6F/leawind_third_person-v2.2.0-mc1.20-1.20.1-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "category": "mods",
+      "name": "Architectury API 9.2.14+forge",
+      "size": 580602,
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/cloth-config-11.1.136-forge.jar",
+      "category": "mods",
+      "name": "Cloth Config API 11.1.136+forge",
+      "size": 1181413,
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/RyoamicLights-forge-0.2.3+mc1.20.1.jar",
+      "category": "mods",
+      "name": "RyoamicLights 0.2.3+mc1.20.1-forge",
+      "size": 160065,
+      "sha256": "90eb8cda41d1781f8f99f2ddbee0fbe980a8e7864635ff0ba07162c7946b9b96",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/reCfnRvJ/versions/c2Th4NIB/RyoamicLights-forge-0.2.3%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ObsidianUI-forge-0.2.3+mc1.20.1.jar",
+      "category": "mods",
+      "name": "ObsidianUI 0.2.3+mc1.20.1-forge",
+      "size": 212286,
+      "sha256": "1f181e93507dda03e34419d970c90162b6f793d85d5dfcd47c405935dc0889a9",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/E0L8mfJZ/versions/3UXTHiK6/ObsidianUI-forge-0.2.3%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "resourcepacks/DetailedAnimationsReworked - V1.15.zip",
+      "category": "resourcepacks",
+      "name": "Detailed Animations 1.15",
+      "size": 116175,
+      "sha256": "fe4d9523a5bc2f1f3638d8d6b92f14a65c843bd0fd2ccf606cd579d15c26aad8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/9pR04wDX/versions/dFBidLNv/DetailedAnimationsReworked%20-%20V1.15.zip"
+      ]
+    },
+    {
+      "path": "config/ryoamiclights.toml",
+      "category": "config",
+      "name": "动态光源默认设置",
+      "size": 141,
+      "sha256": "096584e6d1f56c092214fbb2b19de24f812abbce811e965628f9bc5430480387",
+      "preserve": true,
+      "urls": [
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/config/ryoamiclights.toml"
       ]
     }
   ],

@@ -241,10 +241,11 @@ async function main() {
   }
 
   // Preserved config files (servers.dat, options.txt)
-  for (const cfgName of ['servers.dat', 'options.txt']) {
+  for (const cfgName of ['servers.dat', 'options.txt', 'config/ryoamiclights.toml']) {
     const src = path.join(verDir, cfgName);
     const dst = path.join(REPO_DIR, cfgName);
     if (fs.existsSync(src)) {
+      fs.mkdirSync(path.dirname(dst), { recursive: true });
       if (cfgName === 'options.txt') {
         // Normalize LF so GitHub/jsDelivr serves exact identical bytes for SHA256 verification
         const norm = fs.readFileSync(src, 'utf8').replace(/\r\n/g, '\n');
@@ -256,7 +257,7 @@ async function main() {
     if (fs.existsSync(dst)) {
       const sha256 = hashFile(dst, 'sha256');
       const size = fs.statSync(dst).size;
-      if (cfgName === 'servers.dat') {
+      if (cfgName !== 'options.txt') {
         indexEntries.push({ file: cfgName, hash: sha256, preserve: true });
       }
       manifestFiles.push({
