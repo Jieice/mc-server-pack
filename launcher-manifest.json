@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Arclight 1.20.1",
   "packSubtitle": "建筑主世界 × 模组冒险 × 僵尸猎场与休闲俱乐部",
-  "packVersion": "2026-12-07-club-2",
+  "packVersion": "2026-12-07-club-3",
   "mcVersion": "1.20.1",
   "forgeVersion": "47.4.28",
   "versionId": "服务器",
   "serverHost": "play.simpfun.cn",
   "serverPort": 18027,
-  "announcement": "星穹方块 · 俱乐部更新\n• 启动器 v1.5.0：单 EXE 自动补环境，复用本机 PCL/HMCL 常见目录中的相同资源\n• 新增 10 个 Forge 1.20.1 优化／外观 Mod，替换兼容版生物动画资源包\n• 主世界死亡不掉落、防爆、防火；RPG／C4等爆炸武器禁用（服务器重启后生效）\n• 修复模组世界入口；首次重启自动建猎场、网球场、九球台与麻将区\n• 旧玩家可在资源包设置启用 DetailedAnimationsReworked；原按键与画面设置保留\n• 斗地主3人，21点／网球／九球2人；游戏关闭后再同步资源",
+  "announcement": "星穹方块 · 星港俱乐部二期\n• 星港大卡片菜单、中文麻将牌与扑克牌\n• 棋牌随处开房：真人匹配、好友房、规则投票；麻将人机练习单独选择\n• 三片网球场、三张九球台；猎场扩大为三个工业区域，支持六人\n• 修正枪械换弹/热成像与光影重载/开关的按键冲突\n• 保留完整日麻Mod，新增中文休闲麻将插件\n• 继续使用启动器v1.5.0，不需重新下载EXE；关闭游戏后点更新\n• 服务端新代码和场地需服主面板重启后生效",
   "managedDirs": [
     "mods",
     "shaderpacks",
@@ -452,8 +452,8 @@
       "path": "options.txt",
       "category": "config",
       "name": "options.txt",
-      "size": 6863,
-      "sha256": "3f34739533b32618c43186f57bda02d9cc8b7f4fd941e872708b6eca95e98b77",
+      "size": 6875,
+      "sha256": "f4cba451e84474a7bd5712a7918f8cdfa82af8378380ca0b97be0303a9b9bbf4",
       "preserve": true,
       "urls": [
         "https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/options.txt",
@@ -463,15 +463,16 @@
     {
       "path": "resourcepacks/StarCube-Menu-1.0.zip",
       "category": "resourcepacks",
-      "name": "星穹方块菜单美术 1.0",
-      "size": 1878561,
-      "sha256": "af4fee99521b13f46f48815d3806b5c75a9bdc3c9fff6b9edd73639badb42662",
+      "name": "星穹方块 · 星港菜单与中文牌面 2.0",
+      "size": 2618633,
+      "sha256": "1e80059ff2893edf657ebe20d058c4a33a27e07a904ce70fe7d26de0ffa8fc73",
       "preserve": false,
       "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/af4fee99-StarCube-Menu-1.0.zip"
-      ]
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1e80059f-StarCube-Menu-1.0.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1e80059f-StarCube-Menu-1.0.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1e80059f-StarCube-Menu-1.0.zip"
+      ],
+      "sha1": "e657bff2937c5b4fb6b67f5f6c9b3c3d1a64cd91"
     },
     {
       "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
@@ -603,6 +604,20 @@
       "preserve": true,
       "urls": [
         "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/config/ryoamiclights.toml"
+      ]
+    },
+    {
+      "path": "mods/StarCube-Client-1.0.0.jar",
+      "category": "mods",
+      "name": "星穹方块客户端按键修正 1.0.0",
+      "preserve": false,
+      "sha256": "de952e7578c49d5ded9bcfebd3b01f7b92273b1b6827dd1b20e6633684b692bc",
+      "sha1": "bd2b4f1bf25c24f22cbcce7cb7c4b5bdf4b7e974",
+      "size": 3165,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/de952e75-StarCube-Client-1.0.0.jar",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/de952e75-StarCube-Client-1.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/de952e75-StarCube-Client-1.0.0.jar"
       ]
     }
   ],
