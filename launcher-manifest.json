@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Arclight 1.20.1",
   "packSubtitle": "原版建筑主世界 × 模组冒险世界 × 插件小游戏",
-  "packVersion": "2026-12-07-0118",
+  "packVersion": "2026-12-07-0157",
   "mcVersion": "1.20.1",
   "forgeVersion": "47.4.28",
   "versionId": "服务器",
@@ -179,14 +179,14 @@
       ]
     },
     {
-      "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "path": "mods/geckolib-forge-1.20.1-4.7.4.jar",
       "category": "mods",
       "name": "Forge 1.20.1",
-      "size": 1045192,
-      "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+      "size": 1013210,
+      "sha256": "6ccdc4001520a098f0af16cebcabc2edde655a64ca39f7acd1e4c90e31bc5164",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/DGATwRuj/geckolib-forge-1.20.1-4.7.4.jar"
       ]
     },
     {

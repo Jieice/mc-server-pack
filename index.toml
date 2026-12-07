@@ -61,8 +61,8 @@ hash = "a11c94da27a6c4941e323c959e82479c0b7a125415f4c324b6c2e110cc91c056"
 metafile = true
 
 [[files]]
-file = "mods/geckolib-forge-1-20-1-4-8-6.pw.toml"
-hash = "2be8c1b5a7561a8791c1540243d2e1f836c9699b809bde552aa05300a21d618f"
+file = "mods/geckolib-forge-1-20-1-4-7-4.pw.toml"
+hash = "a1f7151b29cffaff9f7a7a663c2ac4c49258321fa7af0c81b9ed3f447f503421"
 metafile = true
 
 [[files]]
