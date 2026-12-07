@@ -20,10 +20,10 @@
 
 - **国内加速（jsDelivr CDN，推荐）**：
   ```
-  java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -s client https://cdn.jsdelivr.net/gh/<你的GitHub用户名>/<仓库名>@main/pack.toml
+  java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -s client https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/pack.toml
   ```
 - **GitHub 直连（备选）**：
   ```
-  java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -s client https://raw.githubusercontent.com/<你的GitHub用户名>/<仓库名>/main/pack.toml
+  java -jar packwiz-installer-bootstrap.jar --bootstrap-no-update -s client https://raw.githubusercontent.com/Jieice/mc-server-pack/main/pack.toml
   ```
   （注：去掉 `-g` 会弹出中文进度窗口，加 `-g` 为无界面静默同步）
