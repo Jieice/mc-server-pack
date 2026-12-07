@@ -1,13 +1,13 @@
 {
-  "version": "1.7.0",
-  "notes": "增加启动器内更新：先更新启动器并自动重开，再同步游戏资源；保留游戏目录与登录设置。",
-  "sha256": "f3b557b638593cfefa2f19249cd13da59eeb209be07a115e0442d5ba7c1c20b8",
-  "size": 10622976,
+  "version": "1.7.4",
+  "notes": "修复旧启动器没有安装记录时残留旧版官方菜单组件的问题：仅按发布清单中的路径与哈希清理旧官方文件，保留玩家自加和修改的资源。保留资源重置备份功能。",
+  "sha256": "d50e4ac92469a4550dc5abd52473bd7abc0d6428d1482cc12c3156b12764168d",
+  "size": 10640896,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-Fabric-Preview-1.7.0-f3b557b63859.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-Fabric-Preview-1.7.0-f3b557b63859.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-Fabric-Preview-1.7.0-f3b557b63859.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-Fabric-Preview-1.7.4-d50e4ac92469.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-Fabric-Preview-1.7.4-d50e4ac92469.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-Fabric-Preview-1.7.4-d50e4ac92469.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-preview.json",
-  "resourceSource": "GitHub-Fabric体验包"
+  "resourceSource": "Fabric体验版"
 }

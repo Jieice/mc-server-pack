@@ -1084,5 +1084,31 @@
       "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip",
       "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip"
     ]
-  }
+  },
+  "retiredFiles": [
+    {
+      "path": "mods/starcube-menu-client-1.2.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 猎场六款枪械涂装与六款刀外观",
+      "size": 10805765,
+      "sha256": "df9b98972e6a41e90f0b2bb412962a45742d22230731da749dea54ed26ab562c",
+      "preserve": false
+    },
+    {
+      "path": "mods/starcube-menu-client-1.1.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 紧凑猎场信息 / 自选材质 / 换弹键修复",
+      "size": 10803137,
+      "sha256": "590a50d28251287f4b87f4752bd926609b2a60da288fcdd14eab39b8a99bf68d",
+      "preserve": false
+    },
+    {
+      "path": "mods/starcube-menu-client-1.0.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 猎场信息 / 方块小镇资源修复",
+      "size": 10789481,
+      "sha256": "a584587348e66bf1bd584a71117262625bf350f6f8b0fd373f726bf10e045e79",
+      "preserve": false
+    }
+  ]
 }

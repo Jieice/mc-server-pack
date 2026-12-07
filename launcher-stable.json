@@ -1,12 +1,12 @@
 {
-  "version": "1.7.3",
-  "notes": "更新保留玩家自加的 Mod、光影和资源包，只维护服务器包自带文件。设置新增“重置游戏资源”：先备份现有资源和配置，再恢复默认包；存档、截图、皮肤与登录账号保留。",
-  "sha256": "e93531f1a4a7502aed6c244c70cc3d36f29578535645d626dd285038807f557b",
-  "size": 10639872,
+  "version": "1.7.4",
+  "notes": "修复旧启动器没有安装记录时残留旧版官方菜单组件的问题：仅按发布清单中的路径与哈希清理旧官方文件，保留玩家自加和修改的资源。保留资源重置备份功能。",
+  "sha256": "227a6f4cd4296ec515783496bee4f551f6acbfde86b50b6c0775fd0b960cdca1",
+  "size": 10640896,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.3-e93531f1a4a7.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.3-e93531f1a4a7.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.3-e93531f1a4a7.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.4-227a6f4cd429.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.4-227a6f4cd429.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.4-227a6f4cd429.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "GitHub"
