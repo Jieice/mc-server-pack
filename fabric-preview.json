@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1 体验包",
-  "packSubtitle": "卓越前线移植 × 生物探索 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-preview-1",
+  "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
+  "packVersion": "2026-12-07-fabric-preview-2",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -15,7 +15,7 @@
     "shaderpacks",
     "resourcepacks"
   ],
-  "announcement": "Fabric 1.21.1 独立体验包。正式服当前仍为 Forge；请先体验确认后再迁移。",
+  "announcement": "Fabric 1.21.1 独立体验包：加入方块闲境适配的建筑、料理、生物、摄影、飞机、仓储和自定义大世界预设；保留东方女仆，不含YSM。单人新建世界需选择FreeTerraForged自定义预设xingqiong-large-world；正式服仍为Forge。请退出游戏后从启动器更新资源。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -200,6 +200,490 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/yuushya-1.21.0-fabric-2.2.3.jar",
+      "category": "mods",
+      "name": "Yuushya Townscape 2.2.3",
+      "size": 23385785,
+      "sha256": "481524ec91a6cb77d7995ea87017c6669a2ba781c8f7849630517a94fa6c8a07",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/lfVtagkm/versions/J5eH5hyi/yuushya-1.21.0-fabric-2.2.3.jar"
+      ]
+    },
+    {
+      "path": "mods/yuushya-modelling-1.21.0-fabric-2.2.0.jar",
+      "category": "mods",
+      "name": "Yuushya Modelling 2.2.0",
+      "size": 377703,
+      "sha256": "5fc50a855011e7f0884ee47abe8175763f8fe7eb021e4b16e3f87f0798c26507",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/RxVV6ldg/versions/tjRQ2XTt/yuushya-modelling-1.21.0-fabric-2.2.0.jar"
+      ]
+    },
+    {
+      "path": "mods/Patchouli-1.21.1-93-FABRIC.jar",
+      "category": "mods",
+      "name": "Patchouli 1.21.1-93-fabric",
+      "size": 861256,
+      "sha256": "e47e08397078ad152a61fb95a5dfd4f86f3a3b8b21b131025d3adbfe96538c3a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nU0bVIaL/versions/XIjNwQkI/Patchouli-1.21.1-93-FABRIC.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-furniture-3.4.1-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Furniture 3.4.1",
+      "size": 2087232,
+      "sha256": "73d3f1f7b8a78c274919280161eefa36a3486f6b343e27f2bdd055ecf9a1da95",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/dtWC90iB/versions/x2pXgG0s/mcw-furniture-3.4.1-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Windows 2.4.2",
+      "size": 1278810,
+      "sha256": "c887517505ec2568839475d625967ea2277f190f238043d1caa3f7562ff8f77d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/C7I0BCni/versions/4mvfMpVO/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-doors-1.1.5-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Doors 1.1.5",
+      "size": 1219302,
+      "sha256": "36b12175ad87cefcbde35b187b9a1c5ce9e1af1471edf6c5064ebd1a8c868ef1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/kNxa8z3e/versions/Zsfvgzu6/mcw-doors-1.1.5-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Fences and Walls 1.2.1",
+      "size": 651571,
+      "sha256": "32408564efb67ed8b02023365d19a31e80c859dbfc0e977790eb12e3a6095cba",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GmwLse2I/versions/ZGMGDbjg/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwstairs-1.0.2-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Stairs 1.0.2",
+      "size": 521922,
+      "sha256": "a6243c53256ad7d0813ba9e1003ca8ed5480f5354efcea0c0e8e5cbcb0fa2267",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/iP3wH1ha/versions/VXYxDkZ8/mcw-mcwstairs-1.0.2-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/another_furniture-fabric-4.0.2.jar",
+      "category": "mods",
+      "name": "Another Furniture 4.0.2",
+      "size": 2398841,
+      "sha256": "3f0e6c276dde5cd6390e9c14bc4c283e4043f25d812c1f5ecc36b7b2f61642b5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ulloLmqG/versions/8xUs6Teu/another_furniture-fabric-4.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-furniture-fabric-1.1.11.jar",
+      "category": "mods",
+      "name": "[Let's Do] Furniture 1.1.11",
+      "size": 4355244,
+      "sha256": "052c47c94984a3ad36db36ac694f7c170cad20edddf63221a8953e14ff009b13",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/3JQDJrYW/versions/vDVlzKtd/letsdo-furniture-fabric-1.1.11.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-foundation-fabric-1.1.0.jar",
+      "category": "mods",
+      "name": "[Let's Do] Foundation 1.1.0-fabric",
+      "size": 757023,
+      "sha256": "84f9f0633c66bf3825f203a2b57920e4632759010cb31a0acc9d76a040b48976",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fUmGbGfK/versions/m8xoJDLo/letsdo-foundation-fabric-1.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/DiagonalFences-v21.1.1-1.21.1-Fabric.jar",
+      "category": "mods",
+      "name": "Diagonal Fences v21.1.1-1.21.1-Fabric",
+      "size": 165134,
+      "sha256": "98431343875ef8b10fb332faa3021faa416aef60fb87943f64d82458aa5f182a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/IKARgflD/versions/9jL3vlSG/DiagonalFences-v21.1.1-1.21.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "category": "mods",
+      "name": "Puzzles Lib 21.1.66",
+      "size": 1507756,
+      "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/QAGBst4M/versions/IV6k1yRp/puzzleslib-v21.1.66-mc1.21.1%2Bfabric.jar"
+      ]
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "category": "mods",
+      "name": "Farmer's Delight Refabricated 1.21.1-3.3.6",
+      "size": 3243316,
+      "sha256": "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/7vxePowz/versions/wbVXT4Ua/FarmersDelight-1.21.1-3.3.6%2Brefabricated.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-farm_and_charm-fabric-1.1.30.jar",
+      "category": "mods",
+      "name": "[Let's Do] Farm & Charm 1.1.30",
+      "size": 2838608,
+      "sha256": "86f5642876ff7f464a782a98505a0855a0facd034b90f1ee2fb90b624e6a5a3d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/HJetCzWo/versions/auCQEzKs/letsdo-farm_and_charm-fabric-1.1.30.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-vinery-fabric-1.5.6.jar",
+      "category": "mods",
+      "name": "[Let's Do] Vinery 1.5.6",
+      "size": 2528680,
+      "sha256": "e944a4af4e9c8973c611c5fd517972f031971109ec3959441d775a80025b1d4b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1DWmBJVA/versions/r0pP4RB4/letsdo-vinery-fabric-1.5.6.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-herbalbrews-fabric-1.1.4.jar",
+      "category": "mods",
+      "name": "[Let's Do] HerbalBrews 1.1.4",
+      "size": 752135,
+      "sha256": "474b7872828fb8484ff54f124351b1f42da8b67d65c6cfeebe17ddffc6227154",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Eh11TaTm/versions/43g8sVYA/letsdo-herbalbrews-fabric-1.1.4.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-bakery-fabric-2.1.12.jar",
+      "category": "mods",
+      "name": "[Let's Do] Bakery - Farm&Charm Compat 2.1.12",
+      "size": 1074277,
+      "sha256": "14eeca869943c372c11400f2e2715c4b4850855a681ffa452bc9bb083477a1a3",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/oNB5jhlA/versions/glNI0nRE/letsdo-bakery-fabric-2.1.12.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-brewery-fabric-2.1.14.jar",
+      "category": "mods",
+      "name": "[Let's Do] Brewery - Farm&Charm Compat 2.1.14",
+      "size": 1661817,
+      "sha256": "36a253ff8cee5c7e70265be3db927319ac821a43404f9d5d3ea2604095bac6da",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/b7NV2plI/versions/ZSxRujNz/letsdo-brewery-fabric-2.1.14.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-candlelight-fabric-2.1.16.jar",
+      "category": "mods",
+      "name": "[Let's Do] Candlelight - Farm&Charm compat 2.1.16",
+      "size": 2480830,
+      "sha256": "f849ca35039c229d8875b6abc557c953ce193df95c661d7f89c4e8cee52b0b6e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/qwbArkQk/versions/Yw64ThyM/letsdo-candlelight-fabric-2.1.16.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscope_cookery-1.7.0.3-fabric+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Cookery Refabricated 1.7.0.3-fabric+mc1.21.1",
+      "size": 6110605,
+      "sha256": "95b4a707f995beaad363201262da63ad08f3b50f70b3d177221a70ce9d774bf5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Ct11Kuii/versions/mmKVhQxL/kaleidoscope_cookery-1.7.0.3-fabric%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscope_tavern-1.2.0.15-fabric+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Tavern Refabricated 1.2.0.15-fabric+mc1.21.1",
+      "size": 1912226,
+      "sha256": "004386b47a5dd133cc40707879a6dd1a6a79cd0befcac0b1ff8cddb6e4cb0faf",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/UMblNdlF/versions/VM9TCLAb/kaleidoscope_tavern-1.2.0.15-fabric%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-wildernature-fabric-1.1.9.jar",
+      "category": "mods",
+      "name": "[Let's Do] WilderNature 1.1.9",
+      "size": 3226158,
+      "sha256": "74d7faca54ea7d3c19a63a6b79954e04d16f728660fd624a7163f656034fa78a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/AAiRU4aQ/versions/ljrLExc4/letsdo-wildernature-fabric-1.1.9.jar"
+      ]
+    },
+    {
+      "path": "mods/untitledduckmod-1.7.0-fabric-1.21.1.jar",
+      "category": "mods",
+      "name": "Untitled Duck Mod 1.7.0+fabric",
+      "size": 332164,
+      "sha256": "418bfc5988947a71d591c798c913cd992fe47623c47ba29c29744c474e756cbb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ojFjz7JF/versions/e8WLrDbM/untitledduckmod-1.7.0-fabric-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-meadow-fabric-1.4.11.jar",
+      "category": "mods",
+      "name": "[Let's Do] Meadow 1.4.11",
+      "size": 2264586,
+      "sha256": "bbddc43434971d8007a6c20b537a226536d5e2817e184abb06e26af67ea5e3aa",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ra7o6Sl7/versions/XfL38dSg/letsdo-meadow-fabric-1.4.11.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-beachparty-fabric-2.1.5.jar",
+      "category": "mods",
+      "name": "[Let's Do] Beachparty 2.1.5",
+      "size": 7718934,
+      "sha256": "36d85456d2df3d563698258a982fcfeb24e3660160b00f1dc846120ca9ffab0d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GyKzAh3l/versions/jeZE0Qav/letsdo-beachparty-fabric-2.1.5.jar"
+      ]
+    },
+    {
+      "path": "mods/freeterraforged-1.0.0-fabric-1.21.1.jar",
+      "category": "mods",
+      "name": "FreeTerraForged 1.0.0",
+      "size": 1907006,
+      "sha256": "243007e5f7aee168e4b31fae75f38e5261dc156c392cdd03cad5326376a112d5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/4ZFPRF02/versions/WUfPzqnU/freeterraforged-1.0.0-fabric-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/exposure-fabric-1.21.1-1.9.21.jar",
+      "category": "mods",
+      "name": "Exposure 1.9.21",
+      "size": 1995103,
+      "sha256": "47e90132bd795de7317efab50d22dfd997ac569fa684ee84c5a89a51f27129f8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/hB899VmG/versions/V8jUhCBa/exposure-fabric-1.21.1-1.9.21.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscopedoll-1.21.1-fabric-1.0.9.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Doll 1.0.9",
+      "size": 2011642,
+      "sha256": "8ae8da6a20b5cece33e79c6a7fb8477e64ca08343eec3ccde1bd869f62d0ae57",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/vQLjjxNs/versions/4oeiQyIt/kaleidoscopedoll-1.21.1-fabric-1.0.9.jar"
+      ]
+    },
+    {
+      "path": "mods/stardew_fishing-fabric-1.21.1-3.8.1-fabric.jar",
+      "category": "mods",
+      "name": "Stardew Fishing Fabric 3.8.1-fabric",
+      "size": 668278,
+      "sha256": "a174b48b8c9ae2344f615c2c2149696d1fe5997596ae24ce0ce48c1589318082",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/9wJhd9x6/versions/7WwPYET0/stardew_fishing-fabric-1.21.1-3.8.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/immersive_aircraft-fabric-1.7.0+1.21.1.jar",
+      "category": "mods",
+      "name": "Immersive Aircraft 1.7.0+1.21.1",
+      "size": 2547564,
+      "sha256": "563801755e9d1aa8792e2b62bf53cb5a14c8a85f2891075ddc8a40485ab6c6f6",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/x3HZvrj6/versions/xOnNs6dK/immersive_aircraft-fabric-1.7.0%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/man_of_many_planes-0.2.3+1.21.1-fabric.jar",
+      "category": "mods",
+      "name": "Man of Many Planes 0.2.3+1.21.1",
+      "size": 517668,
+      "sha256": "56a38aafb3fe33bd48a5c25c70fa8487dfcf1eff9fb7343a3f55baff146096c8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/9qdTHi0q/versions/PV6l5z4Y/man_of_many_planes-0.2.3%2B1.21.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/waystones-fabric-1.21.1-21.1.48.jar",
+      "category": "mods",
+      "name": "Waystones 21.1.48+fabric-1.21.1",
+      "size": 1284831,
+      "sha256": "f2a170b9171eaf48bff698a34c5b9c3f3483a8a2a79b0564f61098d94f1a4fd0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
+      ]
+    },
+    {
+      "path": "mods/balm-fabric-1.21.1-21.0.68.jar",
+      "category": "mods",
+      "name": "Balm 21.0.68+fabric-1.21.1",
+      "size": 808195,
+      "sha256": "a45f04cb12cc3e46018e8e06afb486b02a3672d9761304441a23ce167e940c24",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar"
+      ]
+    },
+    {
+      "path": "mods/artifacts-fabric-13.2.4.jar",
+      "category": "mods",
+      "name": "Artifacts 13.2.4",
+      "size": 1487812,
+      "sha256": "d8dee0003b294039c3ae8b1be09da3eb402a288690664005106f852f67e6502f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/cTss6Iq4/artifacts-fabric-13.2.4.jar"
+      ]
+    },
+    {
+      "path": "mods/travelersbackpack-fabric-1.21.1-10.1.40.jar",
+      "category": "mods",
+      "name": "Traveler's Backpack 1.21.1-10.1.40",
+      "size": 1529427,
+      "sha256": "99aa02d697ecba5aafd069ad8b3d362ec1255c0fc301722432a8c2d34638bf73",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/rlloIFEV/versions/q2nboqiM/travelersbackpack-fabric-1.21.1-10.1.40.jar"
+      ]
+    },
+    {
+      "path": "mods/cardinal-components-api-6.1.3.jar",
+      "category": "mods",
+      "name": "Cardinal Components API 6.1.3",
+      "size": 229645,
+      "sha256": "302a8a4bc2e34cbffaf61af75ab5de47c06bfa159436665870ae61092b0f69a2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/K01OU20C/versions/nLsCe2VD/cardinal-components-api-6.1.3.jar"
+      ]
+    },
+    {
+      "path": "mods/toms_storage_fabric-1.21-2.4.2.jar",
+      "category": "mods",
+      "name": "Tom's Simple Storage Mod 1.21-2.4.2-fabric",
+      "size": 1971384,
+      "sha256": "a5e806feef6f538ecaf030dd812d0f7d377188b7673697af08c671b0c500311e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XZNI4Cpy/versions/nhRuPk5W/toms_storage_fabric-1.21-2.4.2.jar"
+      ]
+    },
+    {
+      "path": "mods/polymorph-fabric-1.1.0+1.21.1.jar",
+      "category": "mods",
+      "name": "Polymorph 1.1.0+1.21.1",
+      "size": 320928,
+      "sha256": "bc47b33c864b463167998680c296f513e6d06b42de6db03db0f274ae1f2ee671",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/NaturesCompass-1.21.1-2.6.0-fabric.jar",
+      "category": "mods",
+      "name": "Nature's Compass 1.21.1-2.6.0-fabric",
+      "size": 233392,
+      "sha256": "ca49039369a0d8a9b8ab0a9e03e838c8ac1a5c7724756ec42762c54e80ed87a3",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fPetb5Kh/versions/dtrDpgsF/NaturesCompass-1.21.1-2.6.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
+      "category": "mods",
+      "name": "Explorer's Compass 1.21.1-2.6.0-fabric",
+      "size": 177481,
+      "sha256": "f6327bb26c3ea5981792f1a5a7ada4fcd78b0e4fe3a563612122d37a68d46c4b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/RV1qfVQ8/versions/qSRKiE4D/ExplorersCompass-1.21.1-2.6.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+      "category": "mods",
+      "name": "Lootr 1.21.1-1.11.38.127",
+      "size": 1111591,
+      "sha256": "2b33fa73a28c14f0983459c165e8c7b491cd1d798c947b967207f66194fb531d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/EltpO5cN/versions/nar56EsW/lootr-fabric-1.21.1-1.11.38.127.jar"
+      ]
+    },
+    {
+      "path": "mods/tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
+      "category": "mods",
+      "name": "TaCZ: Refabricated 1.0.1-neo1.2.0-hotfix+mc1.21.1",
+      "size": 69035215,
+      "sha256": "7bac9734400fcef889efdba8b9aeedd7ef9582ba3d1311de439eb03c40620a45",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1j76DVHU/versions/PFmhVjJo/tacz-refabricated-1.0.1-neo1.2.0-hotfix%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/touhoulittlemaid-fabric-0.8.3-neo1.5.3+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Touhou Little Maid: Orihime 0.8.3-neo1.5.3+mc1.21.1",
+      "size": 26734115,
+      "sha256": "4986af4489fb82c3ee70af64f39ad6e056ee335adee085c9c66760e52bdfa69f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Tv58SCnQ/versions/knotsSs1/touhoulittlemaid-fabric-0.8.3-neo1.5.3%2Bmc1.21.1.jar"
       ]
     },
     {
@@ -398,6 +882,127 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar",
+      "category": "mods",
+      "name": "AmbientSounds 6.3.11",
+      "size": 84824008,
+      "sha256": "8ddd5faafa0a66edb2f52205eaaa1a21332719c5b98ce6851a756f6b6856fba8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fM515JnW/versions/54u7eI2t/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+      "category": "mods",
+      "name": "CreativeCore 2.13.54",
+      "size": 1257310,
+      "sha256": "810f00498accd2e95ff2263055b1e86c7ef1e93ab778cdc48eb91e7113b1e2ba",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/OsZiaDHq/versions/Ise84NW9/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/continuity-3.0.0+1.21.jar",
+      "category": "mods",
+      "name": "Continuity 3.0.0+1.21",
+      "size": 1014044,
+      "sha256": "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+      "category": "mods",
+      "name": "Presence Footsteps 1.11.2+1.21",
+      "size": 5694024,
+      "sha256": "0108e0df22f395bed4053b20d05663f98ea89db760c0cf0b7fb2d0edecb5af49",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/InventoryProfilesNext-fabric-1.21.1-2.2.6.jar",
+      "category": "mods",
+      "name": "Inventory Profiles Next fabric-1.21.1-2.2.6",
+      "size": 1331935,
+      "sha256": "b69ac6f98e99042d6edd755242bf76d35eea4342559d2b1d88160e556c629177",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/O7RBXm3n/versions/h1db7jG7/InventoryProfilesNext-fabric-1.21.1-2.2.6.jar"
+      ]
+    },
+    {
+      "path": "mods/libIPN-fabric-1.21.1-6.6.3.jar",
+      "category": "mods",
+      "name": "libIPN fabric-1.21.1-6.6.3",
+      "size": 636114,
+      "sha256": "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/onSQdWhM/versions/PSscYPRs/libIPN-fabric-1.21.1-6.6.3.jar"
+      ]
+    },
+    {
+      "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "category": "mods",
+      "name": "AppleSkin 3.0.6+mc1.21",
+      "size": 1082585,
+      "sha256": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar"
+      ]
+    },
+    {
+      "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
+      "category": "mods",
+      "name": "Controlling 19.0.7",
+      "size": 83680,
+      "sha256": "152fae24e4a1fccf11f27c2feddba113a81592f24f016736b5fbecf63fd69ad4",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar"
+      ]
+    },
+    {
+      "path": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
+      "category": "mods",
+      "name": "Searchables 1.0.2",
+      "size": 79531,
+      "sha256": "0b58a40a41db4a4af4ef84475b0ea330be3b18fdcac2eca68ede46d9f4df3d76",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/MouseTweaks-fabric-mc1.21-2.26.jar",
+      "category": "mods",
+      "name": "Mouse Tweaks 1.21-2.26-fabric",
+      "size": 75984,
+      "sha256": "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/aC3cM3Vq/versions/ylmBQ38A/MouseTweaks-fabric-mc1.21-2.26.jar"
+      ]
+    },
+    {
+      "path": "config/freeterraforged/presets/xingqiong-large-world.json",
+      "category": "config",
+      "name": "方块闲境大世界自定义地形预设",
+      "size": 26740,
+      "sha256": "888ec72a12b9abeddb13ba86fbf82fc7fb08b3c57dad32713c9f1b3e165ffb55",
+      "preserve": false,
+      "urls": [
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-888ec72a12b9.json"
       ]
     },
     {
