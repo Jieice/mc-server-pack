@@ -998,11 +998,11 @@
       "path": "config/freeterraforged/presets/xingqiong-large-world.json",
       "category": "config",
       "name": "方块闲境大世界自定义地形预设",
-      "size": 26740,
-      "sha256": "888ec72a12b9abeddb13ba86fbf82fc7fb08b3c57dad32713c9f1b3e165ffb55",
+      "size": 25653,
+      "sha256": "6590473cff5b7422142f0cae52048b39641fb995baf68c5b89152d03491eae79",
       "preserve": false,
       "urls": [
-        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-888ec72a12b9.json"
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-6590473cff5b.json"
       ]
     },
     {
