@@ -244,7 +244,13 @@ async function main() {
     const src = path.join(verDir, cfgName);
     const dst = path.join(REPO_DIR, cfgName);
     if (fs.existsSync(src)) {
-      fs.copyFileSync(src, dst);
+      if (cfgName === 'options.txt') {
+        // Normalize LF so GitHub/jsDelivr serves exact identical bytes for SHA256 verification
+        const norm = fs.readFileSync(src, 'utf8').replace(/\r\n/g, '\n');
+        fs.writeFileSync(dst, norm, 'utf8');
+      } else {
+        fs.copyFileSync(src, dst);
+      }
     }
     if (fs.existsSync(dst)) {
       const sha256 = hashFile(dst, 'sha256');
