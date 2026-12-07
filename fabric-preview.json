@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1 体验包",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-preview-2",
+  "packVersion": "2026-12-07-fabric-preview-3",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -15,7 +15,7 @@
     "shaderpacks",
     "resourcepacks"
   ],
-  "announcement": "Fabric 1.21.1 独立体验包：加入方块闲境适配的建筑、料理、生物、摄影、飞机、仓储和自定义大世界预设；保留东方女仆，不含YSM。单人新建世界需选择FreeTerraForged自定义预设xingqiong-large-world；正式服仍为Forge。请退出游戏后从启动器更新资源。",
+  "announcement": "Fabric 1.21.1 独立体验包：枪械与军车军机保留卓越前线，家具建筑保留方块小镇，料理保留森罗厨房与酒馆，动物保留Naturalist；移除TACZ及重复套件，保留东方女仆。模组世界使用FreeTerraForged宏伟大世界地形；单人新建世界选择xingqiong-large-world自定义预设。正式服仍为Forge，请退出游戏后从现有启动器更新资源。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -115,39 +115,6 @@
       ]
     },
     {
-      "path": "mods/crittersandcompanions-fabric-1.21.1-2.7.0.jar",
-      "category": "mods",
-      "name": "Critters and Companions 2.7.0",
-      "size": 4193551,
-      "sha256": "02f91e85b53cff8da257d74f3924f42f9ca44238d8a4c04d226470581c476341",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/p19ZPlZD/crittersandcompanions-fabric-1.21.1-2.7.0.jar"
-      ]
-    },
-    {
-      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
-      "category": "mods",
-      "name": "YetAnotherConfigLib (YACL) 3.8.2+1.21.1-fabric",
-      "size": 1131265,
-      "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/architectury-13.0.12-fabric.jar",
-      "category": "mods",
-      "name": "Architectury API 13.0.12+fabric",
-      "size": 600949,
-      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
-      ]
-    },
-    {
       "path": "mods/carryon-fabric-1.21.1-2.2.6.13.jar",
       "category": "mods",
       "name": "Carry On 2.2.6",
@@ -214,6 +181,17 @@
       ]
     },
     {
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "category": "mods",
+      "name": "Architectury API 13.0.12+fabric",
+      "size": 600949,
+      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
+      ]
+    },
+    {
       "path": "mods/yuushya-modelling-1.21.0-fabric-2.2.0.jar",
       "category": "mods",
       "name": "Yuushya Modelling 2.2.0",
@@ -233,193 +211,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/nU0bVIaL/versions/XIjNwQkI/Patchouli-1.21.1-93-FABRIC.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-furniture-3.4.1-mc1.21.1fabric.jar",
-      "category": "mods",
-      "name": "Macaw's Furniture 3.4.1",
-      "size": 2087232,
-      "sha256": "73d3f1f7b8a78c274919280161eefa36a3486f6b343e27f2bdd055ecf9a1da95",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/dtWC90iB/versions/x2pXgG0s/mcw-furniture-3.4.1-mc1.21.1fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar",
-      "category": "mods",
-      "name": "Macaw's Windows 2.4.2",
-      "size": 1278810,
-      "sha256": "c887517505ec2568839475d625967ea2277f190f238043d1caa3f7562ff8f77d",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/C7I0BCni/versions/4mvfMpVO/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-doors-1.1.5-mc1.21.1fabric.jar",
-      "category": "mods",
-      "name": "Macaw's Doors 1.1.5",
-      "size": 1219302,
-      "sha256": "36b12175ad87cefcbde35b187b9a1c5ce9e1af1471edf6c5064ebd1a8c868ef1",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/kNxa8z3e/versions/Zsfvgzu6/mcw-doors-1.1.5-mc1.21.1fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar",
-      "category": "mods",
-      "name": "Macaw's Fences and Walls 1.2.1",
-      "size": 651571,
-      "sha256": "32408564efb67ed8b02023365d19a31e80c859dbfc0e977790eb12e3a6095cba",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/GmwLse2I/versions/ZGMGDbjg/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-mcwstairs-1.0.2-mc1.21.1fabric.jar",
-      "category": "mods",
-      "name": "Macaw's Stairs 1.0.2",
-      "size": 521922,
-      "sha256": "a6243c53256ad7d0813ba9e1003ca8ed5480f5354efcea0c0e8e5cbcb0fa2267",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/iP3wH1ha/versions/VXYxDkZ8/mcw-mcwstairs-1.0.2-mc1.21.1fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/another_furniture-fabric-4.0.2.jar",
-      "category": "mods",
-      "name": "Another Furniture 4.0.2",
-      "size": 2398841,
-      "sha256": "3f0e6c276dde5cd6390e9c14bc4c283e4043f25d812c1f5ecc36b7b2f61642b5",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/ulloLmqG/versions/8xUs6Teu/another_furniture-fabric-4.0.2.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-furniture-fabric-1.1.11.jar",
-      "category": "mods",
-      "name": "[Let's Do] Furniture 1.1.11",
-      "size": 4355244,
-      "sha256": "052c47c94984a3ad36db36ac694f7c170cad20edddf63221a8953e14ff009b13",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/3JQDJrYW/versions/vDVlzKtd/letsdo-furniture-fabric-1.1.11.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-foundation-fabric-1.1.0.jar",
-      "category": "mods",
-      "name": "[Let's Do] Foundation 1.1.0-fabric",
-      "size": 757023,
-      "sha256": "84f9f0633c66bf3825f203a2b57920e4632759010cb31a0acc9d76a040b48976",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/fUmGbGfK/versions/m8xoJDLo/letsdo-foundation-fabric-1.1.0.jar"
-      ]
-    },
-    {
-      "path": "mods/DiagonalFences-v21.1.1-1.21.1-Fabric.jar",
-      "category": "mods",
-      "name": "Diagonal Fences v21.1.1-1.21.1-Fabric",
-      "size": 165134,
-      "sha256": "98431343875ef8b10fb332faa3021faa416aef60fb87943f64d82458aa5f182a",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/IKARgflD/versions/9jL3vlSG/DiagonalFences-v21.1.1-1.21.1-Fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
-      "category": "mods",
-      "name": "Puzzles Lib 21.1.66",
-      "size": 1507756,
-      "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/QAGBst4M/versions/IV6k1yRp/puzzleslib-v21.1.66-mc1.21.1%2Bfabric.jar"
-      ]
-    },
-    {
-      "path": "mods/FarmersDelight-1.21.1-3.3.6+refabricated.jar",
-      "category": "mods",
-      "name": "Farmer's Delight Refabricated 1.21.1-3.3.6",
-      "size": 3243316,
-      "sha256": "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/7vxePowz/versions/wbVXT4Ua/FarmersDelight-1.21.1-3.3.6%2Brefabricated.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-farm_and_charm-fabric-1.1.30.jar",
-      "category": "mods",
-      "name": "[Let's Do] Farm & Charm 1.1.30",
-      "size": 2838608,
-      "sha256": "86f5642876ff7f464a782a98505a0855a0facd034b90f1ee2fb90b624e6a5a3d",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/HJetCzWo/versions/auCQEzKs/letsdo-farm_and_charm-fabric-1.1.30.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-vinery-fabric-1.5.6.jar",
-      "category": "mods",
-      "name": "[Let's Do] Vinery 1.5.6",
-      "size": 2528680,
-      "sha256": "e944a4af4e9c8973c611c5fd517972f031971109ec3959441d775a80025b1d4b",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/1DWmBJVA/versions/r0pP4RB4/letsdo-vinery-fabric-1.5.6.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-herbalbrews-fabric-1.1.4.jar",
-      "category": "mods",
-      "name": "[Let's Do] HerbalBrews 1.1.4",
-      "size": 752135,
-      "sha256": "474b7872828fb8484ff54f124351b1f42da8b67d65c6cfeebe17ddffc6227154",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/Eh11TaTm/versions/43g8sVYA/letsdo-herbalbrews-fabric-1.1.4.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-bakery-fabric-2.1.12.jar",
-      "category": "mods",
-      "name": "[Let's Do] Bakery - Farm&Charm Compat 2.1.12",
-      "size": 1074277,
-      "sha256": "14eeca869943c372c11400f2e2715c4b4850855a681ffa452bc9bb083477a1a3",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/oNB5jhlA/versions/glNI0nRE/letsdo-bakery-fabric-2.1.12.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-brewery-fabric-2.1.14.jar",
-      "category": "mods",
-      "name": "[Let's Do] Brewery - Farm&Charm Compat 2.1.14",
-      "size": 1661817,
-      "sha256": "36a253ff8cee5c7e70265be3db927319ac821a43404f9d5d3ea2604095bac6da",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/b7NV2plI/versions/ZSxRujNz/letsdo-brewery-fabric-2.1.14.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-candlelight-fabric-2.1.16.jar",
-      "category": "mods",
-      "name": "[Let's Do] Candlelight - Farm&Charm compat 2.1.16",
-      "size": 2480830,
-      "sha256": "f849ca35039c229d8875b6abc557c953ce193df95c661d7f89c4e8cee52b0b6e",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/qwbArkQk/versions/Yw64ThyM/letsdo-candlelight-fabric-2.1.16.jar"
       ]
     },
     {
@@ -445,28 +236,6 @@
       ]
     },
     {
-      "path": "mods/letsdo-wildernature-fabric-1.1.9.jar",
-      "category": "mods",
-      "name": "[Let's Do] WilderNature 1.1.9",
-      "size": 3226158,
-      "sha256": "74d7faca54ea7d3c19a63a6b79954e04d16f728660fd624a7163f656034fa78a",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/AAiRU4aQ/versions/ljrLExc4/letsdo-wildernature-fabric-1.1.9.jar"
-      ]
-    },
-    {
-      "path": "mods/untitledduckmod-1.7.0-fabric-1.21.1.jar",
-      "category": "mods",
-      "name": "Untitled Duck Mod 1.7.0+fabric",
-      "size": 332164,
-      "sha256": "418bfc5988947a71d591c798c913cd992fe47623c47ba29c29744c474e756cbb",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/ojFjz7JF/versions/e8WLrDbM/untitledduckmod-1.7.0-fabric-1.21.1.jar"
-      ]
-    },
-    {
       "path": "mods/letsdo-meadow-fabric-1.4.11.jar",
       "category": "mods",
       "name": "[Let's Do] Meadow 1.4.11",
@@ -475,6 +244,17 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/ra7o6Sl7/versions/XfL38dSg/letsdo-meadow-fabric-1.4.11.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-foundation-fabric-1.1.0.jar",
+      "category": "mods",
+      "name": "[Let's Do] Foundation 1.1.0-fabric",
+      "size": 757023,
+      "sha256": "84f9f0633c66bf3825f203a2b57920e4632759010cb31a0acc9d76a040b48976",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fUmGbGfK/versions/m8xoJDLo/letsdo-foundation-fabric-1.1.0.jar"
       ]
     },
     {
@@ -530,28 +310,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/9wJhd9x6/versions/7WwPYET0/stardew_fishing-fabric-1.21.1-3.8.1-fabric.jar"
-      ]
-    },
-    {
-      "path": "mods/immersive_aircraft-fabric-1.7.0+1.21.1.jar",
-      "category": "mods",
-      "name": "Immersive Aircraft 1.7.0+1.21.1",
-      "size": 2547564,
-      "sha256": "563801755e9d1aa8792e2b62bf53cb5a14c8a85f2891075ddc8a40485ab6c6f6",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/x3HZvrj6/versions/xOnNs6dK/immersive_aircraft-fabric-1.7.0%2B1.21.1.jar"
-      ]
-    },
-    {
-      "path": "mods/man_of_many_planes-0.2.3+1.21.1-fabric.jar",
-      "category": "mods",
-      "name": "Man of Many Planes 0.2.3+1.21.1",
-      "size": 517668,
-      "sha256": "56a38aafb3fe33bd48a5c25c70fa8487dfcf1eff9fb7343a3f55baff146096c8",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/9qdTHi0q/versions/PV6l5z4Y/man_of_many_planes-0.2.3%2B1.21.1-fabric.jar"
       ]
     },
     {
@@ -662,17 +420,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/EltpO5cN/versions/nar56EsW/lootr-fabric-1.21.1-1.11.38.127.jar"
-      ]
-    },
-    {
-      "path": "mods/tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
-      "category": "mods",
-      "name": "TaCZ: Refabricated 1.0.1-neo1.2.0-hotfix+mc1.21.1",
-      "size": 69035215,
-      "sha256": "7bac9734400fcef889efdba8b9aeedd7ef9582ba3d1311de439eb03c40620a45",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/1j76DVHU/versions/PFmhVjJo/tacz-refabricated-1.0.1-neo1.2.0-hotfix%2Bmc1.21.1.jar"
       ]
     },
     {
@@ -998,11 +745,11 @@
       "path": "config/freeterraforged/presets/xingqiong-large-world.json",
       "category": "config",
       "name": "方块闲境大世界自定义地形预设",
-      "size": 25653,
-      "sha256": "6590473cff5b7422142f0cae52048b39641fb995baf68c5b89152d03491eae79",
+      "size": 25320,
+      "sha256": "2257435385be82008c1e33cfe6a9af90d29815baa56257a7a542234f6769e230",
       "preserve": false,
       "urls": [
-        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-6590473cff5b.json"
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-2257435385be.json"
       ]
     },
     {

@@ -1,0 +1,1075 @@
+{
+  "filters": {
+    "erosion": {
+      "dropletVelocity": 1,
+      "erosionRate": 1,
+      "depositeRate": 1,
+      "dropletsPerChunk": 250,
+      "dropletLifetime": 32,
+      "dropletVolume": 1
+    },
+    "smoothing": {
+      "iterations": 5,
+      "smoothingRadius": 5,
+      "smoothingRate": 1
+    }
+  },
+  "structures": {
+    "structures": {
+      "mvs:medium_bamboo_cart": {
+        "spacing": 40,
+        "separation": 26,
+        "salt": 873648576,
+        "disabled": false
+      },
+      "minecraft:mineshafts": {
+        "spacing": 663,
+        "separation": 648,
+        "salt": 0,
+        "disabled": false
+      },
+      "mvs:villager_statue": {
+        "spacing": 185,
+        "separation": 132,
+        "salt": 766987854,
+        "disabled": false
+      },
+      "meadow:logging_camp": {
+        "spacing": 60,
+        "separation": 56,
+        "salt": 42069,
+        "disabled": false
+      },
+      "betterwitchhuts:witch_hut": {
+        "spacing": 60,
+        "separation": 16,
+        "salt": 79297177,
+        "disabled": false
+      },
+      "mvs:horse_campsite": {
+        "spacing": 63,
+        "separation": 56,
+        "salt": 299909574,
+        "disabled": false
+      },
+      "mvs:dead_tree_mangrove": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 846333749,
+        "disabled": false
+      },
+      "mvs:dead_tree_acacia": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 749388475,
+        "disabled": false
+      },
+      "mvs:dead_tree_spruce": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 111093847,
+        "disabled": false
+      },
+      "mvs:flower_hole": {
+        "spacing": 152,
+        "separation": 92,
+        "salt": 865741203,
+        "disabled": false
+      },
+      "mvs:oak_log_pile": {
+        "spacing": 86,
+        "separation": 53,
+        "salt": 398653245,
+        "disabled": false
+      },
+      "mvs:stone_rock": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 485549328,
+        "disabled": false
+      },
+      "mvs:lecturn_garden": {
+        "spacing": 119,
+        "separation": 53,
+        "salt": 632365874,
+        "disabled": false
+      },
+      "mvs:medium_igloo_2": {
+        "spacing": 102,
+        "separation": 86,
+        "salt": 665458765,
+        "disabled": false
+      },
+      "mvs:large_mushroom": {
+        "spacing": 323,
+        "separation": 119,
+        "salt": 569543265,
+        "disabled": false
+      },
+      "betterdungeons:zombie_dungeons": {
+        "spacing": 96,
+        "separation": 48,
+        "salt": 280667671,
+        "disabled": false
+      },
+      "mvs:diorite_tower": {
+        "spacing": 165,
+        "separation": 125,
+        "salt": 583692147,
+        "disabled": false
+      },
+      "mvs:floating_islands": {
+        "spacing": 251,
+        "separation": 125,
+        "salt": 495878745,
+        "disabled": false
+      },
+      "mvs:windmill": {
+        "spacing": 86,
+        "separation": 46,
+        "salt": 774638947,
+        "disabled": false
+      },
+      "meadow:chapel": {
+        "spacing": 148,
+        "separation": 54,
+        "salt": 205745294,
+        "disabled": false
+      },
+      "minecraft:ruined_portals": {
+        "spacing": 668,
+        "separation": 637,
+        "salt": 34222645,
+        "disabled": false
+      },
+      "mvs:dark_oak_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 109878734,
+        "disabled": false
+      },
+      "mvs:dead_tree_cherry": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 994872654,
+        "disabled": false
+      },
+      "minecraft:pillager_outposts": {
+        "spacing": 662,
+        "separation": 649,
+        "salt": 165745296,
+        "disabled": false
+      },
+      "mvs:large_warped_tower": {
+        "spacing": 168,
+        "separation": 92,
+        "salt": 446837409,
+        "disabled": false
+      },
+      "mvs:azelea_house": {
+        "spacing": 116,
+        "separation": 102,
+        "salt": 433252558,
+        "disabled": false
+      },
+      "mvs:prismarine_house_1": {
+        "spacing": 145,
+        "separation": 106,
+        "salt": 718294635,
+        "disabled": false
+      },
+      "mvs:deepslate_house": {
+        "spacing": 139,
+        "separation": 112,
+        "salt": 769698421,
+        "disabled": false
+      },
+      "mvs:desert_pump": {
+        "spacing": 106,
+        "separation": 26,
+        "salt": 236987451,
+        "disabled": false
+      },
+      "mvs:bench": {
+        "spacing": 59,
+        "separation": 46,
+        "salt": 192844750,
+        "disabled": false
+      },
+      "mvs:small_oak_pond": {
+        "spacing": 116,
+        "separation": 40,
+        "salt": 663549872,
+        "disabled": false
+      },
+      "mvs:birch_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 198277385,
+        "disabled": false
+      },
+      "minecraft:ocean_ruins": {
+        "spacing": 658,
+        "separation": 626,
+        "salt": 14357621,
+        "disabled": false
+      },
+      "mvs:red_tower": {
+        "spacing": 251,
+        "separation": 46,
+        "salt": 158353092,
+        "disabled": false
+      },
+      "mvs:jungle_palm_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 687545574,
+        "disabled": false
+      },
+      "minecraft:ancient_cities": {
+        "spacing": 654,
+        "separation": 636,
+        "salt": 20083232,
+        "disabled": false
+      },
+      "minecraft:villages": {
+        "spacing": 643,
+        "separation": 601,
+        "salt": 10387312,
+        "disabled": false
+      },
+      "minecraft:buried_treasures": {
+        "spacing": 634,
+        "separation": 597,
+        "salt": 0,
+        "disabled": false
+      },
+      "mvs:small_pillager_tower": {
+        "spacing": 112,
+        "separation": 92,
+        "salt": 847637490,
+        "disabled": false
+      },
+      "minecraft:jungle_temples": {
+        "spacing": 668,
+        "separation": 641,
+        "salt": 14357619,
+        "disabled": false
+      },
+      "mvs:stalls": {
+        "spacing": 106,
+        "separation": 53,
+        "salt": 298643200,
+        "disabled": false
+      },
+      "mvs:shed": {
+        "spacing": 125,
+        "separation": 76,
+        "salt": 532363685,
+        "disabled": false
+      },
+      "meadow:monument": {
+        "spacing": 40,
+        "separation": 20,
+        "salt": 62069,
+        "disabled": false
+      },
+      "minecraft:woodland_mansions": {
+        "spacing": 160,
+        "separation": 40,
+        "salt": 10387319,
+        "disabled": false
+      },
+      "mvs:haystack": {
+        "spacing": 53,
+        "separation": 23,
+        "salt": 287746539,
+        "disabled": false
+      },
+      "mvs:small_igloo": {
+        "spacing": 102,
+        "separation": 86,
+        "salt": 772288376,
+        "disabled": false
+      },
+      "mvs:small_cherry_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 117264438,
+        "disabled": false
+      },
+      "mvs:prismarine_house_2": {
+        "spacing": 145,
+        "separation": 106,
+        "salt": 935284716,
+        "disabled": false
+      },
+      "meadow:chalet": {
+        "spacing": 98,
+        "separation": 44,
+        "salt": 22427392,
+        "disabled": false
+      },
+      "mvs:out_house": {
+        "spacing": 158,
+        "separation": 99,
+        "salt": 887854652,
+        "disabled": false
+      },
+      "dungeons_arise:major_structures": {
+        "spacing": 120,
+        "separation": 100,
+        "salt": 88371663,
+        "disabled": false
+      },
+      "mvs:small_dark_oak_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 100932854,
+        "disabled": false
+      },
+      "minecraft:swamp_huts": {
+        "spacing": 672,
+        "separation": 657,
+        "salt": 14357620,
+        "disabled": false
+      },
+      "mvs:jungle_tower": {
+        "spacing": 317,
+        "separation": 264,
+        "salt": 533652584,
+        "disabled": false
+      },
+      "mvs:small_acacia_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 100928383,
+        "disabled": false
+      },
+      "mvs:small_bamboo_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 884392014,
+        "disabled": false
+      },
+      "betterdungeons:small_dungeons": {
+        "spacing": 20,
+        "separation": 12,
+        "salt": 34239823,
+        "disabled": false
+      },
+      "mvs:gallows": {
+        "spacing": 119,
+        "separation": 92,
+        "salt": 248956103,
+        "disabled": false
+      },
+      "mvs:medium_oak_lantern": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 283394585,
+        "disabled": false
+      },
+      "mvs:small_ruin": {
+        "spacing": 125,
+        "separation": 86,
+        "salt": 690254035,
+        "disabled": false
+      },
+      "mvs:cartographer_tower": {
+        "spacing": 274,
+        "separation": 152,
+        "salt": 333685433,
+        "disabled": false
+      },
+      "mvs:birch_log_pile": {
+        "spacing": 86,
+        "separation": 53,
+        "salt": 464423251,
+        "disabled": false
+      },
+      "dungeons_arise:minor_structures": {
+        "spacing": 70,
+        "separation": 50,
+        "salt": 342415935,
+        "disabled": false
+      },
+      "meadow:observation_post": {
+        "spacing": 66,
+        "separation": 34,
+        "salt": 6942069,
+        "disabled": false
+      },
+      "mvs:warped_house": {
+        "spacing": 142,
+        "separation": 73,
+        "salt": 3252558,
+        "disabled": false
+      },
+      "mvs:statue_ruins": {
+        "spacing": 125,
+        "separation": 99,
+        "salt": 696985421,
+        "disabled": false
+      },
+      "mvs:oak_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 509676834,
+        "disabled": false
+      },
+      "mvs:small_ship": {
+        "spacing": 112,
+        "separation": 92,
+        "salt": 465693214,
+        "disabled": false
+      },
+      "mvs:dead_tree_jungle": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 399487564,
+        "disabled": false
+      },
+      "mvs:small_spruce_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 193986423,
+        "disabled": false
+      },
+      "mvs:ocean_tower": {
+        "spacing": 116,
+        "separation": 66,
+        "salt": 184484940,
+        "disabled": false
+      },
+      "minecraft:trail_ruins": {
+        "spacing": 655,
+        "separation": 604,
+        "salt": 83469867,
+        "disabled": false
+      },
+      "mvs:dead_tree_birch": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 100928374,
+        "disabled": false
+      },
+      "mvs:rare_well": {
+        "spacing": 224,
+        "separation": 125,
+        "salt": 299865321,
+        "disabled": false
+      },
+      "mvs:tree_monument": {
+        "spacing": 251,
+        "separation": 215,
+        "salt": 699754652,
+        "disabled": false
+      },
+      "mvs:bee_dome": {
+        "spacing": 112,
+        "separation": 40,
+        "salt": 749523165,
+        "disabled": false
+      },
+      "mvs:mine_with_campsite": {
+        "spacing": 158,
+        "separation": 102,
+        "salt": 638820199,
+        "disabled": false
+      },
+      "betterjungletemples:jungle_temples": {
+        "spacing": 48,
+        "separation": 16,
+        "salt": 996971851,
+        "disabled": false
+      },
+      "mvs:crystal": {
+        "spacing": 370,
+        "separation": 205,
+        "salt": 469982354,
+        "disabled": false
+      },
+      "betterdungeons:skeleton_dungeons": {
+        "spacing": 92,
+        "separation": 46,
+        "salt": 732581671,
+        "disabled": false
+      },
+      "mvs:small_oak_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 110989883,
+        "disabled": false
+      },
+      "mvs:mud_brick_house_1": {
+        "spacing": 152,
+        "separation": 106,
+        "salt": 691457823,
+        "disabled": false
+      },
+      "mvs:cherry_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 287449098,
+        "disabled": false
+      },
+      "mvs:other_wells": {
+        "spacing": 79,
+        "separation": 59,
+        "salt": 336692254,
+        "disabled": false
+      },
+      "mvs:lamp_chest": {
+        "spacing": 149,
+        "separation": 46,
+        "salt": 643656895,
+        "disabled": false
+      },
+      "mvs:boulder": {
+        "spacing": 116,
+        "separation": 40,
+        "salt": 269542374,
+        "disabled": false
+      },
+      "mvs:campsite": {
+        "spacing": 122,
+        "separation": 99,
+        "salt": 818985846,
+        "disabled": false
+      },
+      "betterdungeons:spider_dungeons": {
+        "spacing": 88,
+        "separation": 44,
+        "salt": 596523129,
+        "disabled": false
+      },
+      "mvs:small_mangrove_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 772839918,
+        "disabled": false
+      },
+      "mvs:beach_bar": {
+        "spacing": 158,
+        "separation": 66,
+        "salt": 435440687,
+        "disabled": false
+      },
+      "mvs:medium_igloo_1": {
+        "spacing": 89,
+        "separation": 69,
+        "salt": 746536475,
+        "disabled": false
+      },
+      "mvs:spruce_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 100588374,
+        "disabled": false
+      },
+      "mvs:railway": {
+        "spacing": 152,
+        "separation": 89,
+        "salt": 414069697,
+        "disabled": false
+      },
+      "mvs:mushroom_well": {
+        "spacing": 277,
+        "separation": 59,
+        "salt": 299254325,
+        "disabled": false
+      },
+      "mvs:small_tower_well": {
+        "spacing": 76,
+        "separation": 50,
+        "salt": 466628370,
+        "disabled": false
+      },
+      "mvs:barn": {
+        "spacing": 102,
+        "separation": 86,
+        "salt": 766544243,
+        "disabled": false
+      },
+      "mvs:large_cart_2": {
+        "spacing": 185,
+        "separation": 66,
+        "salt": 736585741,
+        "disabled": false
+      },
+      "mvs:dead_tree_dark_oak": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 201927364,
+        "disabled": false
+      },
+      "mvs:mushroom_statue": {
+        "spacing": 304,
+        "separation": 53,
+        "salt": 513356854,
+        "disabled": false
+      },
+      "minecraft:igloos": {
+        "spacing": 618,
+        "separation": 612,
+        "salt": 14357618,
+        "disabled": false
+      },
+      "mvs:castle_ruins": {
+        "spacing": 149,
+        "separation": 99,
+        "salt": 547485265,
+        "disabled": false
+      },
+      "mvs:snowy_fossil": {
+        "spacing": 86,
+        "separation": 43,
+        "salt": 882971107,
+        "disabled": false
+      },
+      "mvs:duck": {
+        "spacing": 310,
+        "separation": 152,
+        "salt": 335587463,
+        "disabled": false
+      },
+      "mvs:cathedral": {
+        "spacing": 347,
+        "separation": 323,
+        "salt": 303685798,
+        "disabled": false
+      },
+      "mvs:small_campfire_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 187772773,
+        "disabled": false
+      },
+      "minecraft:shipwrecks": {
+        "spacing": 666,
+        "separation": 627,
+        "salt": 165745295,
+        "disabled": false
+      },
+      "mvs:diorite_and_deepslate_house": {
+        "spacing": 145,
+        "separation": 112,
+        "salt": 472918356,
+        "disabled": false
+      },
+      "mvs:wooden_wheat_farm": {
+        "spacing": 86,
+        "separation": 46,
+        "salt": 882001928,
+        "disabled": false
+      },
+      "betterwitchhuts:witch_circle": {
+        "spacing": 80,
+        "separation": 20,
+        "salt": 19797254,
+        "disabled": false
+      },
+      "mvs:stone_pillars": {
+        "spacing": 139,
+        "separation": 119,
+        "salt": 730087540,
+        "disabled": false
+      },
+      "mvs:snowy_dog_hut": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 599873625,
+        "disabled": false
+      },
+      "mvs:large_floating_island": {
+        "spacing": 215,
+        "separation": 162,
+        "salt": 754754652,
+        "disabled": false
+      },
+      "mvs:dark_oak_log_pile": {
+        "spacing": 86,
+        "separation": 53,
+        "salt": 496565487,
+        "disabled": false
+      },
+      "mvs:large_cart_1": {
+        "spacing": 185,
+        "separation": 66,
+        "salt": 214120245,
+        "disabled": false
+      },
+      "minecraft:ocean_monuments": {
+        "spacing": 634,
+        "separation": 633,
+        "salt": 10387313,
+        "disabled": false
+      },
+      "mvs:acacia_log_pile": {
+        "spacing": 86,
+        "separation": 53,
+        "salt": 503002547,
+        "disabled": false
+      },
+      "mvs:pile": {
+        "spacing": 43,
+        "separation": 23,
+        "salt": 377640917,
+        "disabled": false
+      },
+      "mvs:fox_hut": {
+        "spacing": 158,
+        "separation": 26,
+        "salt": 614787498,
+        "disabled": false
+      },
+      "betterdeserttemples:desert_temples": {
+        "spacing": 60,
+        "separation": 40,
+        "salt": 92746251,
+        "disabled": false
+      },
+      "mvs:wheat_grain_bin": {
+        "spacing": 86,
+        "separation": 46,
+        "salt": 266483984,
+        "disabled": false
+      },
+      "mvs:house": {
+        "spacing": 125,
+        "separation": 102,
+        "salt": 866369854,
+        "disabled": false
+      },
+      "mvs:fire_camp": {
+        "spacing": 106,
+        "separation": 56,
+        "salt": 533255487,
+        "disabled": false
+      },
+      "mvs:mushroom_pond": {
+        "spacing": 158,
+        "separation": 40,
+        "salt": 636984325,
+        "disabled": false
+      },
+      "mvs:small_swamp_house": {
+        "spacing": 257,
+        "separation": 66,
+        "salt": 622547878,
+        "disabled": false
+      },
+      "mvs:paths": {
+        "spacing": 116,
+        "separation": 40,
+        "salt": 274893027,
+        "disabled": false
+      },
+      "mvs:horse_pen": {
+        "spacing": 125,
+        "separation": 86,
+        "salt": 347871256,
+        "disabled": false
+      },
+      "mvs:desert_house": {
+        "spacing": 158,
+        "separation": 73,
+        "salt": 832598745,
+        "disabled": false
+      },
+      "mvs:small_birch_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 289983564,
+        "disabled": false
+      },
+      "mvs:spruce_log_pile": {
+        "spacing": 86,
+        "separation": 53,
+        "salt": 389653201,
+        "disabled": false
+      },
+      "mvs:acacia_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 433547658,
+        "disabled": false
+      },
+      "mvs:big_oak_tree": {
+        "spacing": 129,
+        "separation": 86,
+        "salt": 269965421,
+        "disabled": false
+      },
+      "mvs:jungle_log_pile": {
+        "spacing": 86,
+        "separation": 53,
+        "salt": 388549865,
+        "disabled": false
+      },
+      "betteroceanmonuments:ocean_monument": {
+        "spacing": 100,
+        "separation": 40,
+        "salt": 784827271,
+        "disabled": false
+      },
+      "mvs:stone_fountain": {
+        "spacing": 119,
+        "separation": 40,
+        "salt": 636698754,
+        "disabled": false
+      },
+      "minecraft:desert_pyramids": {
+        "spacing": 664,
+        "separation": 639,
+        "salt": 14357617,
+        "disabled": false
+      },
+      "mvs:sunzi_gate": {
+        "spacing": 178,
+        "separation": 66,
+        "salt": 436368521,
+        "disabled": false
+      },
+      "mvs:log_ruin": {
+        "spacing": 182,
+        "separation": 99,
+        "salt": 566588121,
+        "disabled": false
+      },
+      "mvs:jungle_tree": {
+        "spacing": 59,
+        "separation": 43,
+        "salt": 987873484,
+        "disabled": false
+      },
+      "mvs:dead_tree_oak": {
+        "spacing": 92,
+        "separation": 79,
+        "salt": 982736454,
+        "disabled": false
+      },
+      "mvs:tall_house": {
+        "spacing": 139,
+        "separation": 112,
+        "salt": 665569523,
+        "disabled": false
+      },
+      "mvs:ruined_beacon": {
+        "spacing": 248,
+        "separation": 198,
+        "salt": 699587454,
+        "disabled": false
+      },
+      "mvs:cart": {
+        "spacing": 112,
+        "separation": 86,
+        "salt": 203698201,
+        "disabled": false
+      },
+      "mvs:small_jungle_lantern": {
+        "spacing": 79,
+        "separation": 40,
+        "salt": 100938475,
+        "disabled": false
+      }
+    }
+  },
+  "miscellaneous": {
+    "vanillaLavaLakes": false,
+    "vanillaLavaSprings": false,
+    "mountainBiomeUsage": 0.6791237,
+    "volcanoBiomeUsage": 0.45360824,
+    "naturalSnowDecorator": true,
+    "customBiomeFeatures": true,
+    "vanillaSprings": false,
+    "oreCompatibleStoneOnly": true,
+    "erosionDecorator": false,
+    "plainStoneErosion": false,
+    "smoothLayerDecorator": true,
+    "strataRegionSize": 655,
+    "strataDecorator": true
+  },
+  "terrain": {
+    "torridonian": {
+      "weight": 0,
+      "baseScale": 0,
+      "verticalScale": 0,
+      "horizontalScale": 0
+    },
+    "mountains": {
+      "weight": 6.791237,
+      "baseScale": 1.4613402,
+      "verticalScale": 5.7860823,
+      "horizontalScale": 6.9072165
+    },
+    "volcano": {
+      "weight": 0,
+      "baseScale": 1,
+      "verticalScale": 1,
+      "horizontalScale": 1
+    },
+    "plateau": {
+      "weight": 1.4432989,
+      "baseScale": 0.7628866,
+      "verticalScale": 0.94072163,
+      "horizontalScale": 4.510309
+    },
+    "badlands": {
+      "weight": 0,
+      "baseScale": 0,
+      "verticalScale": 0,
+      "horizontalScale": 0
+    },
+    "plains": {
+      "weight": 1.3015463,
+      "baseScale": 0.6469072,
+      "verticalScale": 0.52835053,
+      "horizontalScale": 4.2010307
+    },
+    "hills": {
+      "weight": 5.837629,
+      "baseScale": 1.6185567,
+      "verticalScale": 4.716495,
+      "horizontalScale": 7.0360823
+    },
+    "dales": {
+      "weight": 2.693299,
+      "baseScale": 0.87113404,
+      "verticalScale": 3.9561856,
+      "horizontalScale": 5.0773196
+    },
+    "general": {
+      "globalHorizontalScale": 5,
+      "fancyMountains": true,
+      "terrainSeedOffset": 1158671074,
+      "terrainRegionSize": 5000,
+      "globalVerticalScale": 1
+    },
+    "steppe": {
+      "weight": 1.3015463,
+      "baseScale": 0.86340207,
+      "verticalScale": 0.6443299,
+      "horizontalScale": 4.162371
+    }
+  },
+  "rivers": {
+    "branchRivers": {
+      "bankWidth": 50,
+      "bedWidth": 20,
+      "fade": 0.975,
+      "bedDepth": 10,
+      "minBankHeight": 1,
+      "maxBankHeight": 2
+    },
+    "lakes": {
+      "sizeMin": 91,
+      "sizeMax": 404,
+      "minBankHeight": 1,
+      "maxBankHeight": 3,
+      "chance": 0.34536082,
+      "minStartDistance": 0.2976804,
+      "maxStartDistance": 0.47680414,
+      "depth": 20
+    },
+    "wetlands": {
+      "chance": 0.4677835,
+      "sizeMin": 175,
+      "sizeMax": 225
+    },
+    "seedOffset": -2070731046,
+    "riverCount": 9,
+    "mainRivers": {
+      "bankWidth": 49,
+      "bedWidth": 20,
+      "fade": 0.75,
+      "bedDepth": 10,
+      "minBankHeight": 1,
+      "maxBankHeight": 3
+    }
+  },
+  "world": {
+    "continent": {
+      "continentNoiseOctaves": 4,
+      "continentNoiseGain": 0.5,
+      "continentNoiseLacunarity": 10,
+      "continentSkipping": 0.6868557,
+      "continentSizeVariance": 0.40206185,
+      "continentType": "MULTI_IMPROVED",
+      "continentScale": 10000,
+      "continentJitter": 0.59858245
+    },
+    "controlPoints": {
+      "shallowOcean": 0.36082473,
+      "beach": 0.4226804,
+      "coast": 0.43041238,
+      "inland": 0.5051546,
+      "islandInland": 0.10695876,
+      "islandCoast": 0.16752577,
+      "deepOcean": 0.26804122
+    },
+    "properties": {
+      "worldDepth": 160,
+      "seaLevel": 87,
+      "lavaLevel": -103,
+      "spawnType": "CONTINENT_CENTER",
+      "worldHeight": 1024
+    }
+  },
+  "surface": {
+    "erosion": {
+      "dirtMin": 95,
+      "rockSteepness": 0.65,
+      "dirtSteepness": 0.475,
+      "screeSteepness": 0.4,
+      "rockVariance": 37,
+      "rockMin": 140,
+      "dirtVariance": 40
+    }
+  },
+  "caves": {
+    "ravineCarverProbability": 0.034793813,
+    "largeOreVeins": true,
+    "legacyCarverDistribution": true,
+    "caveCarverProbability": 0.09149484,
+    "deepCaveCarverProbability": 0.07,
+    "cheeseCaveProbability": 1,
+    "spaghettiCaveProbability": 1,
+    "noodleCaveProbability": 1,
+    "entranceCaveProbability": 0.03288499,
+    "cheeseCaveDepthOffset": 1.5625
+  },
+  "climate": {
+    "temperature": {
+      "min": 0,
+      "max": 1,
+      "bias": -0.036082473,
+      "seedOffset": 802899460,
+      "scale": 2,
+      "falloff": 3
+    },
+    "moisture": {
+      "min": 0,
+      "max": 1,
+      "bias": -0.041237112,
+      "seedOffset": -263677602,
+      "scale": 5,
+      "falloff": 3
+    },
+    "biomeShape": {
+      "biomeSize": 1230,
+      "macroNoiseSize": 4,
+      "biomeWarpScale": 241,
+      "biomeWarpStrength": 282
+    },
+    "biomeEdgeShape": {
+      "gain": 3.4516752,
+      "lacunarity": 2.9181771,
+      "strength": 320,
+      "type": "CELL",
+      "scale": 196,
+      "octaves": 3
+    }
+  }
+}
