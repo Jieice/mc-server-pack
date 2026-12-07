@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1 体验包",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-preview-ui-2",
+  "packVersion": "2026-12-07-fabric-stable-4",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "猎场新增七种枪械、强化与永久军械库，ESC保留奖励；棋牌可开人机补位，斗地主直接显示出牌，九球提速。修复换弹R冲突、缩小猎场HUD、增加创造分类翻页与自选材质。新增DH远景，默认关闭、个人设置保留。先更新启动器，再退出游戏同步资源；模组世界可炸地，歼灭者全服禁用。",
+  "announcement": "Fabric 1.21.1：补充门窗围栏楼梯、建筑魔杖、日常便利、农夫乐事和草药茶饮；动物继续使用 Naturalist，加入 FTB 任务书，进服同步适配教程。枪械保留卓越前线，不加入 TACZ 和 YSM。请退出游戏后从现有启动器同步资源，无需重新下载 EXE。DH远景默认关闭，自定义材质与个人设置保留。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -433,6 +433,94 @@
       ]
     },
     {
+      "path": "mods/mcw-doors-1.1.5-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Doors 1.1.5",
+      "size": 1219302,
+      "sha256": "36b12175ad87cefcbde35b187b9a1c5ce9e1af1471edf6c5064ebd1a8c868ef1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/kNxa8z3e/versions/Zsfvgzu6/mcw-doors-1.1.5-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Windows 2.4.2",
+      "size": 1278810,
+      "sha256": "c887517505ec2568839475d625967ea2277f190f238043d1caa3f7562ff8f77d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/C7I0BCni/versions/4mvfMpVO/mcw-mcwwindows-2.4.2-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Fences and Walls 1.2.1",
+      "size": 651571,
+      "sha256": "32408564efb67ed8b02023365d19a31e80c859dbfc0e977790eb12e3a6095cba",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GmwLse2I/versions/ZGMGDbjg/mcw-mcwfences-1.2.1-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwstairs-1.0.2-mc1.21.1fabric.jar",
+      "category": "mods",
+      "name": "Macaw's Stairs 1.0.2",
+      "size": 521922,
+      "sha256": "a6243c53256ad7d0813ba9e1003ca8ed5480f5354efcea0c0e8e5cbcb0fa2267",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/iP3wH1ha/versions/VXYxDkZ8/mcw-mcwstairs-1.0.2-mc1.21.1fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/BuildingWands_3.3.4_release_fabric_1.21.1.jar",
+      "category": "mods",
+      "name": "Building Wands 3.3.4_release_fabric_1.21.1",
+      "size": 1857907,
+      "sha256": "1deabc9b35d5bfae56812c9807c3f3cb027450fa7732b7cd9c8537d36e7ef0a1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XkisZUfp/versions/LSfMKaQO/BuildingWands_3.3.4_release_fabric_1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/trade-cycling-fabric-1.21.1-1.0.23.jar",
+      "category": "mods",
+      "name": "Trade Cycling fabric-1.21.1-1.0.23",
+      "size": 521029,
+      "sha256": "a940e4cf69b1a0a4ddca3ee980da59c0e2100617317c18e232fcb27bf048da34",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/qpPoAL6m/versions/MLsKtoqa/trade-cycling-fabric-1.21.1-1.0.23.jar"
+      ]
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "category": "mods",
+      "name": "Farmer's Delight Refabricated 1.21.1-3.3.6",
+      "size": 3243316,
+      "sha256": "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/7vxePowz/versions/wbVXT4Ua/FarmersDelight-1.21.1-3.3.6%2Brefabricated.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-herbalbrews-fabric-1.1.4.jar",
+      "category": "mods",
+      "name": "[Let's Do] HerbalBrews 1.1.4",
+      "size": 752135,
+      "sha256": "474b7872828fb8484ff54f124351b1f42da8b67d65c6cfeebe17ddffc6227154",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Eh11TaTm/versions/43g8sVYA/letsdo-herbalbrews-fabric-1.1.4.jar"
+      ]
+    },
+    {
       "path": "mods/iris-fabric-1.8.8+mc1.21.1.jar",
       "category": "mods",
       "name": "Iris Shaders 1.8.8+1.21.1-fabric",
@@ -741,6 +829,63 @@
       ]
     },
     {
+      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "category": "mods",
+      "name": "Distant Horizons 3.4.0-1.21.1",
+      "size": 31246038,
+      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/ftb-quests-fabric-2101.1.39.jar",
+      "category": "mods",
+      "name": "FTB Quests 2101.1.39",
+      "size": 1667614,
+      "sha256": "a1b5d26d29110312569ec8aca875307f9ec074550d2751f5134d9c6d73dab3eb",
+      "preserve": false,
+      "urls": [
+        "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-fabric/2101.1.39/ftb-quests-fabric-2101.1.39.jar"
+      ]
+    },
+    {
+      "path": "mods/ftb-library-fabric-2101.1.40.jar",
+      "category": "mods",
+      "name": "FTB Library 2101.1.40",
+      "size": 1638485,
+      "sha256": "fce27d7d5ed93c2702fd024e46f216f0fc9ab51aa67b9994d2a2ed919528bc37",
+      "preserve": false,
+      "urls": [
+        "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-fabric/2101.1.40/ftb-library-fabric-2101.1.40.jar"
+      ]
+    },
+    {
+      "path": "mods/ftb-teams-fabric-2101.1.12.jar",
+      "category": "mods",
+      "name": "FTB Teams 2101.1.12",
+      "size": 303993,
+      "sha256": "1794b629211d0481ac8ae53ebfe1641bf7010e86d145addebe5b44ffc5d75ec9",
+      "preserve": false,
+      "urls": [
+        "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-fabric/2101.1.12/ftb-teams-fabric-2101.1.12.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-1.1.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 紧凑猎场信息 / 自选材质 / 换弹键修复",
+      "size": 10803137,
+      "sha256": "590a50d28251287f4b87f4752bd926609b2a60da288fcdd14eab39b8a99bf68d",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar"
+      ]
+    },
+    {
       "path": "config/freeterraforged/presets/xingqiong-large-world.json",
       "category": "config",
       "name": "方块闲境大世界自定义地形预设",
@@ -749,6 +894,19 @@
       "preserve": false,
       "urls": [
         "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-2257435385be.json"
+      ]
+    },
+    {
+      "path": "config/DistantHorizons.toml",
+      "category": "config",
+      "name": "Distant Horizons 默认关闭 · 保留个人设置",
+      "size": 146,
+      "sha256": "6f020eb58783356e4ee55e6a97d1ac52a2f4e1be8fbeb7a70b9ed086701cdc07",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml"
       ]
     },
     {
@@ -892,43 +1050,6 @@
         "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
-      ]
-    },
-    {
-      "path": "mods/starcube-menu-client-1.1.0.jar",
-      "category": "mods",
-      "name": "星穹卡片菜单 / 紧凑猎场信息 / 自选材质 / 换弹键修复",
-      "size": 10803137,
-      "sha256": "590a50d28251287f4b87f4752bd926609b2a60da288fcdd14eab39b8a99bf68d",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar"
-      ]
-    },
-    {
-      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "category": "mods",
-      "name": "Distant Horizons 3.4.0 · 可选远景",
-      "size": 31246038,
-      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
-      ]
-    },
-    {
-      "path": "config/DistantHorizons.toml",
-      "category": "config",
-      "name": "Distant Horizons 默认关闭 · 保留个人设置",
-      "size": 146,
-      "sha256": "6f020eb58783356e4ee55e6a97d1ac52a2f4e1be8fbeb7a70b9ed086701cdc07",
-      "preserve": true,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml"
       ]
     }
   ],
