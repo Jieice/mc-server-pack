@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-stable-6",
+  "packVersion": "2026-12-07-fabric-stable-7",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "猎场强化版：按1–6人人数增加怪量与刷新节奏，坚守持续增援，新增冲锋/酸液精英与Boss阶段召援。军械扩充到14把卓越前线枪、6款枪身涂装、6款刀外观；第9格固定菜单时钟，可重开奖励、自动匹配弹药补给和离场，ESC不会丢奖励。先退出游戏，再用原启动器同步资源，无需重发EXE。保留自选Mod/材质，DH默认关闭，Voxy暂停。",
+  "announcement": "实体川麻：108张万筒条、立体手牌/牌墙/弃牌，桌边直接选牌与碰杠胡；基础血战到底含定缺、禁吃、自摸点炮与七对，不含换三张、加杠抢杠和地方番数。房主可开关人机补位。猎场同步强化怪量、精英与Boss阶段，扩充14把卓越前线枪、6款枪涂装和6款刀外观；第9格时钟可重开奖励、补给与离场，ESC不会丢奖励。退出游戏后用原启动器同步资源，无需重发EXE。保留自选Mod/材质，DH默认关闭，Voxy暂停。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -884,16 +884,16 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-1.2.0.jar",
+      "path": "mods/starcube-menu-client-1.3.0.jar",
       "category": "mods",
-      "name": "星穹卡片菜单 / 猎场六款枪械涂装与六款刀外观",
-      "size": 10805765,
-      "sha256": "df9b98972e6a41e90f0b2bb412962a45742d22230731da749dea54ed26ab562c",
+      "name": "星穹卡片菜单 / 立体川麻牌面 / 猎场枪械涂装与刀外观",
+      "size": 10862002,
+      "sha256": "b3f1d69f3f8ec97e171c2727beefffcdd9cc31eb1f2c0e80fb5e2b6c0add6798",
       "preserve": false,
       "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/df9b98972e6a-starcube-menu-client-1.2.0.jar",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/df9b98972e6a-starcube-menu-client-1.2.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/df9b98972e6a-starcube-menu-client-1.2.0.jar"
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b3f1d69f3f8e-starcube-menu-client-1.3.0.jar",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b3f1d69f3f8e-starcube-menu-client-1.3.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b3f1d69f3f8e-starcube-menu-client-1.3.0.jar"
       ]
     },
     {
