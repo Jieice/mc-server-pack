@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1 体验包",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-preview-ui-1",
+  "packVersion": "2026-12-07-fabric-preview-ui-2",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -12,10 +12,9 @@
   "serverPort": 25585,
   "managedDirs": [
     "mods",
-    "shaderpacks",
-    "resourcepacks"
+    "shaderpacks"
   ],
-  "announcement": "本次加入真正的卡片菜单、猎场信息面板及方块小镇配套材质。请退出游戏，在现有启动器更新资源后进入；不需要重新下载 EXE。服务器同步修复自动装备、补给重开、球类背包保护和模组世界陆地出生点。",
+  "announcement": "猎场新增七种枪械、强化与永久军械库，ESC保留奖励；棋牌可开人机补位，斗地主直接显示出牌，九球提速。修复换弹R冲突、缩小猎场HUD、增加创造分类翻页与自选材质。新增DH远景，默认关闭、个人设置保留。先更新启动器，再退出游戏同步资源；模组世界可炸地，歼灭者全服禁用。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -896,16 +895,40 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-1.0.0.jar",
+      "path": "mods/starcube-menu-client-1.1.0.jar",
       "category": "mods",
-      "name": "星穹卡片菜单 / 猎场信息 / 方块小镇资源修复",
-      "size": 10789481,
-      "sha256": "a584587348e66bf1bd584a71117262625bf350f6f8b0fd373f726bf10e045e79",
+      "name": "星穹卡片菜单 / 紧凑猎场信息 / 自选材质 / 换弹键修复",
+      "size": 10803137,
+      "sha256": "590a50d28251287f4b87f4752bd926609b2a60da288fcdd14eab39b8a99bf68d",
       "preserve": false,
       "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a584587348e6-starcube-menu-client-1.0.0.jar",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a584587348e6-starcube-menu-client-1.0.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a584587348e6-starcube-menu-client-1.0.0.jar"
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/590a50d28251-starcube-menu-client-1.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "category": "mods",
+      "name": "Distant Horizons 3.4.0 · 可选远景",
+      "size": 31246038,
+      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
+      ]
+    },
+    {
+      "path": "config/DistantHorizons.toml",
+      "category": "config",
+      "name": "Distant Horizons 默认关闭 · 保留个人设置",
+      "size": 146,
+      "sha256": "6f020eb58783356e4ee55e6a97d1ac52a2f4e1be8fbeb7a70b9ed086701cdc07",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml"
       ]
     }
   ],

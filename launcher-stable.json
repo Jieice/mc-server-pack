@@ -1,12 +1,12 @@
 {
-  "version": "1.7.0",
-  "notes": "增加启动器内更新：先更新启动器并自动重开，再同步游戏资源；保留游戏目录与登录设置。",
-  "sha256": "0f7a1f8dc6d2ad877f76148730f2bba4042f1e7abcfaa8f84fe929279073cbab",
-  "size": 10622464,
+  "version": "1.7.1",
+  "notes": "启动器与游戏清单增加国内镜像，资源下载自动切源并校验；修正游戏版本显示，保留自定义材质包。先更新启动器，重开后再同步游戏资源。",
+  "sha256": "cfda33a5be2d903ede64637cb1a084ad5289463723bf9463a9e09949fecb9684",
+  "size": 10629120,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.0-0f7a1f8dc6d2.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.0-0f7a1f8dc6d2.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.0-0f7a1f8dc6d2.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.1-cfda33a5be2d.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.1-cfda33a5be2d.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.1-cfda33a5be2d.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "GitHub"
