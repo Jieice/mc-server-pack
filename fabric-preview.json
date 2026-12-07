@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1 体验包",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-preview-7",
+  "packVersion": "2026-12-08-fabric-preview-8",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "实体川麻：108张万筒条、立体手牌/牌墙/弃牌，桌边直接选牌与碰杠胡；基础血战到底含定缺、禁吃、自摸点炮与七对，不含换三张、加杠抢杠和地方番数。房主可开关人机补位。猎场同步强化怪量、精英与Boss阶段，扩充14把卓越前线枪、6款枪涂装和6款刀外观；第9格时钟可重开奖励、补给与离场，ESC不会丢奖励。退出游戏后用原启动器同步资源，无需重发EXE。保留自选Mod/材质，DH默认关闭，Voxy暂停。",
+  "announcement": "猎场0.8：14把卓越前线枪加7把TACZ枪，三页军械库；每波成长三选一，击杀回血、弹药回收、急救与精英增伤；第3/7/11波守点充能，击杀/救援/目标/首次通关成就永久记功。第9格时钟重开奖励、补给或离场，ESC保留原选项。实体川麻为108张基础血战，直接点牌与碰杠胡。退出游戏后用原启动器同步资源，无需重发EXE。自选Mod/材质保留，DH默认关闭，Voxy暂停。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1061,6 +1061,17 @@
         "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
+      ]
+    },
+    {
+      "path": "mods/tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
+      "category": "mods",
+      "name": "TaCZ: Refabricated · 猎场扩展枪械",
+      "size": 69035215,
+      "sha256": "7bac9734400fcef889efdba8b9aeedd7ef9582ba3d1311de439eb03c40620a45",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1j76DVHU/versions/PFmhVjJo/tacz-refabricated-1.0.1-neo1.2.0-hotfix%2Bmc1.21.1.jar"
       ]
     }
   ],
