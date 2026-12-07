@@ -1,12 +1,12 @@
 {
-  "version": "1.7.2",
-  "notes": "修复慢速下载仍在传输却被 90 秒总超时中断的问题：文件下载改为连续 60 秒未收到数据才超时。保留 GitHub 双镜像、BMCLAPI 和文件校验。先更新启动器，重开后同步游戏资源与万用皮肤补丁。",
-  "sha256": "56a5c9004f7cd325c1499f7f2cccda6238f1b98a5633a28fb64e0be89f9c3cd9",
-  "size": 10630656,
+  "version": "1.7.3",
+  "notes": "更新保留玩家自加的 Mod、光影和资源包，只维护服务器包自带文件。设置新增“重置游戏资源”：先备份现有资源和配置，再恢复默认包；存档、截图、皮肤与登录账号保留。",
+  "sha256": "e93531f1a4a7502aed6c244c70cc3d36f29578535645d626dd285038807f557b",
+  "size": 10639872,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.2-56a5c9004f7c.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.2-56a5c9004f7c.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.2-56a5c9004f7c.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.3-e93531f1a4a7.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.3-e93531f1a4a7.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.3-e93531f1a4a7.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "GitHub"
