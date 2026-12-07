@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "packName": "星穹方块 · Arclight 1.20.1",
+  "packSubtitle": "原版建筑主世界 × 模组冒险世界 × 插件小游戏",
+  "packVersion": "2026-12-07-0102",
+  "mcVersion": "1.20.1",
+  "forgeVersion": "47.4.28",
+  "versionId": "服务器",
+  "serverHost": "play.simpfun.cn",
+  "serverPort": 18027,
+  "announcement": "欢迎来到 Arclight 1.20.1 联机服！\n• 双世界体验：原版建筑主世界（不刷模组怪）+ 模组冒险世界（时钟菜单一键传送）\n• 核心玩法：机械动力 / 航空学飞船 / 卓越前线枪械 / Alex生物 / 假面骑士&奥特曼 / 麻将 / 开车 / 跳舞 / 搬东西 / 骑队友\n• 特色小游戏：CF僵尸猎场（倒地救援+复活币）、打网球、连锁挖矿、正盗版皮肤（/skin set <正版ID>）\n• 光影提示：已自动内置 9 款精选光影，进游戏按 K 或在视频设置里一键切换。",
+  "managedDirs": [
+    "mods",
+    "shaderpacks",
+    "resourcepacks"
+  ],
+  "forgeRuntime": {
+    "sha256": "9c33a9e267c217c85338f2939d1b0c7a2a02a55a4a5c95c973cf8e8075e42f87",
+    "size": 45814748,
+    "urls": [
+      "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c33a9e2-forge-1.20.1-47.4.28-runtime.zip",
+      "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c33a9e2-forge-1.20.1-47.4.28-runtime.zip",
+      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c33a9e2-forge-1.20.1-47.4.28-runtime.zip"
+    ]
+  },
+  "files": [
+    {
+      "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+      "category": "mods",
+      "name": "[Forge 1.20.1] 11.13.3",
+      "size": 553487,
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar"
+      ]
+    },
+    {
+      "path": "mods/Tokusatsu Hero Instrumentality Project-Evolution-1.3.5-all.jar",
+      "category": "mods",
+      "name": "Tokusatsu Hero Instrumentality Project Evolution 1.3.5",
+      "size": 14154183,
+      "sha256": "99bf3564e1fbce18077b53877cba82ad4b3506ce858e587e2c91fc6dc02bd442",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/vaTubpre/versions/U3xpF6Tp/Tokusatsu%20Hero%20Instrumentality%20Project-Evolution-1.3.5-all.jar"
+      ]
+    },
+    {
+      "path": "mods/alexsmobs-1.22.9.jar",
+      "category": "mods",
+      "name": "Alex's Mobs 1.22.9",
+      "size": 26350793,
+      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar"
+      ]
+    },
+    {
+      "path": "mods/car-forge-1.20.1-1.0.42.jar",
+      "category": "mods",
+      "name": "[FORGE][1.20.1] Ultimate Car Mod 1.20.1-1.0.42",
+      "size": 2666112,
+      "sha256": "6bdd086a59c421a6de80070dbf31805cdd51e0cc76d106a4df8932bc738ad79b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/DCPUF5Rv/versions/ImfnHW7F/car-forge-1.20.1-1.0.42.jar"
+      ]
+    },
+    {
+      "path": "mods/carryon-forge-1.20.1-2.1.2.7.jar",
+      "category": "mods",
+      "name": "Carry On 2.1.2.7",
+      "size": 439457,
+      "sha256": "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar"
+      ]
+    },
+    {
+      "path": "mods/citadel-2.6.3-1.20.1.jar",
+      "category": "mods",
+      "name": "Citadel 2.6.3",
+      "size": 3185275,
+      "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/create-1.20.1-6.0.8.jar",
+      "category": "mods",
+      "name": "Create 6.0.8 for mc1.20.1",
+      "size": 19170905,
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
+      ]
+    },
+    {
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "category": "mods",
+      "name": "curios-forge-5.14.1+1.20.1",
+      "size": 398066,
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "category": "mods",
+      "name": "[1.20.1] Embeddium 0.3.31",
+      "size": 1320675,
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "category": "mods",
+      "name": "2.2.7-b.build.50",
+      "size": 680255,
+      "sha256": "ffaac96e37e6fa950080e2eb4aa361aa8b7bd6c4370862f39893ac2d266d7c14",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/entityculling-forge-1.12.2-mc1.20.1.jar",
+      "category": "mods",
+      "name": "1.12.2-1.20.1 - Forge",
+      "size": 1529393,
+      "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar"
+      ]
+    },
+    {
+      "path": "mods/eureka-1201-1.6.4.jar",
+      "category": "mods",
+      "name": "[Forge 1.20.1] v1.6.4",
+      "size": 467753,
+      "sha256": "6b6ee629af07814dadb3416af3404f2fcabd293ca0be650f52035f1d4a755453",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/EO8aSHxh/versions/J1B6BA08/eureka-1201-1.6.4.jar"
+      ]
+    },
+    {
+      "path": "mods/faewulf_lib-forge-1.20.1-1.4.0.jar",
+      "category": "mods",
+      "name": "[Forge 1.20.1] Faewulf's Lib v1.4.0",
+      "size": 967412,
+      "sha256": "ad52abfcd724e7833de26f3a939d00ac31189e53a249a6e7c8b5c94b53e4a1aa",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/q4N9H96q/versions/ocmSZ2t8/faewulf_lib-forge-1.20.1-1.4.0.jar"
+      ]
+    },
+    {
+      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "category": "mods",
+      "name": "6.0.1 (Forge)",
+      "size": 123034,
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+      ]
+    },
+    {
+      "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "category": "mods",
+      "name": "Forge 1.20.1",
+      "size": 1045192,
+      "sha256": "6a7b96faf47ff6f925a0934795a3a61fca098fb82881f5be5b48bb6e18ab4019",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+      ]
+    },
+    {
+      "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+      "category": "mods",
+      "name": "15.75.0.244 for Forge 1.20.1",
+      "size": 6629966,
+      "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+      ]
+    },
+    {
+      "path": "mods/kotlinforforge-4.12.0-all.jar",
+      "category": "mods",
+      "name": "Kotlin for Forge 4.12.0",
+      "size": 7442998,
+      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar"
+      ]
+    },
+    {
+      "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
+      "category": "mods",
+      "name": "MezzConfig 0.7.1 for Forge 1.20.1",
+      "size": 387068,
+      "sha256": "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar"
+      ]
+    },
+    {
+      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "category": "mods",
+      "name": "Oculus mc1.20.1-1.8.0",
+      "size": 2851119,
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
+      ]
+    },
+    {
+      "path": "mods/piggyback-forge-1.20.1-1.1.1.jar",
+      "category": "mods",
+      "name": "[Forge 1.20.1] Piggyback v1.1.1",
+      "size": 974507,
+      "sha256": "cccd3842698c8a57951edada3cca8221d560f987362363ec855ba4338f4873b7",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/yP77bAiA/versions/bEsZeeqZ/piggyback-forge-1.20.1-1.1.1.jar"
+      ]
+    },
+    {
+      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "category": "mods",
+      "name": "1.0.2-rc1+1.20-forge",
+      "size": 181437,
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar"
+      ]
+    },
+    {
+      "path": "mods/riichi_mahjong_forge-0.2.0.jar",
+      "category": "mods",
+      "name": "riichi-mahjong-forge 0.2.0",
+      "size": 1849283,
+      "sha256": "4e5ecc9a10e6dec5ec63315de08af8eed7b5981650ad7d7e3207ef37572bea18",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/aUlSzMQ4/versions/pIz7rRVE/riichi_mahjong_forge-0.2.0.jar"
+      ]
+    },
+    {
+      "path": "mods/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar",
+      "category": "mods",
+      "name": "Superb Warfare 0.8.9.2-mc1.20.1",
+      "size": 42118965,
+      "sha256": "559930003f638080de648a8621821d785158768c3f69a762094ef4c8d3c4cc12",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Cd3DYqzn/versions/81Iyv9ao/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+      ]
+    },
+    {
+      "path": "mods/valkyrienskies-120-2.4.11.jar",
+      "category": "mods",
+      "name": "[Forge 1.20.1] v2.4.11",
+      "size": 27752937,
+      "sha256": "f99f24de62015451a047f90484cf9d25970cac350105b581c22b2d5247ebfd53",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/V5ujR2yw/versions/pOkdwuUh/valkyrienskies-120-2.4.11.jar"
+      ]
+    },
+    {
+      "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
+      "category": "mods",
+      "name": "Xaero's Minimap 26.6.0",
+      "size": 2196194,
+      "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar"
+      ]
+    },
+    {
+      "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "category": "mods",
+      "name": "Xaero's World Map 1.47.0",
+      "size": 1429424,
+      "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+      ]
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1p1.zip",
+      "category": "shaderpacks",
+      "name": "BSL v10.1p1",
+      "size": 1124713,
+      "sha256": "aca54360ec808b5c11e9a5bdaa5516ad9eaee494225c0199580103650bf74f59",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Q1vvjJYV/versions/llOjTDPW/BSL_v10.1p1.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Bliss-Shader-Unstable.zip",
+      "category": "shaderpacks",
+      "name": "Bliss-Shader-Unstable.zip",
+      "size": 1934011,
+      "sha256": "a08723e5697c74e1c85a56f193a99981fb3353990de9155dda25913f18a746b6",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Eclipse-Shader-Unstable.zip",
+      "category": "shaderpacks",
+      "name": "Eclipse-Shader-Unstable.zip",
+      "size": 47020925,
+      "sha256": "d0ebd28417746474b21fa6c494ede331927d771c9ffc789eed28027f22649b0b",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+      "category": "shaderpacks",
+      "name": "Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+      "size": 1386021,
+      "sha256": "dc3ff07ac630cc2d6c4dda7a5891531caa84698904dedd988dd1bfa021586560",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Sundial-Lite-main.zip",
+      "category": "shaderpacks",
+      "name": "Sundial-Lite-main.zip",
+      "size": 1350481,
+      "sha256": "fed5e5d7be6b59e742c0f16dcd26fb43c60f2e29b8fb6e6352fdf9766def1f4e",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/continuum-2.0-redux.zip",
+      "category": "shaderpacks",
+      "name": "continuum-2.0-redux.zip",
+      "size": 11921373,
+      "sha256": "decc4d983aa0ea35ef86e9d2832aeaf5b88fd9114e623d366ab077fecd096742",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/iterationRP Alpha 0.8.26 hotfix.zip",
+      "category": "shaderpacks",
+      "name": "iterationRP Alpha 0.8.26 hotfix.zip",
+      "size": 21879927,
+      "sha256": "b73e180401eca11bce696cf6e1697271ef332e6e7d6427a738efa446080693bc",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/photon-main.zip",
+      "category": "shaderpacks",
+      "name": "photon-main.zip",
+      "size": 8984644,
+      "sha256": "dd21b366ab0d2c2fc05118e7c83a16b8e769695fe659cd85862eca6ab6d4a1fa",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/photon-voxy-support.zip",
+      "category": "shaderpacks",
+      "name": "photon-voxy-support.zip",
+      "size": 8991162,
+      "sha256": "223bd02b82b09b168764d51ace71af1421e2de62831013426f8dffdfcca2c6ba",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/DetailedAnimationsXJustExpressions - 1.21.10 - 1.21.11 v15.zip",
+      "category": "resourcepacks",
+      "name": "Detailed Animations Reworked X Just Expressions Community Fork",
+      "size": 165678,
+      "sha256": "9af2f3f2f57506f4afac5fe7fdce547982395895e2f8c2f4dda0336c496aa06f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/9pR04wDX/versions/IezkpK5r/DetailedAnimationsXJustExpressions%20-%201.21.10%20-%201.21.11%20v15.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+      "category": "resourcepacks",
+      "name": "MandalasGUI 1.20.1 - 1.21.10",
+      "size": 726042,
+      "sha256": "a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/h6zxsNVF/versions/Z2ajDlEE/MandalasGUI%2BDakmode_1.21.6_v2.1.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/Stay True 1.21.5.zip",
+      "category": "resourcepacks",
+      "name": "Stay True 1.21.5.zip",
+      "size": 2252799,
+      "sha256": "c61397d8e9d1f15e069f718c0bd61c5c347be1f3e18603ea576dccb570302c82",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c61397d8-Stay_True_1.21.5.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c61397d8-Stay_True_1.21.5.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c61397d8-Stay_True_1.21.5.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/staytrue1.21.11-hotfix.zip",
+      "category": "resourcepacks",
+      "name": "staytrue1.21.11-hotfix.zip",
+      "size": 586456,
+      "sha256": "d7e24ff154dfac3c7699b5866a2afa42cd628f664259b5b5fa3e679f47c6d27a",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d7e24ff1-staytrue1.21.11-hotfix.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d7e24ff1-staytrue1.21.11-hotfix.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d7e24ff1-staytrue1.21.11-hotfix.zip"
+      ]
+    },
+    {
+      "path": "servers.dat",
+      "category": "config",
+      "name": "servers.dat",
+      "size": 16590,
+      "sha256": "75e990fe60ab5522dd6c6ae34f69af1762df67f38ebfb0e41ba646e5c869f154",
+      "preserve": true,
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/servers.dat",
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/servers.dat"
+      ]
+    },
+    {
+      "path": "options.txt",
+      "category": "config",
+      "name": "options.txt",
+      "size": 7105,
+      "sha256": "0e3ff070a8e8279899e7348d8aaa99cb304041958848648b176e9620586fc9ae",
+      "preserve": true,
+      "urls": [
+        "https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/options.txt",
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/options.txt"
+      ]
+    }
+  ]
+}
