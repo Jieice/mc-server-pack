@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "packName": "星穹方块 · Fabric 1.21.1 体验包",
+  "packSubtitle": "卓越前线移植 × 生物探索 × 插件棋牌",
+  "packVersion": "2026-12-07-fabric-preview-1",
+  "mcVersion": "1.21.1",
+  "loader": "fabric",
+  "loaderVersion": "0.19.5",
+  "javaMajor": 21,
+  "versionId": "服务器",
+  "serverHost": "127.0.0.1",
+  "serverPort": 25585,
+  "managedDirs": [
+    "mods",
+    "shaderpacks",
+    "resourcepacks"
+  ],
+  "announcement": "Fabric 1.21.1 独立体验包。正式服当前仍为 Forge；请先体验确认后再迁移。",
+  "javaRuntime": {
+    "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
+    "size": 49108427,
+    "urls": [
+      "https://gh-proxy.org/https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+      "https://ghfast.top/https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+      "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip"
+    ]
+  },
+  "files": [
+    {
+      "path": "mods/superbwarfare-1.21.1-0.8.9.2.jar",
+      "category": "mods",
+      "name": "Superb Warfare ReFabricated 1.21.1-0.8.9.2-final",
+      "size": 41318196,
+      "sha256": "35696b6b59a5daacdd0d4713950d53e783292c7f427128ff696cf33663dd04b9",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XU8zWdjt/versions/eHuVpkdf/superbwarfare-1.21.1-0.8.9.2.jar"
+      ]
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "category": "mods",
+      "name": "Fabric Language Kotlin 1.14.4+kotlin.2.5.0",
+      "size": 8344584,
+      "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
+      ]
+    },
+    {
+      "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+      "category": "mods",
+      "name": "Geckolib 4.9.6",
+      "size": 669054,
+      "sha256": "e43820bb3e833aa04d7ceeedbb577e7d09402494920dceb1c782ad5ebb64da8b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
+      ]
+    },
+    {
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "category": "mods",
+      "name": "Fabric API 0.116.19+1.21.1",
+      "size": 2453994,
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-fabric.jar",
+      "category": "mods",
+      "name": "Cloth Config API 15.0.140+fabric",
+      "size": 1157166,
+      "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "category": "mods",
+      "name": "Forge Config API Port v21.1.6-1.21.1-Fabric",
+      "size": 633065,
+      "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/trinkets-3.10.0.jar",
+      "category": "mods",
+      "name": "Trinkets 3.10.0",
+      "size": 272944,
+      "sha256": "349fd2aa8930b232050ee5304db55e4ef738b017971afe7c84acd589a95fda2f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar"
+      ]
+    },
+    {
+      "path": "mods/naturalist-2.0.7-fabric-1.21.1.jar",
+      "category": "mods",
+      "name": "Naturalist 2.0.7+1.21.1-fabric",
+      "size": 11281261,
+      "sha256": "fed1028027eb7335e52e9dc3e3805bc8eb7d02aae116d2464c27cb12479bc4fb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/F8BQNPWX/versions/VzAOvO8M/naturalist-2.0.7-fabric-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/crittersandcompanions-fabric-1.21.1-2.7.0.jar",
+      "category": "mods",
+      "name": "Critters and Companions 2.7.0",
+      "size": 4193551,
+      "sha256": "02f91e85b53cff8da257d74f3924f42f9ca44238d8a4c04d226470581c476341",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/p19ZPlZD/crittersandcompanions-fabric-1.21.1-2.7.0.jar"
+      ]
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "category": "mods",
+      "name": "YetAnotherConfigLib (YACL) 3.8.2+1.21.1-fabric",
+      "size": 1131265,
+      "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "category": "mods",
+      "name": "Architectury API 13.0.12+fabric",
+      "size": 600949,
+      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/carryon-fabric-1.21.1-2.2.6.13.jar",
+      "category": "mods",
+      "name": "Carry On 2.2.6",
+      "size": 365419,
+      "sha256": "76b57c1b25a0f3727fa7c3d6688f12c5fbdca346f2f3c7ec5d3d82575e43ca18",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/joEfVgkn/versions/iDV62vEU/carryon-fabric-1.21.1-2.2.6.13.jar"
+      ]
+    },
+    {
+      "path": "mods/piggyback-fabric-1.21.1-1.1.1.jar",
+      "category": "mods",
+      "name": "Piggyback 1.1.1",
+      "size": 343470,
+      "sha256": "334ca45fe5871ad04ee8d77e130e5faea309ca6ce71c53c8e1b94a6ce8ab3466",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/yP77bAiA/versions/j3jAeNOd/piggyback-fabric-1.21.1-1.1.1.jar"
+      ]
+    },
+    {
+      "path": "mods/faewulf_lib-fabric-1.21.1-1.4.0.jar",
+      "category": "mods",
+      "name": "Faewulf's Lib 1.4.0",
+      "size": 538688,
+      "sha256": "fce14a125380da9a05e0fefb5307e920f003305cc6e0a4ed06c9027d44846329",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/q4N9H96q/versions/qLKn3Ri3/faewulf_lib-fabric-1.21.1-1.4.0.jar"
+      ]
+    },
+    {
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Lithium mc1.21.1-0.15.4-fabric",
+      "size": 797454,
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "category": "mods",
+      "name": "FerriteCore 7.0.3-fabric",
+      "size": 123450,
+      "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/iris-fabric-1.8.8+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Iris Shaders 1.8.8+1.21.1-fabric",
+      "size": 2690177,
+      "sha256": "b5ad39a6cb113ca0a1765f06689f9f4b29ccd0c81247de90b06c42f5da1092f5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/zsoi0dso/iris-fabric-1.8.8%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/sodium-fabric-0.6.13+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Sodium mc1.21.1-0.6.13-fabric",
+      "size": 1297761,
+      "sha256": "e04599514d88e41765f710eeba59e3814909833396bc11b977f48fc2e7e50353",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/u1OEbNKx/sodium-fabric-0.6.13%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "category": "mods",
+      "name": "ImmediatelyFast 1.6.15+1.21.1-fabric",
+      "size": 342235,
+      "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
+      "category": "mods",
+      "name": "Entity Culling 1.12.2",
+      "size": 1533920,
+      "sha256": "6fb781713b49dfeabad53fdd40c83272bd3b97c42ee22572ed8b97fd0bb6c8d9",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/sbniofKw/entityculling-fabric-1.12.2-mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+      "category": "mods",
+      "name": "Dynamic FPS 3.11.4",
+      "size": 217532,
+      "sha256": "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "category": "mods",
+      "name": "ModernFix 5.25.1+mc1.21.1",
+      "size": 471258,
+      "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_model_features-3.3.15-1.21-fabric.jar",
+      "category": "mods",
+      "name": "[EMF] Entity Model Features 3.3.15-fabric-1.21",
+      "size": 664558,
+      "sha256": "432c42e1decd85bc9f2ab8b2877992e6cb642b31f9f74025dea72c23608fac95",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/4I1XuqiY/versions/bkfKyHa9/entity_model_features-3.3.15-1.21-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.8-1.21-fabric.jar",
+      "category": "mods",
+      "name": "[ETF] Entity Texture Features 7.2.8-fabric-1.21",
+      "size": 811242,
+      "sha256": "2e51816a41351c2eaaa62bb0b0bc7298f2fc28bb026c2e6dd9e419a5cfd9953e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/BVzZfTc1/versions/iC7wxIMr/entity_texture_features-7.2.8-1.21-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+      "category": "mods",
+      "name": "3D Skin Layers 1.11.4",
+      "size": 1914438,
+      "sha256": "af04f7c2d59aa72ff8c872a348b0e0eef65d25e1ae73bfe2abac0732a6709814",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/leawind_third_person-2.3.0-mc1.21-1.21.1-fabric.jar",
+      "category": "mods",
+      "name": "Leawind's Third Person 2.3.0",
+      "size": 443717,
+      "sha256": "9fafba9420d42af4c03b1ceb15ee316ebb0e5d9f993ad56984a743129865ad66",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/S3D3QF0M/versions/8yVLWc99/leawind_third_person-2.3.0-mc1.21-1.21.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
+      "category": "mods",
+      "name": "LambDynamicLights - Dynamic Lights 4.8.11+1.21.1",
+      "size": 2023375,
+      "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "category": "mods",
+      "name": "Jade 🔍 15.10.6+fabric",
+      "size": 740746,
+      "sha256": "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar"
+      ]
+    },
+    {
+      "path": "mods/jei-1.21.1-fabric-19.54.0.429.jar",
+      "category": "mods",
+      "name": "Just Enough Items (JEI) 19.54.0.429",
+      "size": 1889124,
+      "sha256": "ce3fda03ad20653639f07230fafc3d0c174ad9217efd33688c268165eee432e3",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/OuvMPbUp/jei-1.21.1-fabric-19.54.0.429.jar"
+      ]
+    },
+    {
+      "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "category": "mods",
+      "name": "Xaero's Minimap fabric-1.21.1-26.6.0",
+      "size": 2234556,
+      "sha256": "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar"
+      ]
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "category": "mods",
+      "name": "Xaero's World Map fabric-1.21.1-1.47.0",
+      "size": 1456162,
+      "sha256": "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar"
+      ]
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+      "category": "mods",
+      "name": "Emotecraft 2.4.12+1.21.1-fabric",
+      "size": 863362,
+      "sha256": "633a77711f650dbf0bd071a43c086b7946d6e117b28ac1a414d038ea7b339f7c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/pZ2wrerK/versions/daqt5qcK/emotecraft-for-MC1.21.1-2.4.12-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/modmenu-11.0.5.jar",
+      "category": "mods",
+      "name": "Mod Menu 11.0.5",
+      "size": 975846,
+      "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar"
+      ]
+    },
+    {
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "category": "mods",
+      "name": "Text Placeholder API 2.4.2+1.21",
+      "size": 232325,
+      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1p1.zip",
+      "category": "shaderpacks",
+      "name": "BSL v10.1p1",
+      "size": 1124713,
+      "sha256": "aca54360ec808b5c11e9a5bdaa5516ad9eaee494225c0199580103650bf74f59",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Q1vvjJYV/versions/llOjTDPW/BSL_v10.1p1.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Bliss-Shader-Unstable.zip",
+      "category": "shaderpacks",
+      "name": "Bliss-Shader-Unstable.zip",
+      "size": 1934011,
+      "sha256": "a08723e5697c74e1c85a56f193a99981fb3353990de9155dda25913f18a746b6",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Eclipse-Shader-Unstable.zip",
+      "category": "shaderpacks",
+      "name": "Eclipse-Shader-Unstable.zip",
+      "size": 47020925,
+      "sha256": "d0ebd28417746474b21fa6c494ede331927d771c9ffc789eed28027f22649b0b",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+      "category": "shaderpacks",
+      "name": "Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+      "size": 1386021,
+      "sha256": "dc3ff07ac630cc2d6c4dda7a5891531caa84698904dedd988dd1bfa021586560",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Sundial-Lite-main.zip",
+      "category": "shaderpacks",
+      "name": "Sundial-Lite-main.zip",
+      "size": 1350481,
+      "sha256": "fed5e5d7be6b59e742c0f16dcd26fb43c60f2e29b8fb6e6352fdf9766def1f4e",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/continuum-2.0-redux.zip",
+      "category": "shaderpacks",
+      "name": "continuum-2.0-redux.zip",
+      "size": 11921373,
+      "sha256": "decc4d983aa0ea35ef86e9d2832aeaf5b88fd9114e623d366ab077fecd096742",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/iterationRP Alpha 0.8.26 hotfix.zip",
+      "category": "shaderpacks",
+      "name": "iterationRP Alpha 0.8.26 hotfix.zip",
+      "size": 21879927,
+      "sha256": "b73e180401eca11bce696cf6e1697271ef332e6e7d6427a738efa446080693bc",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/photon-main.zip",
+      "category": "shaderpacks",
+      "name": "photon-main.zip",
+      "size": 8984644,
+      "sha256": "dd21b366ab0d2c2fc05118e7c83a16b8e769695fe659cd85862eca6ab6d4a1fa",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/photon-voxy-support.zip",
+      "category": "shaderpacks",
+      "name": "photon-voxy-support.zip",
+      "size": 8991162,
+      "sha256": "223bd02b82b09b168764d51ace71af1421e2de62831013426f8dffdfcca2c6ba",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/StarCube-Menu-Fabric-1.0.zip",
+      "name": "星穹菜单与中文牌面 · Fabric 1.21.1",
+      "category": "resourcepacks",
+      "preserve": false,
+      "sha256": "75de57c08bd1a697f0993ece50a27b8957361a2c51341ec914890717eff13fc4",
+      "sha1": "334ae27a15a668857656dbed6de8d3fb721efe0d",
+      "size": 2618623,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip"
+      ]
+    },
+    {
+      "path": "options.txt",
+      "name": "中文与键位默认设置",
+      "category": "config",
+      "preserve": true,
+      "sha256": "2f581708967acaf40fa80a88cd1bbb5628724b1a38294fade2d34a09441e5f4c",
+      "sha1": "450980a2a5290f6e53c7522b06c323785e420268",
+      "size": 6997,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
+      ]
+    }
+  ],
+  "forgeRuntime": {
+    "sha256": "7b66195f47f4e50b5e7b08394b4792ff427bb9b8603d3aff9258b60272dbd288",
+    "sha1": "0f5681419df2c72a24515d14c1021511a7b65b4f",
+    "size": 4231569,
+    "urls": [
+      "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip",
+      "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip",
+      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip"
+    ]
+  }
+}
