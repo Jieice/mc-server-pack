@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Fabric 1.21.1 体验包",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-07-fabric-stable-4",
+  "packVersion": "2026-12-07-fabric-stable-5",
   "mcVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.19.5",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "Fabric 1.21.1：补充门窗围栏楼梯、建筑魔杖、日常便利、农夫乐事和草药茶饮；动物继续使用 Naturalist，加入 FTB 任务书，进服同步适配教程。枪械保留卓越前线，不加入 TACZ 和 YSM。请退出游戏后从现有启动器同步资源，无需重新下载 EXE。DH远景默认关闭，自定义材质与个人设置保留。",
+  "announcement": "Fabric 1.21.1：新增客户端万用皮肤补丁 CustomSkinLoader 15.1；保留门窗围栏楼梯、建筑魔杖、日常便利、农夫乐事和草药茶饮，FTB 任务书进服同步适配教程。枪械保留卓越前线，不加入 TACZ 和 YSM。请退出游戏后从现有启动器同步资源，无需重新下载 EXE。Voxy 移植暂停，DH 远景默认关闭，自定义材质与个人设置保留。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -837,6 +837,17 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "category": "mods",
+      "name": "CustomSkinLoader 15.1-Universal",
+      "size": 222917,
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar"
       ]
     },
     {
