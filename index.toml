@@ -192,5 +192,5 @@ preserve = true
 
 [[files]]
 file = "mods/starcube-client-1-0-0.pw.toml"
-hash = "48a3847d78836f9c92818d0ef5f24c8c7db90b34d7681c7730416f6f15fdf31c"
+hash = "aff7285ec6145fd8847fc57611fea57613a3b1d5ca20c20539dd669688a0b876"
 metafile = true

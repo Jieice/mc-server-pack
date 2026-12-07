@@ -1,8 +1,8 @@
 name = "StarCube Client Fixes"
-filename = "StarCube-Client-1.0.0.jar"
+filename = "StarCube-Client-1.0.1.jar"
 side = "client"
 
 [download]
-url = "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/de952e75-StarCube-Client-1.0.0.jar"
+url = "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c7ceb8a1-StarCube-Client-1.0.1.jar"
 hash-format = "sha256"
-hash = "de952e7578c49d5ded9bcfebd3b01f7b92273b1b6827dd1b20e6633684b692bc"
+hash = "c7ceb8a1fe5fa45f6eb7b3443dadd88ef4b6cbc2db3a0527d0a0e0865f80bbf6"

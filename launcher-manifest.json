@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · Arclight 1.20.1",
   "packSubtitle": "建筑主世界 × 模组冒险 × 僵尸猎场与休闲俱乐部",
-  "packVersion": "2026-12-07-club-3",
+  "packVersion": "2026-12-07-club-3r1",
   "mcVersion": "1.20.1",
   "forgeVersion": "47.4.28",
   "versionId": "服务器",
   "serverHost": "play.simpfun.cn",
   "serverPort": 18027,
-  "announcement": "星穹方块 · 星港俱乐部二期\n• 星港大卡片菜单、中文麻将牌与扑克牌\n• 棋牌随处开房：真人匹配、好友房、规则投票；麻将人机练习单独选择\n• 三片网球场、三张九球台；猎场扩大为三个工业区域，支持六人\n• 修正枪械换弹/热成像与光影重载/开关的按键冲突\n• 保留完整日麻Mod，新增中文休闲麻将插件\n• 继续使用启动器v1.5.0，不需重新下载EXE；关闭游戏后点更新\n• 服务端新代码和场地需服主面板重启后生效",
+  "announcement": "修正版：客户端修正Mod 1.0.1补齐pack.mcmeta，修复ResourcePackInfo加载警告。退出游戏后点更新，无需重发EXE。\n星穹方块 · 星港俱乐部二期\n• 星港大卡片菜单、中文麻将牌与扑克牌\n• 棋牌随处开房：真人匹配、好友房、规则投票；麻将人机练习单独选择\n• 三片网球场、三张九球台；猎场扩大为三个工业区域，支持六人\n• 修正枪械换弹/热成像与光影重载/开关的按键冲突\n• 保留完整日麻Mod，新增中文休闲麻将插件\n• 继续使用启动器v1.5.0，不需重新下载EXE；关闭游戏后点更新\n• 服务端插件与场地已于12月7日14:33完成加载",
   "managedDirs": [
     "mods",
     "shaderpacks",
@@ -607,17 +607,17 @@
       ]
     },
     {
-      "path": "mods/StarCube-Client-1.0.0.jar",
+      "path": "mods/StarCube-Client-1.0.1.jar",
       "category": "mods",
-      "name": "星穹方块客户端按键修正 1.0.0",
+      "name": "星穹方块客户端按键修正 1.0.1",
       "preserve": false,
-      "sha256": "de952e7578c49d5ded9bcfebd3b01f7b92273b1b6827dd1b20e6633684b692bc",
-      "sha1": "bd2b4f1bf25c24f22cbcce7cb7c4b5bdf4b7e974",
-      "size": 3165,
+      "sha256": "c7ceb8a1fe5fa45f6eb7b3443dadd88ef4b6cbc2db3a0527d0a0e0865f80bbf6",
+      "sha1": "7cda71509682087e6d1f9dd257c899d567199439",
+      "size": 3360,
       "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/de952e75-StarCube-Client-1.0.0.jar",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/de952e75-StarCube-Client-1.0.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/de952e75-StarCube-Client-1.0.0.jar"
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c7ceb8a1-StarCube-Client-1.0.1.jar",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c7ceb8a1-StarCube-Client-1.0.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c7ceb8a1-StarCube-Client-1.0.1.jar"
       ]
     }
   ],
