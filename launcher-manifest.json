@@ -1,313 +1,755 @@
 {
   "schemaVersion": 1,
-  "packName": "星穹方块 · Arclight 1.20.1",
-  "packSubtitle": "建筑主世界 × 模组冒险 × 僵尸猎场与休闲俱乐部",
-  "packVersion": "2026-12-07-club-3r1",
-  "mcVersion": "1.20.1",
-  "forgeVersion": "47.4.28",
+  "packName": "星穹方块 · Fabric 1.21.1",
+  "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
+  "packVersion": "2026-12-07-fabric-stable-1",
+  "mcVersion": "1.21.1",
+  "loader": "fabric",
+  "loaderVersion": "0.19.5",
+  "javaMajor": 21,
   "versionId": "服务器",
   "serverHost": "play.simpfun.cn",
   "serverPort": 18027,
-  "announcement": "修正版：客户端修正Mod 1.0.1补齐pack.mcmeta，修复ResourcePackInfo加载警告。退出游戏后点更新，无需重发EXE。\n星穹方块 · 星港俱乐部二期\n• 星港大卡片菜单、中文麻将牌与扑克牌\n• 棋牌随处开房：真人匹配、好友房、规则投票；麻将人机练习单独选择\n• 三片网球场、三张九球台；猎场扩大为三个工业区域，支持六人\n• 修正枪械换弹/热成像与光影重载/开关的按键冲突\n• 保留完整日麻Mod，新增中文休闲麻将插件\n• 继续使用启动器v1.5.0，不需重新下载EXE；关闭游戏后点更新\n• 服务端插件与场地已于12月7日14:33完成加载",
   "managedDirs": [
     "mods",
     "shaderpacks",
     "resourcepacks"
   ],
-  "forgeRuntime": {
-    "sha256": "9c33a9e267c217c85338f2939d1b0c7a2a02a55a4a5c95c973cf8e8075e42f87",
-    "size": 45814748,
+  "announcement": "正式服已升级至 Fabric 1.21.1。请退出游戏，在现有 v1.7.0 启动器内更新资源；启动器会安装 Java 21 与 Fabric 核心，并自动清理旧 Forge 模组，无需重新下载 EXE。枪械、军车军机保留卓越前线，建筑保留方块小镇，料理保留森罗厨房与酒馆，动物保留 Naturalist，保留东方女仆。模组世界使用 FreeTerraForged 宏伟大世界地形；棋牌、球类与猎场继续由插件提供。",
+  "javaRuntime": {
+    "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
+    "size": 49108427,
     "urls": [
-      "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c33a9e2-forge-1.20.1-47.4.28-runtime.zip",
-      "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c33a9e2-forge-1.20.1-47.4.28-runtime.zip",
-      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c33a9e2-forge-1.20.1-47.4.28-runtime.zip"
+      "https://gh-proxy.org/https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+      "https://ghfast.top/https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+      "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip"
     ]
   },
   "files": [
     {
-      "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+      "path": "mods/superbwarfare-1.21.1-0.8.9.2.jar",
       "category": "mods",
-      "name": "[Forge 1.20.1] 11.13.3",
-      "size": 553487,
-      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "name": "Superb Warfare ReFabricated 1.21.1-0.8.9.2-final",
+      "size": 41318196,
+      "sha256": "35696b6b59a5daacdd0d4713950d53e783292c7f427128ff696cf33663dd04b9",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar"
+        "https://cdn.modrinth.com/data/XU8zWdjt/versions/eHuVpkdf/superbwarfare-1.21.1-0.8.9.2.jar"
       ]
     },
     {
-      "path": "mods/Tokusatsu Hero Instrumentality Project-Evolution-1.3.5-all.jar",
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
       "category": "mods",
-      "name": "Tokusatsu Hero Instrumentality Project Evolution 1.3.5",
-      "size": 14154183,
-      "sha256": "99bf3564e1fbce18077b53877cba82ad4b3506ce858e587e2c91fc6dc02bd442",
+      "name": "Fabric Language Kotlin 1.14.4+kotlin.2.5.0",
+      "size": 8344584,
+      "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/vaTubpre/versions/U3xpF6Tp/Tokusatsu%20Hero%20Instrumentality%20Project-Evolution-1.3.5-all.jar"
+        "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
       ]
     },
     {
-      "path": "mods/alexsmobs-1.22.9.jar",
+      "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
       "category": "mods",
-      "name": "Alex's Mobs 1.22.9",
-      "size": 26350793,
-      "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+      "name": "Geckolib 4.9.6",
+      "size": 669054,
+      "sha256": "e43820bb3e833aa04d7ceeedbb577e7d09402494920dceb1c782ad5ebb64da8b",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar"
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
       ]
     },
     {
-      "path": "mods/car-forge-1.20.1-1.0.42.jar",
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
       "category": "mods",
-      "name": "[FORGE][1.20.1] Ultimate Car Mod 1.20.1-1.0.42",
-      "size": 2666112,
-      "sha256": "6bdd086a59c421a6de80070dbf31805cdd51e0cc76d106a4df8932bc738ad79b",
+      "name": "Fabric API 0.116.19+1.21.1",
+      "size": 2453994,
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/DCPUF5Rv/versions/ImfnHW7F/car-forge-1.20.1-1.0.42.jar"
+        "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
       ]
     },
     {
-      "path": "mods/carryon-forge-1.20.1-2.1.2.7.jar",
+      "path": "mods/cloth-config-15.0.140-fabric.jar",
       "category": "mods",
-      "name": "Carry On 2.1.2.7",
-      "size": 439457,
-      "sha256": "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613",
+      "name": "Cloth Config API 15.0.140+fabric",
+      "size": 1157166,
+      "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar"
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar"
       ]
     },
     {
-      "path": "mods/citadel-2.6.3-1.20.1.jar",
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
       "category": "mods",
-      "name": "Citadel 2.6.3",
-      "size": 3185275,
-      "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+      "name": "Forge Config API Port v21.1.6-1.21.1-Fabric",
+      "size": 633065,
+      "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar"
+        "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
       ]
     },
     {
-      "path": "mods/create-1.20.1-6.0.8.jar",
+      "path": "mods/trinkets-3.10.0.jar",
       "category": "mods",
-      "name": "Create 6.0.8 for mc1.20.1",
-      "size": 19170905,
-      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+      "name": "Trinkets 3.10.0",
+      "size": 272944,
+      "sha256": "349fd2aa8930b232050ee5304db55e4ef738b017971afe7c84acd589a95fda2f",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
+        "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar"
       ]
     },
     {
-      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "path": "mods/naturalist-2.0.7-fabric-1.21.1.jar",
       "category": "mods",
-      "name": "curios-forge-5.14.1+1.20.1",
-      "size": 398066,
-      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "name": "Naturalist 2.0.7+1.21.1-fabric",
+      "size": 11281261,
+      "sha256": "fed1028027eb7335e52e9dc3e3805bc8eb7d02aae116d2464c27cb12479bc4fb",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+        "https://cdn.modrinth.com/data/F8BQNPWX/versions/VzAOvO8M/naturalist-2.0.7-fabric-1.21.1.jar"
       ]
     },
     {
-      "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+      "path": "mods/carryon-fabric-1.21.1-2.2.6.13.jar",
       "category": "mods",
-      "name": "[1.20.1] Embeddium 0.3.31",
-      "size": 1320675,
-      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "name": "Carry On 2.2.6",
+      "size": 365419,
+      "sha256": "76b57c1b25a0f3727fa7c3d6688f12c5fbdca346f2f3c7ec5d3d82575e43ca18",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar"
+        "https://cdn.modrinth.com/data/joEfVgkn/versions/iDV62vEU/carryon-fabric-1.21.1-2.2.6.13.jar"
       ]
     },
     {
-      "path": "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar",
+      "path": "mods/piggyback-fabric-1.21.1-1.1.1.jar",
       "category": "mods",
-      "name": "2.2.7-b.build.50",
-      "size": 680255,
-      "sha256": "ffaac96e37e6fa950080e2eb4aa361aa8b7bd6c4370862f39893ac2d266d7c14",
+      "name": "Piggyback 1.1.1",
+      "size": 343470,
+      "sha256": "334ca45fe5871ad04ee8d77e130e5faea309ca6ce71c53c8e1b94a6ce8ab3466",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/pZ2wrerK/versions/2f5mEUPY/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.jar"
+        "https://cdn.modrinth.com/data/yP77bAiA/versions/j3jAeNOd/piggyback-fabric-1.21.1-1.1.1.jar"
       ]
     },
     {
-      "path": "mods/entityculling-forge-1.12.2-mc1.20.1.jar",
+      "path": "mods/faewulf_lib-fabric-1.21.1-1.4.0.jar",
       "category": "mods",
-      "name": "1.12.2-1.20.1 - Forge",
-      "size": 1529393,
-      "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d",
+      "name": "Faewulf's Lib 1.4.0",
+      "size": 538688,
+      "sha256": "fce14a125380da9a05e0fefb5307e920f003305cc6e0a4ed06c9027d44846329",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar"
+        "https://cdn.modrinth.com/data/q4N9H96q/versions/qLKn3Ri3/faewulf_lib-fabric-1.21.1-1.4.0.jar"
       ]
     },
     {
-      "path": "mods/eureka-1201-1.6.4.jar",
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
       "category": "mods",
-      "name": "[Forge 1.20.1] v1.6.4",
-      "size": 467753,
-      "sha256": "6b6ee629af07814dadb3416af3404f2fcabd293ca0be650f52035f1d4a755453",
+      "name": "Lithium mc1.21.1-0.15.4-fabric",
+      "size": 797454,
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/EO8aSHxh/versions/J1B6BA08/eureka-1201-1.6.4.jar"
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar"
       ]
     },
     {
-      "path": "mods/faewulf_lib-forge-1.20.1-1.4.0.jar",
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
       "category": "mods",
-      "name": "[Forge 1.20.1] Faewulf's Lib v1.4.0",
-      "size": 967412,
-      "sha256": "ad52abfcd724e7833de26f3a939d00ac31189e53a249a6e7c8b5c94b53e4a1aa",
+      "name": "FerriteCore 7.0.3-fabric",
+      "size": 123450,
+      "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/q4N9H96q/versions/ocmSZ2t8/faewulf_lib-forge-1.20.1-1.4.0.jar"
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar"
       ]
     },
     {
-      "path": "mods/ferritecore-6.0.1-forge.jar",
+      "path": "mods/yuushya-1.21.0-fabric-2.2.3.jar",
       "category": "mods",
-      "name": "6.0.1 (Forge)",
-      "size": 123034,
-      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "name": "Yuushya Townscape 2.2.3",
+      "size": 23385785,
+      "sha256": "481524ec91a6cb77d7995ea87017c6669a2ba781c8f7849630517a94fa6c8a07",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar"
+        "https://cdn.modrinth.com/data/lfVtagkm/versions/J5eH5hyi/yuushya-1.21.0-fabric-2.2.3.jar"
       ]
     },
     {
-      "path": "mods/geckolib-forge-1.20.1-4.7.4.jar",
+      "path": "mods/architectury-13.0.12-fabric.jar",
       "category": "mods",
-      "name": "Forge 1.20.1",
-      "size": 1013210,
-      "sha256": "6ccdc4001520a098f0af16cebcabc2edde655a64ca39f7acd1e4c90e31bc5164",
+      "name": "Architectury API 13.0.12+fabric",
+      "size": 600949,
+      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/DGATwRuj/geckolib-forge-1.20.1-4.7.4.jar"
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
       ]
     },
     {
-      "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+      "path": "mods/yuushya-modelling-1.21.0-fabric-2.2.0.jar",
       "category": "mods",
-      "name": "15.75.0.244 for Forge 1.20.1",
-      "size": 6629966,
-      "sha256": "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c",
+      "name": "Yuushya Modelling 2.2.0",
+      "size": 377703,
+      "sha256": "5fc50a855011e7f0884ee47abe8175763f8fe7eb021e4b16e3f87f0798c26507",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar"
+        "https://cdn.modrinth.com/data/RxVV6ldg/versions/tjRQ2XTt/yuushya-modelling-1.21.0-fabric-2.2.0.jar"
       ]
     },
     {
-      "path": "mods/kotlinforforge-4.12.0-all.jar",
+      "path": "mods/Patchouli-1.21.1-93-FABRIC.jar",
       "category": "mods",
-      "name": "Kotlin for Forge 4.12.0",
-      "size": 7442998,
-      "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+      "name": "Patchouli 1.21.1-93-fabric",
+      "size": 861256,
+      "sha256": "e47e08397078ad152a61fb95a5dfd4f86f3a3b8b21b131025d3adbfe96538c3a",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar"
+        "https://cdn.modrinth.com/data/nU0bVIaL/versions/XIjNwQkI/Patchouli-1.21.1-93-FABRIC.jar"
       ]
     },
     {
-      "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
+      "path": "mods/kaleidoscope_cookery-1.7.0.3-fabric+mc1.21.1.jar",
       "category": "mods",
-      "name": "MezzConfig 0.7.1 for Forge 1.20.1",
-      "size": 387068,
-      "sha256": "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c",
+      "name": "Kaleidoscope Cookery Refabricated 1.7.0.3-fabric+mc1.21.1",
+      "size": 6110605,
+      "sha256": "95b4a707f995beaad363201262da63ad08f3b50f70b3d177221a70ce9d774bf5",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar"
+        "https://cdn.modrinth.com/data/Ct11Kuii/versions/mmKVhQxL/kaleidoscope_cookery-1.7.0.3-fabric%2Bmc1.21.1.jar"
       ]
     },
     {
-      "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+      "path": "mods/kaleidoscope_tavern-1.2.0.15-fabric+mc1.21.1.jar",
       "category": "mods",
-      "name": "Oculus mc1.20.1-1.8.0",
-      "size": 2851119,
-      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "name": "Kaleidoscope Tavern Refabricated 1.2.0.15-fabric+mc1.21.1",
+      "size": 1912226,
+      "sha256": "004386b47a5dd133cc40707879a6dd1a6a79cd0befcac0b1ff8cddb6e4cb0faf",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar"
+        "https://cdn.modrinth.com/data/UMblNdlF/versions/VM9TCLAb/kaleidoscope_tavern-1.2.0.15-fabric%2Bmc1.21.1.jar"
       ]
     },
     {
-      "path": "mods/piggyback-forge-1.20.1-1.1.1.jar",
+      "path": "mods/letsdo-meadow-fabric-1.4.11.jar",
       "category": "mods",
-      "name": "[Forge 1.20.1] Piggyback v1.1.1",
-      "size": 974507,
-      "sha256": "cccd3842698c8a57951edada3cca8221d560f987362363ec855ba4338f4873b7",
+      "name": "[Let's Do] Meadow 1.4.11",
+      "size": 2264586,
+      "sha256": "bbddc43434971d8007a6c20b537a226536d5e2817e184abb06e26af67ea5e3aa",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/yP77bAiA/versions/bEsZeeqZ/piggyback-forge-1.20.1-1.1.1.jar"
+        "https://cdn.modrinth.com/data/ra7o6Sl7/versions/XfL38dSg/letsdo-meadow-fabric-1.4.11.jar"
       ]
     },
     {
-      "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "path": "mods/letsdo-foundation-fabric-1.1.0.jar",
       "category": "mods",
-      "name": "1.0.2-rc1+1.20-forge",
-      "size": 181437,
-      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "name": "[Let's Do] Foundation 1.1.0-fabric",
+      "size": 757023,
+      "sha256": "84f9f0633c66bf3825f203a2b57920e4632759010cb31a0acc9d76a040b48976",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar"
+        "https://cdn.modrinth.com/data/fUmGbGfK/versions/m8xoJDLo/letsdo-foundation-fabric-1.1.0.jar"
       ]
     },
     {
-      "path": "mods/riichi_mahjong_forge-0.2.0.jar",
+      "path": "mods/letsdo-beachparty-fabric-2.1.5.jar",
       "category": "mods",
-      "name": "riichi-mahjong-forge 0.2.0",
-      "size": 1849283,
-      "sha256": "4e5ecc9a10e6dec5ec63315de08af8eed7b5981650ad7d7e3207ef37572bea18",
+      "name": "[Let's Do] Beachparty 2.1.5",
+      "size": 7718934,
+      "sha256": "36d85456d2df3d563698258a982fcfeb24e3660160b00f1dc846120ca9ffab0d",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/aUlSzMQ4/versions/pIz7rRVE/riichi_mahjong_forge-0.2.0.jar"
+        "https://cdn.modrinth.com/data/GyKzAh3l/versions/jeZE0Qav/letsdo-beachparty-fabric-2.1.5.jar"
       ]
     },
     {
-      "path": "mods/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar",
+      "path": "mods/freeterraforged-1.0.0-fabric-1.21.1.jar",
       "category": "mods",
-      "name": "Superb Warfare 0.8.9.2-mc1.20.1",
-      "size": 42118965,
-      "sha256": "559930003f638080de648a8621821d785158768c3f69a762094ef4c8d3c4cc12",
+      "name": "FreeTerraForged 1.0.0",
+      "size": 1907006,
+      "sha256": "243007e5f7aee168e4b31fae75f38e5261dc156c392cdd03cad5326376a112d5",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/Cd3DYqzn/versions/81Iyv9ao/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+        "https://cdn.modrinth.com/data/4ZFPRF02/versions/WUfPzqnU/freeterraforged-1.0.0-fabric-1.21.1.jar"
       ]
     },
     {
-      "path": "mods/valkyrienskies-120-2.4.11.jar",
+      "path": "mods/exposure-fabric-1.21.1-1.9.21.jar",
       "category": "mods",
-      "name": "[Forge 1.20.1] v2.4.11",
-      "size": 27752937,
-      "sha256": "f99f24de62015451a047f90484cf9d25970cac350105b581c22b2d5247ebfd53",
+      "name": "Exposure 1.9.21",
+      "size": 1995103,
+      "sha256": "47e90132bd795de7317efab50d22dfd997ac569fa684ee84c5a89a51f27129f8",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/V5ujR2yw/versions/pOkdwuUh/valkyrienskies-120-2.4.11.jar"
+        "https://cdn.modrinth.com/data/hB899VmG/versions/V8jUhCBa/exposure-fabric-1.21.1-1.9.21.jar"
       ]
     },
     {
-      "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
+      "path": "mods/kaleidoscopedoll-1.21.1-fabric-1.0.9.jar",
       "category": "mods",
-      "name": "Xaero's Minimap 26.6.0",
-      "size": 2196194,
-      "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
+      "name": "Kaleidoscope Doll 1.0.9",
+      "size": 2011642,
+      "sha256": "8ae8da6a20b5cece33e79c6a7fb8477e64ca08343eec3ccde1bd869f62d0ae57",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar"
+        "https://cdn.modrinth.com/data/vQLjjxNs/versions/4oeiQyIt/kaleidoscopedoll-1.21.1-fabric-1.0.9.jar"
       ]
     },
     {
-      "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+      "path": "mods/stardew_fishing-fabric-1.21.1-3.8.1-fabric.jar",
       "category": "mods",
-      "name": "Xaero's World Map 1.47.0",
-      "size": 1429424,
-      "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
+      "name": "Stardew Fishing Fabric 3.8.1-fabric",
+      "size": 668278,
+      "sha256": "a174b48b8c9ae2344f615c2c2149696d1fe5997596ae24ce0ce48c1589318082",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+        "https://cdn.modrinth.com/data/9wJhd9x6/versions/7WwPYET0/stardew_fishing-fabric-1.21.1-3.8.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/waystones-fabric-1.21.1-21.1.48.jar",
+      "category": "mods",
+      "name": "Waystones 21.1.48+fabric-1.21.1",
+      "size": 1284831,
+      "sha256": "f2a170b9171eaf48bff698a34c5b9c3f3483a8a2a79b0564f61098d94f1a4fd0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
+      ]
+    },
+    {
+      "path": "mods/balm-fabric-1.21.1-21.0.68.jar",
+      "category": "mods",
+      "name": "Balm 21.0.68+fabric-1.21.1",
+      "size": 808195,
+      "sha256": "a45f04cb12cc3e46018e8e06afb486b02a3672d9761304441a23ce167e940c24",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/MBAkmtvl/versions/miz9Tmdt/balm-fabric-1.21.1-21.0.68.jar"
+      ]
+    },
+    {
+      "path": "mods/artifacts-fabric-13.2.4.jar",
+      "category": "mods",
+      "name": "Artifacts 13.2.4",
+      "size": 1487812,
+      "sha256": "d8dee0003b294039c3ae8b1be09da3eb402a288690664005106f852f67e6502f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/cTss6Iq4/artifacts-fabric-13.2.4.jar"
+      ]
+    },
+    {
+      "path": "mods/travelersbackpack-fabric-1.21.1-10.1.40.jar",
+      "category": "mods",
+      "name": "Traveler's Backpack 1.21.1-10.1.40",
+      "size": 1529427,
+      "sha256": "99aa02d697ecba5aafd069ad8b3d362ec1255c0fc301722432a8c2d34638bf73",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/rlloIFEV/versions/q2nboqiM/travelersbackpack-fabric-1.21.1-10.1.40.jar"
+      ]
+    },
+    {
+      "path": "mods/cardinal-components-api-6.1.3.jar",
+      "category": "mods",
+      "name": "Cardinal Components API 6.1.3",
+      "size": 229645,
+      "sha256": "302a8a4bc2e34cbffaf61af75ab5de47c06bfa159436665870ae61092b0f69a2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/K01OU20C/versions/nLsCe2VD/cardinal-components-api-6.1.3.jar"
+      ]
+    },
+    {
+      "path": "mods/toms_storage_fabric-1.21-2.4.2.jar",
+      "category": "mods",
+      "name": "Tom's Simple Storage Mod 1.21-2.4.2-fabric",
+      "size": 1971384,
+      "sha256": "a5e806feef6f538ecaf030dd812d0f7d377188b7673697af08c671b0c500311e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XZNI4Cpy/versions/nhRuPk5W/toms_storage_fabric-1.21-2.4.2.jar"
+      ]
+    },
+    {
+      "path": "mods/polymorph-fabric-1.1.0+1.21.1.jar",
+      "category": "mods",
+      "name": "Polymorph 1.1.0+1.21.1",
+      "size": 320928,
+      "sha256": "bc47b33c864b463167998680c296f513e6d06b42de6db03db0f274ae1f2ee671",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/tagwiZkJ/versions/Ng5Y6KVo/polymorph-fabric-1.1.0%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/NaturesCompass-1.21.1-2.6.0-fabric.jar",
+      "category": "mods",
+      "name": "Nature's Compass 1.21.1-2.6.0-fabric",
+      "size": 233392,
+      "sha256": "ca49039369a0d8a9b8ab0a9e03e838c8ac1a5c7724756ec42762c54e80ed87a3",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fPetb5Kh/versions/dtrDpgsF/NaturesCompass-1.21.1-2.6.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/ExplorersCompass-1.21.1-2.6.0-fabric.jar",
+      "category": "mods",
+      "name": "Explorer's Compass 1.21.1-2.6.0-fabric",
+      "size": 177481,
+      "sha256": "f6327bb26c3ea5981792f1a5a7ada4fcd78b0e4fe3a563612122d37a68d46c4b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/RV1qfVQ8/versions/qSRKiE4D/ExplorersCompass-1.21.1-2.6.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+      "category": "mods",
+      "name": "Lootr 1.21.1-1.11.38.127",
+      "size": 1111591,
+      "sha256": "2b33fa73a28c14f0983459c165e8c7b491cd1d798c947b967207f66194fb531d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/EltpO5cN/versions/nar56EsW/lootr-fabric-1.21.1-1.11.38.127.jar"
+      ]
+    },
+    {
+      "path": "mods/touhoulittlemaid-fabric-0.8.3-neo1.5.3+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Touhou Little Maid: Orihime 0.8.3-neo1.5.3+mc1.21.1",
+      "size": 26734115,
+      "sha256": "4986af4489fb82c3ee70af64f39ad6e056ee335adee085c9c66760e52bdfa69f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Tv58SCnQ/versions/knotsSs1/touhoulittlemaid-fabric-0.8.3-neo1.5.3%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/iris-fabric-1.8.8+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Iris Shaders 1.8.8+1.21.1-fabric",
+      "size": 2690177,
+      "sha256": "b5ad39a6cb113ca0a1765f06689f9f4b29ccd0c81247de90b06c42f5da1092f5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/zsoi0dso/iris-fabric-1.8.8%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/sodium-fabric-0.6.13+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Sodium mc1.21.1-0.6.13-fabric",
+      "size": 1297761,
+      "sha256": "e04599514d88e41765f710eeba59e3814909833396bc11b977f48fc2e7e50353",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/u1OEbNKx/sodium-fabric-0.6.13%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "category": "mods",
+      "name": "ImmediatelyFast 1.6.15+1.21.1-fabric",
+      "size": 342235,
+      "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
+      "category": "mods",
+      "name": "Entity Culling 1.12.2",
+      "size": 1533920,
+      "sha256": "6fb781713b49dfeabad53fdd40c83272bd3b97c42ee22572ed8b97fd0bb6c8d9",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/sbniofKw/entityculling-fabric-1.12.2-mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+      "category": "mods",
+      "name": "Dynamic FPS 3.11.4",
+      "size": 217532,
+      "sha256": "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "category": "mods",
+      "name": "ModernFix 5.25.1+mc1.21.1",
+      "size": 471258,
+      "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_model_features-3.3.15-1.21-fabric.jar",
+      "category": "mods",
+      "name": "[EMF] Entity Model Features 3.3.15-fabric-1.21",
+      "size": 664558,
+      "sha256": "432c42e1decd85bc9f2ab8b2877992e6cb642b31f9f74025dea72c23608fac95",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/4I1XuqiY/versions/bkfKyHa9/entity_model_features-3.3.15-1.21-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.8-1.21-fabric.jar",
+      "category": "mods",
+      "name": "[ETF] Entity Texture Features 7.2.8-fabric-1.21",
+      "size": 811242,
+      "sha256": "2e51816a41351c2eaaa62bb0b0bc7298f2fc28bb026c2e6dd9e419a5cfd9953e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/BVzZfTc1/versions/iC7wxIMr/entity_texture_features-7.2.8-1.21-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/skinlayers3d-fabric-1.11.4-mc1.21.1.jar",
+      "category": "mods",
+      "name": "3D Skin Layers 1.11.4",
+      "size": 1914438,
+      "sha256": "af04f7c2d59aa72ff8c872a348b0e0eef65d25e1ae73bfe2abac0732a6709814",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/leawind_third_person-2.3.0-mc1.21-1.21.1-fabric.jar",
+      "category": "mods",
+      "name": "Leawind's Third Person 2.3.0",
+      "size": 443717,
+      "sha256": "9fafba9420d42af4c03b1ceb15ee316ebb0e5d9f993ad56984a743129865ad66",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/S3D3QF0M/versions/8yVLWc99/leawind_third_person-2.3.0-mc1.21-1.21.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
+      "category": "mods",
+      "name": "LambDynamicLights - Dynamic Lights 4.8.11+1.21.1",
+      "size": 2023375,
+      "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "category": "mods",
+      "name": "Jade 🔍 15.10.6+fabric",
+      "size": 740746,
+      "sha256": "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar"
+      ]
+    },
+    {
+      "path": "mods/jei-1.21.1-fabric-19.54.0.429.jar",
+      "category": "mods",
+      "name": "Just Enough Items (JEI) 19.54.0.429",
+      "size": 1889124,
+      "sha256": "ce3fda03ad20653639f07230fafc3d0c174ad9217efd33688c268165eee432e3",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/OuvMPbUp/jei-1.21.1-fabric-19.54.0.429.jar"
+      ]
+    },
+    {
+      "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "category": "mods",
+      "name": "Xaero's Minimap fabric-1.21.1-26.6.0",
+      "size": 2234556,
+      "sha256": "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar"
+      ]
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "category": "mods",
+      "name": "Xaero's World Map fabric-1.21.1-1.47.0",
+      "size": 1456162,
+      "sha256": "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar"
+      ]
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric.jar",
+      "category": "mods",
+      "name": "Emotecraft 2.4.12+1.21.1-fabric",
+      "size": 863362,
+      "sha256": "633a77711f650dbf0bd071a43c086b7946d6e117b28ac1a414d038ea7b339f7c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/pZ2wrerK/versions/daqt5qcK/emotecraft-for-MC1.21.1-2.4.12-fabric.jar"
+      ]
+    },
+    {
+      "path": "mods/modmenu-11.0.5.jar",
+      "category": "mods",
+      "name": "Mod Menu 11.0.5",
+      "size": 975846,
+      "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar"
+      ]
+    },
+    {
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "category": "mods",
+      "name": "Text Placeholder API 2.4.2+1.21",
+      "size": 232325,
+      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar",
+      "category": "mods",
+      "name": "AmbientSounds 6.3.11",
+      "size": 84824008,
+      "sha256": "8ddd5faafa0a66edb2f52205eaaa1a21332719c5b98ce6851a756f6b6856fba8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fM515JnW/versions/54u7eI2t/AmbientSounds_FABRIC_v6.3.11_mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar",
+      "category": "mods",
+      "name": "CreativeCore 2.13.54",
+      "size": 1257310,
+      "sha256": "810f00498accd2e95ff2263055b1e86c7ef1e93ab778cdc48eb91e7113b1e2ba",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/OsZiaDHq/versions/Ise84NW9/CreativeCore_FABRIC_v2.13.54_mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/continuity-3.0.0+1.21.jar",
+      "category": "mods",
+      "name": "Continuity 3.0.0+1.21",
+      "size": 1014044,
+      "sha256": "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+      "category": "mods",
+      "name": "Presence Footsteps 1.11.2+1.21",
+      "size": 5694024,
+      "sha256": "0108e0df22f395bed4053b20d05663f98ea89db760c0cf0b7fb2d0edecb5af49",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/InventoryProfilesNext-fabric-1.21.1-2.2.6.jar",
+      "category": "mods",
+      "name": "Inventory Profiles Next fabric-1.21.1-2.2.6",
+      "size": 1331935,
+      "sha256": "b69ac6f98e99042d6edd755242bf76d35eea4342559d2b1d88160e556c629177",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/O7RBXm3n/versions/h1db7jG7/InventoryProfilesNext-fabric-1.21.1-2.2.6.jar"
+      ]
+    },
+    {
+      "path": "mods/libIPN-fabric-1.21.1-6.6.3.jar",
+      "category": "mods",
+      "name": "libIPN fabric-1.21.1-6.6.3",
+      "size": 636114,
+      "sha256": "e26e788c5c3542353c0c45fba231e9208a01b182d890815c22df40a1946b903e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/onSQdWhM/versions/PSscYPRs/libIPN-fabric-1.21.1-6.6.3.jar"
+      ]
+    },
+    {
+      "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "category": "mods",
+      "name": "AppleSkin 3.0.6+mc1.21",
+      "size": 1082585,
+      "sha256": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar"
+      ]
+    },
+    {
+      "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
+      "category": "mods",
+      "name": "Controlling 19.0.7",
+      "size": 83680,
+      "sha256": "152fae24e4a1fccf11f27c2feddba113a81592f24f016736b5fbecf63fd69ad4",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar"
+      ]
+    },
+    {
+      "path": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
+      "category": "mods",
+      "name": "Searchables 1.0.2",
+      "size": 79531,
+      "sha256": "0b58a40a41db4a4af4ef84475b0ea330be3b18fdcac2eca68ede46d9f4df3d76",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/MouseTweaks-fabric-mc1.21-2.26.jar",
+      "category": "mods",
+      "name": "Mouse Tweaks 1.21-2.26-fabric",
+      "size": 75984,
+      "sha256": "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/aC3cM3Vq/versions/ylmBQ38A/MouseTweaks-fabric-mc1.21-2.26.jar"
+      ]
+    },
+    {
+      "path": "config/freeterraforged/presets/xingqiong-large-world.json",
+      "category": "config",
+      "name": "方块闲境大世界自定义地形预设",
+      "size": 25320,
+      "sha256": "2257435385be82008c1e33cfe6a9af90d29815baa56257a7a542234f6769e230",
+      "preserve": false,
+      "urls": [
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-2257435385be.json"
       ]
     },
     {
@@ -426,208 +868,42 @@
       ]
     },
     {
-      "path": "resourcepacks/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+      "path": "resourcepacks/StarCube-Menu-Fabric-1.0.zip",
+      "name": "星穹菜单与中文牌面 · Fabric 1.21.1",
       "category": "resourcepacks",
-      "name": "MandalasGUI 1.20.1 - 1.21.10",
-      "size": 726042,
-      "sha256": "a760f0271ed5cc363761aac17a0b388cb56b273fa2ba055562d9f2e08965edfb",
       "preserve": false,
+      "sha256": "75de57c08bd1a697f0993ece50a27b8957361a2c51341ec914890717eff13fc4",
+      "sha1": "334ae27a15a668857656dbed6de8d3fb721efe0d",
+      "size": 2618623,
       "urls": [
-        "https://cdn.modrinth.com/data/h6zxsNVF/versions/Z2ajDlEE/MandalasGUI%2BDakmode_1.21.6_v2.1.zip"
-      ]
-    },
-    {
-      "path": "servers.dat",
-      "category": "config",
-      "name": "servers.dat",
-      "size": 16590,
-      "sha256": "75e990fe60ab5522dd6c6ae34f69af1762df67f38ebfb0e41ba646e5c869f154",
-      "preserve": true,
-      "urls": [
-        "https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/servers.dat",
-        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/servers.dat"
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip"
       ]
     },
     {
       "path": "options.txt",
+      "name": "中文与键位默认设置",
       "category": "config",
-      "name": "options.txt",
-      "size": 6875,
-      "sha256": "f4cba451e84474a7bd5712a7918f8cdfa82af8378380ca0b97be0303a9b9bbf4",
       "preserve": true,
+      "sha256": "2f581708967acaf40fa80a88cd1bbb5628724b1a38294fade2d34a09441e5f4c",
+      "sha1": "450980a2a5290f6e53c7522b06c323785e420268",
+      "size": 6997,
       "urls": [
-        "https://cdn.jsdelivr.net/gh/Jieice/mc-server-pack@main/options.txt",
-        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/options.txt"
-      ]
-    },
-    {
-      "path": "resourcepacks/StarCube-Menu-1.0.zip",
-      "category": "resourcepacks",
-      "name": "星穹方块 · 星港菜单与中文牌面 2.0",
-      "size": 2618633,
-      "sha256": "1e80059ff2893edf657ebe20d058c4a33a27e07a904ce70fe7d26de0ffa8fc73",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1e80059f-StarCube-Menu-1.0.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1e80059f-StarCube-Menu-1.0.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1e80059f-StarCube-Menu-1.0.zip"
-      ],
-      "sha1": "e657bff2937c5b4fb6b67f5f6c9b3c3d1a64cd91"
-    },
-    {
-      "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
-      "category": "mods",
-      "name": "ImmediatelyFast 1.5.5+1.20.4-forge",
-      "size": 532063,
-      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar"
-      ]
-    },
-    {
-      "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
-      "category": "mods",
-      "name": "Dynamic FPS 3.11.4",
-      "size": 402345,
-      "sha256": "b0ecdf3a0619208441062ceeebce79256223ac4e341844a09a6859170d671920",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar"
-      ]
-    },
-    {
-      "path": "mods/entity_model_features-3.3.15-1.20.1-forge.jar",
-      "category": "mods",
-      "name": "[EMF] Entity Model Features 3.3.15-forge-1.20.1",
-      "size": 851125,
-      "sha256": "f8dff1cff32c44a9d699ea429b0e48193175341331571da2c3d13ecb9756d9f3",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/4I1XuqiY/versions/brOw5TUQ/entity_model_features-3.3.15-1.20.1-forge.jar"
-      ]
-    },
-    {
-      "path": "mods/entity_texture_features-7.2.8-1.20.1-forge.jar",
-      "category": "mods",
-      "name": "[ETF] Entity Texture Features 7.2.8-forge-1.20.1",
-      "size": 1010541,
-      "sha256": "818871aa5407d5f55a18d0b36e77dad40b5bbce339464ec5995fc326eeba4939",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/BVzZfTc1/versions/8746skVG/entity_texture_features-7.2.8-1.20.1-forge.jar"
-      ]
-    },
-    {
-      "path": "mods/skinlayers3d-forge-1.11.4-mc1.20.1.jar",
-      "category": "mods",
-      "name": "3D Skin Layers 1.11.4",
-      "size": 2096322,
-      "sha256": "df839af815c55fff84136136bc02868d93771f4a7fcbbf9a9f9d0e04c0d29904",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/zV5r3pPn/versions/6NG8MGVh/skinlayers3d-forge-1.11.4-mc1.20.1.jar"
-      ]
-    },
-    {
-      "path": "mods/leawind_third_person-v2.2.0-mc1.20-1.20.1-forge.jar",
-      "category": "mods",
-      "name": "Leawind's Third Person 2.2.0",
-      "size": 347536,
-      "sha256": "43876b65c1b79992104a21ce1347a9ee455f23950d81dd448ccf8e218169ac86",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/S3D3QF0M/versions/nCkriW6F/leawind_third_person-v2.2.0-mc1.20-1.20.1-forge.jar"
-      ]
-    },
-    {
-      "path": "mods/architectury-9.2.14-forge.jar",
-      "category": "mods",
-      "name": "Architectury API 9.2.14+forge",
-      "size": 580602,
-      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
-      ]
-    },
-    {
-      "path": "mods/cloth-config-11.1.136-forge.jar",
-      "category": "mods",
-      "name": "Cloth Config API 11.1.136+forge",
-      "size": 1181413,
-      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar"
-      ]
-    },
-    {
-      "path": "mods/RyoamicLights-forge-0.2.3+mc1.20.1.jar",
-      "category": "mods",
-      "name": "RyoamicLights 0.2.3+mc1.20.1-forge",
-      "size": 160065,
-      "sha256": "90eb8cda41d1781f8f99f2ddbee0fbe980a8e7864635ff0ba07162c7946b9b96",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/reCfnRvJ/versions/c2Th4NIB/RyoamicLights-forge-0.2.3%2Bmc1.20.1.jar"
-      ]
-    },
-    {
-      "path": "mods/ObsidianUI-forge-0.2.3+mc1.20.1.jar",
-      "category": "mods",
-      "name": "ObsidianUI 0.2.3+mc1.20.1-forge",
-      "size": 212286,
-      "sha256": "1f181e93507dda03e34419d970c90162b6f793d85d5dfcd47c405935dc0889a9",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/E0L8mfJZ/versions/3UXTHiK6/ObsidianUI-forge-0.2.3%2Bmc1.20.1.jar"
-      ]
-    },
-    {
-      "path": "resourcepacks/DetailedAnimationsReworked - V1.15.zip",
-      "category": "resourcepacks",
-      "name": "Detailed Animations 1.15",
-      "size": 116175,
-      "sha256": "fe4d9523a5bc2f1f3638d8d6b92f14a65c843bd0fd2ccf606cd579d15c26aad8",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/9pR04wDX/versions/dFBidLNv/DetailedAnimationsReworked%20-%20V1.15.zip"
-      ]
-    },
-    {
-      "path": "config/ryoamiclights.toml",
-      "category": "config",
-      "name": "动态光源默认设置",
-      "size": 141,
-      "sha256": "096584e6d1f56c092214fbb2b19de24f812abbce811e965628f9bc5430480387",
-      "preserve": true,
-      "urls": [
-        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/config/ryoamiclights.toml"
-      ]
-    },
-    {
-      "path": "mods/StarCube-Client-1.0.1.jar",
-      "category": "mods",
-      "name": "星穹方块客户端按键修正 1.0.1",
-      "preserve": false,
-      "sha256": "c7ceb8a1fe5fa45f6eb7b3443dadd88ef4b6cbc2db3a0527d0a0e0865f80bbf6",
-      "sha1": "7cda71509682087e6d1f9dd257c899d567199439",
-      "size": 3360,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c7ceb8a1-StarCube-Client-1.0.1.jar",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c7ceb8a1-StarCube-Client-1.0.1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c7ceb8a1-StarCube-Client-1.0.1.jar"
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
       ]
     }
   ],
-  "javaRuntime": {
-    "sha256": "739d8f2fd286dc2736d55cc8c9260980baefd275ad48cda242335bb0f08e0795",
-    "size": 43874958,
+  "forgeRuntime": {
+    "sha256": "7b66195f47f4e50b5e7b08394b4792ff427bb9b8603d3aff9258b60272dbd288",
+    "sha1": "0f5681419df2c72a24515d14c1021511a7b65b4f",
+    "size": 4231569,
     "urls": [
-      "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/739d8f2f-java17-windows-x64.zip",
-      "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/739d8f2f-java17-windows-x64.zip",
-      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/739d8f2f-java17-windows-x64.zip"
+      "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip",
+      "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip",
+      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip"
     ]
   }
 }
