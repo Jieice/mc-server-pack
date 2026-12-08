@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-1",
+  "packVersion": "2026-12-08-neoforge-stable-2",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "NeoForge 1.21.1：灾变、TaCZ、卓越前线、女仆使用原作者版本；保留猎场、网球、川麻和大世界。迁移后原饰品放回背包，请重新装备。退出游戏后同步资源。",
+  "announcement": "猎场扩充：三区12波、回收/维修/护送、Boss护盾节点、TaCZ枪械与LR近战、F键战术和图文强化菜单；麻将牌面朝向已修正。退出游戏后同步资源，个人材质、光影和画面设置继续保留。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -885,14 +885,36 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.4.1.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.5.0.jar",
       "category": "mods",
-      "name": "星穹菜单 · NeoForge 1.4.1",
+      "name": "星穹菜单 · NeoForge 1.5.0",
       "preserve": false,
-      "size": 12982796,
-      "sha256": "eddd737947ccdc0ab0dd430e1090d5997584446b2e0d6ee786c2afe4db69d2ad",
+      "size": 16720524,
+      "sha256": "9431dadef43590249287fc43f17e59249929f423a6598668a594e3e63a718577",
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/eddd737947cc-starcube-menu-client-neoforge-1.4.1.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9431dadef435-starcube-menu-client-neoforge-1.5.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.0.2.jar",
+      "category": "mods",
+      "name": "星穹猎场军械内容 1.0.2",
+      "preserve": false,
+      "size": 56460218,
+      "sha256": "1140b2e111c145524e7a9d760f0630ae7749d9901324e6907c2a65b34247f0c3",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1140b2e111c1-starcube-hunt-content-neoforge-1.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/lrtactical-neoforge-1.21.1-0.4.4.jar",
+      "category": "mods",
+      "name": "LR Tactical 0.4.4",
+      "preserve": false,
+      "size": 6622898,
+      "sha256": "cd827c46efe61d20fc1fb2aeda1072ecc3e78ca83a2b1ac1516d89863b4dae31",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/cd827c46efe6-lrtactical-neoforge-1.21.1-0.4.4.jar"
       ]
     },
     {
@@ -1963,6 +1985,28 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/1j76DVHU/versions/PFmhVjJo/tacz-refabricated-1.0.1-neo1.2.0-hotfix%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.4.1.jar",
+      "category": "mods",
+      "name": "星穹菜单 · NeoForge 1.4.1",
+      "preserve": false,
+      "size": 12982796,
+      "sha256": "eddd737947ccdc0ab0dd430e1090d5997584446b2e0d6ee786c2afe4db69d2ad",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/eddd737947cc-starcube-menu-client-neoforge-1.4.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.0.1.jar",
+      "category": "mods",
+      "name": "星穹猎场军械内容 1.0.1",
+      "preserve": false,
+      "size": 56456272,
+      "sha256": "02551daf8425a626c9906bc306d064aee60672697e70b4f7d15fd85f3abca6ef",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/02551daf8425-starcube-hunt-content-neoforge-1.0.1.jar"
       ]
     }
   ]
