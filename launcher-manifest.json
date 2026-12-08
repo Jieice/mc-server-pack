@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-4",
+  "packVersion": "2026-12-08-neoforge-stable-5",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "猎场进化更新：灾变先驱者、两把固定进度毕业枪、32种成长卡和猎场感知AI。个人材质、光影和画面设置保留。",
+  "announcement": "菜单与牌局操作优化、立体网球、军械资源修复；Voxy默认关闭，可在视频设置开启。模组更新需退出游戏同步一次，之后服务器日常配置更新仍无需重开客户端。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -521,28 +521,6 @@
       ]
     },
     {
-      "path": "mods/iris-neoforge-1.8.12+mc1.21.1.jar",
-      "category": "mods",
-      "name": "Iris Shaders 1.8.12+1.21.1-neoforge",
-      "size": 2438548,
-      "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/YL57xq9U/versions/t3ruzodq/iris-neoforge-1.8.12%2Bmc1.21.1.jar"
-      ]
-    },
-    {
-      "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
-      "category": "mods",
-      "name": "Sodium mc1.21.1-0.6.13-neoforge",
-      "size": 1162994,
-      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar"
-      ]
-    },
-    {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
       "category": "mods",
       "name": "ImmediatelyFast 1.6.15+1.21.1-neoforge",
@@ -829,18 +807,6 @@
       ]
     },
     {
-      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "category": "mods",
-      "name": "Distant Horizons 3.4.0-1.21.1",
-      "size": 31246038,
-      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
-      "preserve": true,
-      "urls": [
-        "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
-      ],
-      "optional": true
-    },
-    {
       "path": "mods/CustomSkinLoader_Universal-15.1.jar",
       "category": "mods",
       "name": "CustomSkinLoader 15.1-Universal",
@@ -882,28 +848,6 @@
       "preserve": false,
       "urls": [
         "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-neoforge/2101.1.12/ftb-teams-neoforge-2101.1.12.jar"
-      ]
-    },
-    {
-      "path": "mods/starcube-menu-client-neoforge-1.6.0.jar",
-      "category": "mods",
-      "name": "星穹菜单 · 战备室 1.6.0",
-      "preserve": false,
-      "size": 16726747,
-      "sha256": "8136a24318fb3ef087af73bc6c1182a8b633fb478a022c54485c3bb9d6adb65c",
-      "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8136a24318fb-starcube-menu-client-neoforge-1.6.0.jar"
-      ]
-    },
-    {
-      "path": "mods/starcube-hunt-content-neoforge-1.1.0.jar",
-      "category": "mods",
-      "name": "猎场军械 · 毕业武器 1.1.0",
-      "preserve": false,
-      "size": 56543478,
-      "sha256": "10fc42e92c0c1d6a89d207a61d204fa5e9946245501fe265b0f20e1e666933df",
-      "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/10fc42e92c0c-starcube-hunt-content-neoforge-1.1.0.jar"
       ]
     },
     {
@@ -1092,6 +1036,94 @@
         "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.7.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.7.0.jar",
+      "preserve": false,
+      "sha256": "2b6ac7fbbf7c3ac40d6dc67524e47c87234ba81d378459a60d0a273afb5fb528",
+      "size": 23103411,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2b6ac7fbbf7c-starcube-menu-client-neoforge-1.7.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.2.0.jar",
+      "category": "mods",
+      "name": "starcube-hunt-content-neoforge-1.2.0.jar",
+      "preserve": false,
+      "sha256": "0820e925f75e4913a594c6bbf31aa0a97fbcc43b0fabe6960d3cc348b168f5c5",
+      "size": 56543150,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0820e925f75e-starcube-hunt-content-neoforge-1.2.0.jar"
+      ]
+    },
+    {
+      "path": "mods/daffasarsenal-3.8.0.3_neoforge.jar",
+      "category": "mods",
+      "name": "Daffa原作军械 · 57款枪械与娱乐武器",
+      "preserve": false,
+      "size": 23676181,
+      "sha256": "98b13c9e09f23ba8b7db644e15fbfff0708612578a35df886f5680f88ad9c73d",
+      "urls": [
+        "https://cdn.modrinth.com/data/11K9aTv9/versions/5v5IMF0U/daffasarsenal-3.8.0.3_neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/roxy-1.21.1-NeoForge-0.4.2.1.jar",
+      "category": "mods",
+      "name": "Roxy 0.4.2.1",
+      "preserve": false,
+      "sha256": "ae556af241a5f330aa3a486890474028571bebf6017b8fc85f6b50baf3ca3e5b",
+      "size": 2778857,
+      "urls": [
+        "https://cdn.modrinth.com/data/Ap78bKTp/versions/JJlkgYxJ/roxy-1.21.1-NeoForge-0.4.2.1.jar"
+      ]
+    },
+    {
+      "path": "mods/voxy-0.2.16-beta+1.21.11.jar",
+      "category": "mods",
+      "name": "voxy 0.2.16-beta",
+      "preserve": false,
+      "sha256": "7f8226cf64a4f5dc064e1075965714b718ac5f42fb28f826135a37c64e66e10b",
+      "size": 12620254,
+      "urls": [
+        "https://cdn.modrinth.com/data/fxxUqruK/versions/H3w2nVdU/voxy-0.2.16-beta%2B1.21.11.jar"
+      ]
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Sodium 0.8.13 for NeoForge 1.21.1",
+      "preserve": false,
+      "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
+      "size": 1292934,
+      "urls": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Iris 1.8.14 Beta 1 for NeoForge 1.21.1",
+      "preserve": false,
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "size": 2540723,
+      "urls": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "config/voxy-config.json",
+      "category": "config",
+      "name": "Voxy 默认关闭 · 保留个人选择",
+      "preserve": true,
+      "sha256": "5df655bd561a170d03d9ae995865dd46d9ab671259e7d5fdfbc716f5f0b584fb",
+      "size": 134,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5df655bd561a-voxy-config.json"
       ]
     }
   ],
@@ -2030,6 +2062,66 @@
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1140b2e111c1-starcube-hunt-content-neoforge-1.0.2.jar"
       ]
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.12+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Iris Shaders 1.8.12+1.21.1-neoforge",
+      "size": 2438548,
+      "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/t3ruzodq/iris-neoforge-1.8.12%2Bmc1.21.1.jar"
+      ],
+      "optional": false
+    },
+    {
+      "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Sodium mc1.21.1-0.6.13-neoforge",
+      "size": 1162994,
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar"
+      ],
+      "optional": false
+    },
+    {
+      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "category": "mods",
+      "name": "Distant Horizons 3.4.0-1.21.1",
+      "size": 31246038,
+      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
+      ],
+      "optional": false
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.6.0.jar",
+      "category": "mods",
+      "name": "星穹菜单 · 战备室 1.6.0",
+      "preserve": false,
+      "size": 16726747,
+      "sha256": "8136a24318fb3ef087af73bc6c1182a8b633fb478a022c54485c3bb9d6adb65c",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8136a24318fb-starcube-menu-client-neoforge-1.6.0.jar"
+      ],
+      "optional": false
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.1.0.jar",
+      "category": "mods",
+      "name": "猎场军械 · 毕业武器 1.1.0",
+      "preserve": false,
+      "size": 56543478,
+      "sha256": "10fc42e92c0c1d6a89d207a61d204fa5e9946245501fe265b0f20e1e666933df",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/10fc42e92c0c-starcube-hunt-content-neoforge-1.1.0.jar"
+      ],
+      "optional": false
     }
   ]
 }
