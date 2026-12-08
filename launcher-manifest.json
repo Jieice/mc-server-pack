@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
-  "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-6",
+  "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
+  "packVersion": "2026-12-08-neoforge-stable-7",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "新增Broville黄昏雨战：五份解药、港口接应、金字塔守点2分钟；地面与自动炮艇/自驾直升机配合，有限弹药和标定空投。新增任务HUD、路线光柱与兼容配件库，移除方块小镇及专用建模附属。客户端模组需更新，启动器仍用1.8.3。",
+  "announcement": "炮艇新增队友高亮与远距标记、公共车辆和车载弹药，任务栏移至右上，降低僵尸血量；修复感染者纹理崩溃及松键持续移动。按服主要求移除19个生活装饰模组。此次需要更新客户端模组，启动器无需重新安装。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -67,17 +67,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
-      "category": "mods",
-      "name": "Naturalist 2.0.7+1.21.1-neoforge",
-      "size": 11347884,
-      "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar"
       ]
     },
     {
@@ -158,61 +147,6 @@
       ]
     },
     {
-      "path": "mods/kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
-      "category": "mods",
-      "name": "Kaleidoscope Cookery 1.7.0-neoforge+mc1.21.1",
-      "size": 3696498,
-      "sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar"
-      ]
-    },
-    {
-      "path": "mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
-      "category": "mods",
-      "name": "Kaleidoscope Tavern 1.2.0-neoforge+mc1.21.1",
-      "size": 1708047,
-      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-meadow-neoforge-1.4.11.jar",
-      "category": "mods",
-      "name": "[Let's Do] Meadow 1.4.11",
-      "size": 2294688,
-      "sha256": "96c240d3d49b4b18f5040ab918cb72a03280075a36591d06523bf7bba7be7321",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7Vh0PDaP/letsdo-meadow-neoforge-1.4.11.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
-      "category": "mods",
-      "name": "[Let's Do] Foundation 1.1.0-neoforge",
-      "size": 784047,
-      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-beachparty-neoforge-2.1.5.jar",
-      "category": "mods",
-      "name": "[Let's Do] Beachparty 2.1.5",
-      "size": 7766490,
-      "sha256": "e8deaf37b0092f5be93fa57d8a4ce1d35c119c2267ea4a8c508198652541fb33",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/GyKzAh3l/versions/HN4rzKRl/letsdo-beachparty-neoforge-2.1.5.jar"
-      ]
-    },
-    {
       "path": "mods/curios-neoforge-9.5.1+1.21.1.jar",
       "category": "mods",
       "name": "Curios API 9.5.1+1.21.1",
@@ -232,39 +166,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/4ZFPRF02/versions/gU4J7GiI/freeterraforged-1.0.0-neoforge-1.21.1.jar"
-      ]
-    },
-    {
-      "path": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
-      "category": "mods",
-      "name": "Exposure 1.9.21",
-      "size": 2206630,
-      "sha256": "4d8bbb335523e10fd2d11eeaac3a0356c8c542f61620d5853b2ddfbe39c4276a",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar"
-      ]
-    },
-    {
-      "path": "mods/kaleidoscopedoll-1.4.2-neoforge+mc1.21.1.jar",
-      "category": "mods",
-      "name": "Kaleidoscope Doll 1.4.2-neoforge+mc1.21.1",
-      "size": 3744886,
-      "sha256": "f802743a879892b7d62210e43a1f25f46e7f4f94852ff1b531d8affb23da2951",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/vQLjjxNs/versions/iRKxsLXR/kaleidoscopedoll-1.4.2-neoforge%2Bmc1.21.1.jar"
-      ]
-    },
-    {
-      "path": "mods/stardew_fishing-3.8-1.21.1.jar",
-      "category": "mods",
-      "name": "Stardew Fishing 3.8",
-      "size": 689106,
-      "sha256": "da177078f7cb487880604692257afcd84dbd2b83b4819d6e6b2d63e5804f6180",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/Rw1Ylmn4/versions/O7sS0wbs/stardew_fishing-3.8-1.21.1.jar"
       ]
     },
     {
@@ -290,17 +191,6 @@
       ]
     },
     {
-      "path": "mods/artifacts-neoforge-13.2.5.jar",
-      "category": "mods",
-      "name": "Artifacts 13.2.5",
-      "size": 1086922,
-      "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar"
-      ]
-    },
-    {
       "path": "mods/travelersbackpack-neoforge-1.21.1-10.1.42.jar",
       "category": "mods",
       "name": "Traveler's Backpack 1.21.1-10.1.42",
@@ -309,17 +199,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/rlloIFEV/versions/5LyI0fiz/travelersbackpack-neoforge-1.21.1-10.1.42.jar"
-      ]
-    },
-    {
-      "path": "mods/toms_storage-1.21-2.4.2.jar",
-      "category": "mods",
-      "name": "Tom's Simple Storage Mod 1.21-2.4.2",
-      "size": 856803,
-      "sha256": "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar"
       ]
     },
     {
@@ -367,72 +246,6 @@
       ]
     },
     {
-      "path": "mods/touhoulittlemaid-1.5.4-neoforge+mc1.21.1.jar",
-      "category": "mods",
-      "name": "Touhou Little Maid 1.5.4-neoforge+mc1.21.1",
-      "size": 24433451,
-      "sha256": "c09434ae9678877867676888b78bba25bee764dce2ab07e2c2190f653dcd8712",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/R0bDWFAW/versions/OWz8ZVwo/touhoulittlemaid-1.5.4-neoforge%2Bmc1.21.1.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
-      "category": "mods",
-      "name": "Macaw's Doors 1.1.5",
-      "size": 1190404,
-      "sha256": "87261e309f5e10c9910169d5acbba613cab3a2d2270698b0bd47e657a45b0518",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
-      "category": "mods",
-      "name": "Macaw's Windows 2.4.2",
-      "size": 1261268,
-      "sha256": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
-      "category": "mods",
-      "name": "Macaw's Fences and Walls 1.2.1",
-      "size": 673871,
-      "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
-      "category": "mods",
-      "name": "Macaw's Stairs 1.0.2",
-      "size": 529082,
-      "sha256": "177fe382ff22caa14983d862ead2717321315a5e4afa778d245e9acd2f61608d",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/iP3wH1ha/versions/4t8L0dGP/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/BuildingWands_3.3.4_release_neoforge_1.21.1.jar",
-      "category": "mods",
-      "name": "Building Wands 3.3.4_release_neoforge_1.21.1",
-      "size": 1868566,
-      "sha256": "911617caa5b4a9547b36a3626c8e2eb069015c063658a169feb785fe2e49d249",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/XkisZUfp/versions/kk4q56y0/BuildingWands_3.3.4_release_neoforge_1.21.1.jar"
-      ]
-    },
-    {
       "path": "mods/trade-cycling-neoforge-1.21.1-1.0.23.jar",
       "category": "mods",
       "name": "Trade Cycling neoforge-1.21.1-1.0.23",
@@ -441,28 +254,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/qpPoAL6m/versions/9dxmi65z/trade-cycling-neoforge-1.21.1-1.0.23.jar"
-      ]
-    },
-    {
-      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
-      "category": "mods",
-      "name": "Farmer's Delight 1.21.1-1.3.4",
-      "size": 3160490,
-      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
-      ]
-    },
-    {
-      "path": "mods/letsdo-herbalbrews-neoforge-1.1.4.jar",
-      "category": "mods",
-      "name": "[Let's Do] HerbalBrews 1.1.4",
-      "size": 760078,
-      "sha256": "c84a3479d520e7a3da3f87272176ac9f3b2308ccc81cac3c51a4aac81c91406a",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/Eh11TaTm/versions/kGYbyn9P/letsdo-herbalbrews-neoforge-1.1.4.jar"
       ]
     },
     {
@@ -1085,23 +876,23 @@
     {
       "path": "config/voxy-config.json",
       "category": "config",
-      "name": "Voxy 默认关闭 · 保留个人选择",
+      "name": "Voxy 默认开启 · 保留后续个人选择",
       "preserve": true,
-      "sha256": "5df655bd561a170d03d9ae995865dd46d9ab671259e7d5fdfbc716f5f0b584fb",
-      "size": 134,
+      "sha256": "e0affd83ec127b37ba5fc4f387e4f2ad766c8590e72b58175a808c71b5de1b7c",
+      "size": 133,
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5df655bd561a-voxy-config.json"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e0affd83ec12-voxy-config.json"
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.8.2.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.8.3.jar",
       "category": "mods",
-      "name": "StarCube Menu 1.8.2 · Broville evacuation and compatible attachments",
+      "name": "星穹菜单 1.8.3 · 炮艇队友标记与输入修复",
       "preserve": false,
-      "size": 19507568,
-      "sha256": "289a8551493b4ae63ca218da7f23c8b094eaa9221a72999a33cdd68d04bba357",
+      "size": 19513049,
+      "sha256": "4251d09d3ee2217c76fe0ca214f4edc0f7767b418d386d18da5e2d57f5bde00f",
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/289a8551493b-starcube-menu-client-neoforge-1.8.2.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4251d09d3ee2-starcube-menu-client-neoforge-1.8.3.jar"
       ]
     }
   ],
@@ -2132,6 +1923,226 @@
       "size": 23103411,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2b6ac7fbbf7c-starcube-menu-client-neoforge-1.7.0.jar"
+      ]
+    },
+    {
+      "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+      "category": "mods",
+      "name": "Naturalist 2.0.7+1.21.1-neoforge",
+      "size": 11347884,
+      "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Cookery 1.7.0-neoforge+mc1.21.1",
+      "size": 3696498,
+      "sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Tavern 1.2.0-neoforge+mc1.21.1",
+      "size": 1708047,
+      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-meadow-neoforge-1.4.11.jar",
+      "category": "mods",
+      "name": "[Let's Do] Meadow 1.4.11",
+      "size": 2294688,
+      "sha256": "96c240d3d49b4b18f5040ab918cb72a03280075a36591d06523bf7bba7be7321",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7Vh0PDaP/letsdo-meadow-neoforge-1.4.11.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
+      "category": "mods",
+      "name": "[Let's Do] Foundation 1.1.0-neoforge",
+      "size": 784047,
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-beachparty-neoforge-2.1.5.jar",
+      "category": "mods",
+      "name": "[Let's Do] Beachparty 2.1.5",
+      "size": 7766490,
+      "sha256": "e8deaf37b0092f5be93fa57d8a4ce1d35c119c2267ea4a8c508198652541fb33",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GyKzAh3l/versions/HN4rzKRl/letsdo-beachparty-neoforge-2.1.5.jar"
+      ]
+    },
+    {
+      "path": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
+      "category": "mods",
+      "name": "Exposure 1.9.21",
+      "size": 2206630,
+      "sha256": "4d8bbb335523e10fd2d11eeaac3a0356c8c542f61620d5853b2ddfbe39c4276a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscopedoll-1.4.2-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Doll 1.4.2-neoforge+mc1.21.1",
+      "size": 3744886,
+      "sha256": "f802743a879892b7d62210e43a1f25f46e7f4f94852ff1b531d8affb23da2951",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/vQLjjxNs/versions/iRKxsLXR/kaleidoscopedoll-1.4.2-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/stardew_fishing-3.8-1.21.1.jar",
+      "category": "mods",
+      "name": "Stardew Fishing 3.8",
+      "size": 689106,
+      "sha256": "da177078f7cb487880604692257afcd84dbd2b83b4819d6e6b2d63e5804f6180",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Rw1Ylmn4/versions/O7sS0wbs/stardew_fishing-3.8-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/artifacts-neoforge-13.2.5.jar",
+      "category": "mods",
+      "name": "Artifacts 13.2.5",
+      "size": 1086922,
+      "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar"
+      ]
+    },
+    {
+      "path": "mods/toms_storage-1.21-2.4.2.jar",
+      "category": "mods",
+      "name": "Tom's Simple Storage Mod 1.21-2.4.2",
+      "size": 856803,
+      "sha256": "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar"
+      ]
+    },
+    {
+      "path": "mods/touhoulittlemaid-1.5.4-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Touhou Little Maid 1.5.4-neoforge+mc1.21.1",
+      "size": 24433451,
+      "sha256": "c09434ae9678877867676888b78bba25bee764dce2ab07e2c2190f653dcd8712",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/R0bDWFAW/versions/OWz8ZVwo/touhoulittlemaid-1.5.4-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Doors 1.1.5",
+      "size": 1190404,
+      "sha256": "87261e309f5e10c9910169d5acbba613cab3a2d2270698b0bd47e657a45b0518",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Windows 2.4.2",
+      "size": 1261268,
+      "sha256": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Fences and Walls 1.2.1",
+      "size": 673871,
+      "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Stairs 1.0.2",
+      "size": 529082,
+      "sha256": "177fe382ff22caa14983d862ead2717321315a5e4afa778d245e9acd2f61608d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/iP3wH1ha/versions/4t8L0dGP/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/BuildingWands_3.3.4_release_neoforge_1.21.1.jar",
+      "category": "mods",
+      "name": "Building Wands 3.3.4_release_neoforge_1.21.1",
+      "size": 1868566,
+      "sha256": "911617caa5b4a9547b36a3626c8e2eb069015c063658a169feb785fe2e49d249",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XkisZUfp/versions/kk4q56y0/BuildingWands_3.3.4_release_neoforge_1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "category": "mods",
+      "name": "Farmer's Delight 1.21.1-1.3.4",
+      "size": 3160490,
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "category": "mods",
+      "name": "[Let's Do] HerbalBrews 1.1.4",
+      "size": 760078,
+      "sha256": "c84a3479d520e7a3da3f87272176ac9f3b2308ccc81cac3c51a4aac81c91406a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Eh11TaTm/versions/kGYbyn9P/letsdo-herbalbrews-neoforge-1.1.4.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.8.2.jar",
+      "category": "mods",
+      "name": "StarCube Menu 1.8.2 · Broville evacuation and compatible attachments",
+      "preserve": false,
+      "size": 19507568,
+      "sha256": "289a8551493b4ae63ca218da7f23c8b094eaa9221a72999a33cdd68d04bba357",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/289a8551493b-starcube-menu-client-neoforge-1.8.2.jar"
       ]
     }
   ]
