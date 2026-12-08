@@ -1,12 +1,12 @@
 {
-  "version": "1.8.2",
-  "notes": "ZIP 可直接拖到启动器导入；三件套资源可离线分享。下载自动选可用线路。材质、光影和远景支持自由替换、删除，普通更新保留个人选择；联机玩法模组继续同步。",
-  "sha256": "5ee80c5661fe693edde67eab766057e4e545434542283deb2d489477f6131ba0",
-  "size": 10839040,
+  "version": "1.8.3",
+  "notes": "修复 NeoForge 依赖只访问官网的问题；按 PCL/HMCL 的公开下载路由接入 BMCLAPI、NeoForge CDN、Maven 与 MCIM 模组镜像，自动选可用线路。普通公告和服务器配置更新无需更新启动器。ZIP 拖入导入与个人材质、光影设置继续保留。",
+  "sha256": "650853a2d930f79d80ae8950a6d692da31caaf2871f7796a2c117492dc47bde0",
+  "size": 10844672,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.2-5ee80c5661fe.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.2-5ee80c5661fe.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.2-5ee80c5661fe.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.3-650853a2d930.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.3-650853a2d930.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.3-650853a2d930.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "GitHub"
