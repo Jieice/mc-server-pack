@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-8",
+  "packVersion": "2026-12-08-neoforge-stable-9",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "本次客户端内容更新包含移动输入处理调整，仍待实玩确认滑步；配套服务端更新将炮艇任务站改为每局重置的真实箱子与信标、飞机无限备弹，并恢复被清除的九球和牌桌显示。启动器EXE无需升级。",
+  "announcement": "修正卓越前线护目镜动画负索引引发的客户端闪退；包含此前炮艇移动输入调整和飞机无限备弹配套代码。请退出游戏更新内容，启动器EXE无需升级。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -885,14 +885,14 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.8.4.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.8.5.jar",
       "category": "mods",
-      "name": "星穹菜单 1.8.4 · 炮艇无限备弹与移动输入调整",
-      "size": 19513323,
-      "sha256": "67fe80879578f46ad89d806e7ffe0eb463cff669bad36e1e80baec42c860013f",
+      "name": "星穹菜单 1.8.5 · 护目镜动画闪退修正",
+      "size": 19514112,
+      "sha256": "0312b9c030c2936f46d781729bfe45374ae09cc103b2f74e6952115035883f89",
       "preserve": false,
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/67fe80879578-starcube-menu-client-neoforge-1.8.4.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0312b9c030c2-starcube-menu-client-neoforge-1.8.5.jar"
       ]
     }
   ],
@@ -2154,6 +2154,17 @@
       "sha256": "4251d09d3ee2217c76fe0ca214f4edc0f7767b418d386d18da5e2d57f5bde00f",
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4251d09d3ee2-starcube-menu-client-neoforge-1.8.3.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.8.4.jar",
+      "category": "mods",
+      "name": "星穹菜单 1.8.4 · 炮艇无限备弹与移动输入调整",
+      "size": 19513323,
+      "sha256": "67fe80879578f46ad89d806e7ffe0eb463cff669bad36e1e80baec42c860013f",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/67fe80879578-starcube-menu-client-neoforge-1.8.4.jar"
       ]
     }
   ]
