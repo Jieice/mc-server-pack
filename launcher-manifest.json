@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-9",
+  "packVersion": "2026-12-09-neoforge-stable-10",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "修正卓越前线护目镜动画负索引引发的客户端闪退；包含此前炮艇移动输入调整和飞机无限备弹配套代码。请退出游戏更新内容，启动器EXE无需升级。",
+  "announcement": "炮艇城市远景预加载、尸潮赶路节奏、车辆与感染者、倒地救援、枪刀配件及乐器点歌；棋牌实体操作、统一菜单和退出入口。需退出游戏更新客户端，服务器需完成配套重启。启动器1.9.0新增统一键位设置，可自行应用推荐。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -808,17 +808,6 @@
       ]
     },
     {
-      "path": "mods/starcube-hunt-content-neoforge-1.2.0.jar",
-      "category": "mods",
-      "name": "starcube-hunt-content-neoforge-1.2.0.jar",
-      "preserve": false,
-      "sha256": "0820e925f75e4913a594c6bbf31aa0a97fbcc43b0fabe6960d3cc348b168f5c5",
-      "size": 56543150,
-      "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0820e925f75e-starcube-hunt-content-neoforge-1.2.0.jar"
-      ]
-    },
-    {
       "path": "mods/daffasarsenal-3.8.0.3_neoforge.jar",
       "category": "mods",
       "name": "Daffa原作军械 · 57款枪械与娱乐武器",
@@ -885,14 +874,153 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.8.5.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.9.0.jar",
       "category": "mods",
-      "name": "星穹菜单 1.8.5 · 护目镜动画闪退修正",
-      "size": 19514112,
-      "sha256": "0312b9c030c2936f46d781729bfe45374ae09cc103b2f74e6952115035883f89",
+      "name": "starcube-menu-client-neoforge-1.9.0.jar",
+      "size": 19798500,
+      "sha256": "4581ae728ad94db22b1798b7c0f5b2bdaf1d004f026658a38a30e8a6611e4700",
       "preserve": false,
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0312b9c030c2-starcube-menu-client-neoforge-1.8.5.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4581ae728ad9-starcube-menu-client-neoforge-1.9.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.3.0.jar",
+      "category": "mods",
+      "name": "starcube-hunt-content-neoforge-1.3.0.jar",
+      "size": 66484689,
+      "sha256": "ec78cfaaeb72c6d5f6a9d66106033da82ae7410faebcdb9fd6752b45495f7ebd",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ec78cfaaeb72-starcube-hunt-content-neoforge-1.3.0.jar"
+      ]
+    },
+    {
+      "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "category": "mods",
+      "name": "coroutil-neoforge-1.21.0-1.3.8",
+      "size": 63981,
+      "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9b32bcf2c793-coroutil-neoforge-1.21.0-1.3.8.jar"
+      ]
+    },
+    {
+      "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
+      "category": "mods",
+      "name": "framework-neoforge-1.21.1-0.13.11",
+      "size": 387334,
+      "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/429ea90a162d-framework-neoforge-1.21.1-0.13.11.jar"
+      ]
+    },
+    {
+      "path": "mods/immersive_melodies-neoforge-0.8.6+1.21.1.jar",
+      "category": "mods",
+      "name": "immersive_melodies-neoforge-0.8.6+1.21.1",
+      "size": 5573555,
+      "sha256": "d3bcb067dd78f39a94abdfdd1073b1cf3ceeb42beb43477fcaeb7dd673286d14",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d3bcb067dd78-immersive_melodies-neoforge-0.8.6+1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+      "category": "mods",
+      "name": "PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1",
+      "size": 5307904,
+      "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ABIMzABM/versions/WkALsK2l/PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1699b7e1767b-PlayerRevive_NEOFORGE_v2.1.3_mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "category": "mods",
+      "name": "sound-physics-remastered-neoforge-1.21.1-1.5.5",
+      "size": 207659,
+      "sha256": "b3c3e6b55b0783eb3f7adeabdc87c44454bf86b849fb9c0e2062952702c86b14",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b3c3e6b55b07-sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
+      ]
+    },
+    {
+      "path": "mods/Vehicle-Unofficial-1.21.1.20260709.jar",
+      "category": "mods",
+      "name": "Vehicle-Unofficial-1.21.1.20260709",
+      "size": 4608217,
+      "sha256": "57b5d6afab15ad5a0d4aa1f4fae2a9e7f2f69749e5674751498b08896fcca979",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/cIL71c6X/versions/t8STkNzh/Vehicle-Unofficial-1.21.1.20260709.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar"
+      ]
+    },
+    {
+      "path": "mods/weather2-neoforge-1.21.0-2.8.7.jar",
+      "category": "mods",
+      "name": "weather2-neoforge-1.21.0-2.8.7",
+      "size": 6837067,
+      "sha256": "a9eefd33a8966767e9eee62aacfcb001466460c5adcce9d71540007e97824e45",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/dv5SFk5T/versions/yjf2exnB/weather2-neoforge-1.21.0-2.8.7.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a9eefd33a896-weather2-neoforge-1.21.0-2.8.7.jar"
+      ]
+    },
+    {
+      "path": "mods/Zombie Extreme 1.21.1 0.2.6.5.jar",
+      "category": "mods",
+      "name": "Zombie Extreme 1.21.1 0.2.6.5",
+      "size": 8067916,
+      "sha256": "8d91176cb693326dbd23ecfd5f4348d1b747154e1569db461a68c98e3fa77b16",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/7014/504/Zombie%20Extreme%201.21.1%200.2.6.5.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8d91176cb693-Zombie Extreme 1.21.1 0.2.6.5.jar"
+      ]
+    },
+    {
+      "path": "config/sound_physics_remastered/soundphysics.properties",
+      "category": "config",
+      "name": "soundphysics.properties",
+      "size": 183,
+      "sha256": "f93533eeda35eee80fbd049f5038e094783b83d2ce60725caa642ff517cd5083",
+      "preserve": true,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f93533eeda35-soundphysics.properties"
+      ]
+    },
+    {
+      "path": "resourcepacks/starcube-broville-terrain-v1.zip",
+      "category": "resourcepacks",
+      "name": "Broville 全图远景",
+      "size": 373029429,
+      "sha256": "0d45615182c86ae4f6adef20c849cad1239151085826e16175326007372aae6a",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0d45615182c8-starcube-broville-terrain-v1.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/StarCube-Menu-NeoForge-1.9.0.zip",
+      "category": "resourcepacks",
+      "name": "StarCube-Menu-NeoForge-1.9.0.zip",
+      "size": 13373825,
+      "sha256": "7c099431efbe8c620239e2c053b7d40b2861b1cf57e1731f88cd05946450edce",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7c099431efbe-StarCube-Menu-NeoForge-1.9.0.zip"
       ]
     }
   ],
@@ -2165,6 +2293,28 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/67fe80879578-starcube-menu-client-neoforge-1.8.4.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.2.0.jar",
+      "category": "mods",
+      "name": "starcube-hunt-content-neoforge-1.2.0.jar",
+      "preserve": false,
+      "sha256": "0820e925f75e4913a594c6bbf31aa0a97fbcc43b0fabe6960d3cc348b168f5c5",
+      "size": 56543150,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0820e925f75e-starcube-hunt-content-neoforge-1.2.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.8.5.jar",
+      "category": "mods",
+      "name": "星穹菜单 1.8.5 · 护目镜动画闪退修正",
+      "size": 19514112,
+      "sha256": "0312b9c030c2936f46d781729bfe45374ae09cc103b2f74e6952115035883f89",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0312b9c030c2-starcube-menu-client-neoforge-1.8.5.jar"
       ]
     }
   ]
