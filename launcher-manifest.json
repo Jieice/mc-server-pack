@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-2",
+  "packVersion": "2026-12-08-neoforge-stable-3",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "猎场扩充：三区12波、回收/维修/护送、Boss护盾节点、TaCZ枪械与LR近战、F键战术和图文强化菜单；麻将牌面朝向已修正。退出游戏后同步资源，个人材质、光影和画面设置继续保留。",
+  "announcement": "猎场战备室：先配装试射，全员准备后由队长出发；8个自由武器位，结算返回战备；敌方范围与冲锋预警、电弧表现更新。个人材质、光影和画面设置继续保留。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -885,14 +885,14 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.5.0.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.6.0.jar",
       "category": "mods",
-      "name": "星穹菜单 · NeoForge 1.5.0",
+      "name": "星穹菜单 · 战备室 1.6.0",
       "preserve": false,
-      "size": 16720524,
-      "sha256": "9431dadef43590249287fc43f17e59249929f423a6598668a594e3e63a718577",
+      "size": 16726747,
+      "sha256": "8136a24318fb3ef087af73bc6c1182a8b633fb478a022c54485c3bb9d6adb65c",
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9431dadef435-starcube-menu-client-neoforge-1.5.0.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8136a24318fb-starcube-menu-client-neoforge-1.6.0.jar"
       ]
     },
     {
@@ -2007,6 +2007,17 @@
       "sha256": "02551daf8425a626c9906bc306d064aee60672697e70b4f7d15fd85f3abca6ef",
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/02551daf8425-starcube-hunt-content-neoforge-1.0.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.5.0.jar",
+      "category": "mods",
+      "name": "星穹菜单 · NeoForge 1.5.0",
+      "preserve": false,
+      "size": 16720524,
+      "sha256": "9431dadef43590249287fc43f17e59249929f423a6598668a594e3e63a718577",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9431dadef435-starcube-menu-client-neoforge-1.5.0.jar"
       ]
     }
   ]
