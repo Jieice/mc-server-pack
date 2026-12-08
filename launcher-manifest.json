@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "packName": "星穹方块 · Fabric 1.21.1",
+  "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-08-fabric-stable-8",
+  "packVersion": "2026-12-08-neoforge-stable-1",
   "mcVersion": "1.21.1",
-  "loader": "fabric",
-  "loaderVersion": "0.19.5",
+  "loader": "neoforge",
+  "loaderVersion": "21.1.264",
   "javaMajor": 21,
   "versionId": "服务器",
   "serverHost": "play.simpfun.cn",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "猎场0.8：14把卓越前线枪加7把TACZ枪，三页军械库；每波成长三选一，击杀回血、弹药回收、急救与精英增伤；第3/7/11波守点充能，击杀/救援/目标/首次通关成就永久记功。第9格时钟重开奖励、补给或离场，ESC保留原选项。实体川麻为108张基础血战，直接点牌与碰杠胡。退出游戏后用原启动器同步资源，无需重发EXE。自选Mod/材质保留，DH默认关闭，Voxy暂停。",
+  "announcement": "NeoForge 1.21.1：灾变、TaCZ、卓越前线、女仆使用原作者版本；保留猎场、网球、川麻和大世界。迁移后原饰品放回背包，请重新装备。退出游戏后同步资源。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -25,6 +25,1086 @@
     ]
   },
   "files": [
+    {
+      "path": "mods/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar",
+      "category": "mods",
+      "name": "Superb Warfare 0.8.9.2-hotfix",
+      "size": 41638430,
+      "sha256": "f1003f5e6b9d8a6c5e27592aa33df9b88c87b71ff3b5e623f4224222ae140535",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Cd3DYqzn/versions/izD7dnxq/superbwarfare-0.8.9.2-hotfix-mc1.21.1-e0c2b27f.jar"
+      ]
+    },
+    {
+      "path": "mods/kotlinforforge-5.13.0-all.jar",
+      "category": "mods",
+      "name": "Kotlin for Forge 5.13.0",
+      "size": 7364729,
+      "sha256": "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar"
+      ]
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "category": "mods",
+      "name": "Geckolib 4.9.6",
+      "size": 639024,
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
+      ]
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-neoforge.jar",
+      "category": "mods",
+      "name": "Cloth Config API 15.0.140+neoforge",
+      "size": 1163890,
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+      "category": "mods",
+      "name": "Naturalist 2.0.7+1.21.1-neoforge",
+      "size": 11347884,
+      "sha256": "2740593710eba0a917f862e535f3e2ef06c39ccdd6441986da02f9dd4394f03a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/carryon-neoforge-1.21.1-2.2.6.13.jar",
+      "category": "mods",
+      "name": "Carry On 2.2.6",
+      "size": 361486,
+      "sha256": "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar"
+      ]
+    },
+    {
+      "path": "mods/piggyback-neoforge-1.21.1-1.1.1.jar",
+      "category": "mods",
+      "name": "Piggyback 1.1.1",
+      "size": 342949,
+      "sha256": "a9712c6d333302297db876beb973e105097e2660a22157c083c94954222c14eb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/yP77bAiA/versions/zBNKQZnP/piggyback-neoforge-1.21.1-1.1.1.jar"
+      ]
+    },
+    {
+      "path": "mods/faewulf_lib-neoforge-1.21.1-1.4.0.jar",
+      "category": "mods",
+      "name": "Faewulf's Lib 1.4.0",
+      "size": 329492,
+      "sha256": "c333a8f91acc5b4db6658e1de40b5039689f0dd5a46588ebae32b638705637eb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/q4N9H96q/versions/GMRYipxG/faewulf_lib-neoforge-1.21.1-1.4.0.jar"
+      ]
+    },
+    {
+      "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Lithium mc1.21.1-0.15.4-neoforge",
+      "size": 774220,
+      "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/gvQqBUqZ/versions/DDUrRVCA/lithium-neoforge-0.15.4%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "category": "mods",
+      "name": "FerriteCore 7.0.3-neoforge",
+      "size": 121559,
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/yuushya-1.21.0-neoforge-2.2.3.jar",
+      "category": "mods",
+      "name": "Yuushya Townscape 2.2.3",
+      "size": 23381639,
+      "sha256": "193c1469ece0bd281364e817cd099aae1e0929c2bbd34f835358a2e5b194125f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/lfVtagkm/versions/tP3bW7cj/yuushya-1.21.0-neoforge-2.2.3.jar"
+      ]
+    },
+    {
+      "path": "mods/architectury-13.0.12-neoforge.jar",
+      "category": "mods",
+      "name": "Architectury API 13.0.12+neoforge",
+      "size": 584731,
+      "sha256": "aa558d884c9d35399bf5471e042d6be30c32e4a1cf0a5d06a4480ad49dba3ac0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/yuushya_modelling-1.21.1-2.4.1.jar",
+      "category": "mods",
+      "name": "Yuushya Modelling 2.4.1",
+      "size": 693143,
+      "sha256": "eede4bd24a1b20aeb007c03761903aed8061b9b826dc68349a8ca146c9944ae5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/RxVV6ldg/versions/BEzfp616/yuushya_modelling-1.21.1-2.4.1.jar"
+      ]
+    },
+    {
+      "path": "mods/Patchouli-1.21.1-93-NEOFORGE.jar",
+      "category": "mods",
+      "name": "Patchouli 1.21.1-93-neoforge",
+      "size": 646777,
+      "sha256": "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nU0bVIaL/versions/BIogJv2D/Patchouli-1.21.1-93-NEOFORGE.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscopecookery-1.7.0-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Cookery 1.7.0-neoforge+mc1.21.1",
+      "size": 3696498,
+      "sha256": "49f61b54e38298d90bccd22d23af4ae2a43a5c260c97f2c90941845f11bd0aff",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/v17FatAc/versions/COtTVhOl/kaleidoscopecookery-1.7.0-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Tavern 1.2.0-neoforge+mc1.21.1",
+      "size": 1708047,
+      "sha256": "03f35e1e614953b22cd1f5e34345613f3a6a283bf1b1c99659b57d58970edeff",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/r9RZvhiJ/versions/W9ILsQt7/kaleidoscopetavern-1.2.0-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-meadow-neoforge-1.4.11.jar",
+      "category": "mods",
+      "name": "[Let's Do] Meadow 1.4.11",
+      "size": 2294688,
+      "sha256": "96c240d3d49b4b18f5040ab918cb72a03280075a36591d06523bf7bba7be7321",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7Vh0PDaP/letsdo-meadow-neoforge-1.4.11.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
+      "category": "mods",
+      "name": "[Let's Do] Foundation 1.1.0-neoforge",
+      "size": 784047,
+      "sha256": "d791a82c8dc26e7c9194de82b5fa6d918adbd5cd219e6d962e354df1f0e6ace1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-beachparty-neoforge-2.1.5.jar",
+      "category": "mods",
+      "name": "[Let's Do] Beachparty 2.1.5",
+      "size": 7766490,
+      "sha256": "e8deaf37b0092f5be93fa57d8a4ce1d35c119c2267ea4a8c508198652541fb33",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GyKzAh3l/versions/HN4rzKRl/letsdo-beachparty-neoforge-2.1.5.jar"
+      ]
+    },
+    {
+      "path": "mods/curios-neoforge-9.5.1+1.21.1.jar",
+      "category": "mods",
+      "name": "Curios API 9.5.1+1.21.1",
+      "size": 410690,
+      "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/vvuO3ImH/versions/yohfFbgD/curios-neoforge-9.5.1%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/freeterraforged-1.0.0-neoforge-1.21.1.jar",
+      "category": "mods",
+      "name": "FreeTerraForged 1.0.0",
+      "size": 1913419,
+      "sha256": "bef259b9a9947959c9c87f3628aaca992698e858e11e57766f5bb799c3b29b69",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/4ZFPRF02/versions/gU4J7GiI/freeterraforged-1.0.0-neoforge-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/exposure-neoforge-1.21.1-1.9.21.jar",
+      "category": "mods",
+      "name": "Exposure 1.9.21",
+      "size": 2206630,
+      "sha256": "4d8bbb335523e10fd2d11eeaac3a0356c8c542f61620d5853b2ddfbe39c4276a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/hB899VmG/versions/tjX0GpFW/exposure-neoforge-1.21.1-1.9.21.jar"
+      ]
+    },
+    {
+      "path": "mods/kaleidoscopedoll-1.4.2-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Kaleidoscope Doll 1.4.2-neoforge+mc1.21.1",
+      "size": 3744886,
+      "sha256": "f802743a879892b7d62210e43a1f25f46e7f4f94852ff1b531d8affb23da2951",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/vQLjjxNs/versions/iRKxsLXR/kaleidoscopedoll-1.4.2-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/stardew_fishing-3.8-1.21.1.jar",
+      "category": "mods",
+      "name": "Stardew Fishing 3.8",
+      "size": 689106,
+      "sha256": "da177078f7cb487880604692257afcd84dbd2b83b4819d6e6b2d63e5804f6180",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Rw1Ylmn4/versions/O7sS0wbs/stardew_fishing-3.8-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
+      "category": "mods",
+      "name": "Waystones 21.1.48+neoforge-1.21.1",
+      "size": 1254655,
+      "sha256": "55d35d06bc273a97324c0a24728d199dc9e42f43c57f62d3ec61969eb09bae06",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar"
+      ]
+    },
+    {
+      "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
+      "category": "mods",
+      "name": "Balm 21.0.68+neoforge-1.21.1",
+      "size": 786009,
+      "sha256": "41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar"
+      ]
+    },
+    {
+      "path": "mods/artifacts-neoforge-13.2.5.jar",
+      "category": "mods",
+      "name": "Artifacts 13.2.5",
+      "size": 1086922,
+      "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar"
+      ]
+    },
+    {
+      "path": "mods/travelersbackpack-neoforge-1.21.1-10.1.42.jar",
+      "category": "mods",
+      "name": "Traveler's Backpack 1.21.1-10.1.42",
+      "size": 1494015,
+      "sha256": "33aaf272a8227b42d32d7ff8cceaf96cef1ea74381507f3ff484a8276d66c299",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/rlloIFEV/versions/5LyI0fiz/travelersbackpack-neoforge-1.21.1-10.1.42.jar"
+      ]
+    },
+    {
+      "path": "mods/toms_storage-1.21-2.4.2.jar",
+      "category": "mods",
+      "name": "Tom's Simple Storage Mod 1.21-2.4.2",
+      "size": 856803,
+      "sha256": "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XZNI4Cpy/versions/WQAMoIMC/toms_storage-1.21-2.4.2.jar"
+      ]
+    },
+    {
+      "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
+      "category": "mods",
+      "name": "Polymorph 1.1.0+1.21.1",
+      "size": 174972,
+      "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+      "category": "mods",
+      "name": "Nature's Compass 1.21.1-3.4.0-neoforge",
+      "size": 224657,
+      "sha256": "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fPetb5Kh/versions/nFniEtJV/NaturesCompass-1.21.1-3.4.0-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
+      "category": "mods",
+      "name": "Explorer's Compass 1.21.1-3.4.0-neoforge",
+      "size": 174668,
+      "sha256": "71e7b47bd88c9c210d7c06fe5276736fc2e225e869778216537d584e6d1faf24",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/RV1qfVQ8/versions/hIJ2Ev1Q/ExplorersCompass-1.21.1-3.4.0-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "category": "mods",
+      "name": "Lootr 1.21.1-1.11.38.127",
+      "size": 1075929,
+      "sha256": "5c74de4709d1c13b25880fdd241a89d5d9f331346d20edc76f80ccd4d99dc66c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar"
+      ]
+    },
+    {
+      "path": "mods/touhoulittlemaid-1.5.4-neoforge+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Touhou Little Maid 1.5.4-neoforge+mc1.21.1",
+      "size": 24433451,
+      "sha256": "c09434ae9678877867676888b78bba25bee764dce2ab07e2c2190f653dcd8712",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/R0bDWFAW/versions/OWz8ZVwo/touhoulittlemaid-1.5.4-neoforge%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-doors-1.1.5-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Doors 1.1.5",
+      "size": 1190404,
+      "sha256": "87261e309f5e10c9910169d5acbba613cab3a2d2270698b0bd47e657a45b0518",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/kNxa8z3e/versions/u7BRX44F/mcw-doors-1.1.5-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Windows 2.4.2",
+      "size": 1261268,
+      "sha256": "8970c40ec622edd34c9b055226b403af08ab441c77303a6dc625ae18005f8184",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/C7I0BCni/versions/rQUE4LCz/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Fences and Walls 1.2.1",
+      "size": 673871,
+      "sha256": "e4b0e5a5b67decc2285e71f017fb4f60284796fa0838de3edeaf6b7cb0395735",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/GmwLse2I/versions/jVdb0r4W/mcw-mcwfences-1.2.1-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar",
+      "category": "mods",
+      "name": "Macaw's Stairs 1.0.2",
+      "size": 529082,
+      "sha256": "177fe382ff22caa14983d862ead2717321315a5e4afa778d245e9acd2f61608d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/iP3wH1ha/versions/4t8L0dGP/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/BuildingWands_3.3.4_release_neoforge_1.21.1.jar",
+      "category": "mods",
+      "name": "Building Wands 3.3.4_release_neoforge_1.21.1",
+      "size": 1868566,
+      "sha256": "911617caa5b4a9547b36a3626c8e2eb069015c063658a169feb785fe2e49d249",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/XkisZUfp/versions/kk4q56y0/BuildingWands_3.3.4_release_neoforge_1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/trade-cycling-neoforge-1.21.1-1.0.23.jar",
+      "category": "mods",
+      "name": "Trade Cycling neoforge-1.21.1-1.0.23",
+      "size": 86678,
+      "sha256": "c2a407326ccfeaa06f1f6424a48e1bca391754edc77dc76a0ba2c8ace5158c93",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/qpPoAL6m/versions/9dxmi65z/trade-cycling-neoforge-1.21.1-1.0.23.jar"
+      ]
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "category": "mods",
+      "name": "Farmer's Delight 1.21.1-1.3.4",
+      "size": 3160490,
+      "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
+      ]
+    },
+    {
+      "path": "mods/letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "category": "mods",
+      "name": "[Let's Do] HerbalBrews 1.1.4",
+      "size": 760078,
+      "sha256": "c84a3479d520e7a3da3f87272176ac9f3b2308ccc81cac3c51a4aac81c91406a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Eh11TaTm/versions/kGYbyn9P/letsdo-herbalbrews-neoforge-1.1.4.jar"
+      ]
+    },
+    {
+      "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
+      "category": "mods",
+      "name": "[TaCZ] Timeless and Classics Zero 1.2.0-hotfix2",
+      "size": 68563537,
+      "sha256": "b7e1ce718ae38d62fa20d50708038265128350c1f9b363c21ca084613c8d6ce1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
+      ]
+    },
+    {
+      "path": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "category": "mods",
+      "name": "L_Ender's Cataclysm 3.33",
+      "size": 73375667,
+      "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+      ]
+    },
+    {
+      "path": "mods/lionfishapi-3.1.jar",
+      "category": "mods",
+      "name": "Lionfish-API 3.1",
+      "size": 91596,
+      "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar"
+      ]
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.12+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Iris Shaders 1.8.12+1.21.1-neoforge",
+      "size": 2438548,
+      "sha256": "3e3f94d2d5cdcb8145c4385d521974aa2d8669b2cc212351f70cf06488182e83",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/YL57xq9U/versions/t3ruzodq/iris-neoforge-1.8.12%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/sodium-neoforge-0.6.13+mc1.21.1.jar",
+      "category": "mods",
+      "name": "Sodium mc1.21.1-0.6.13-neoforge",
+      "size": 1162994,
+      "sha256": "7acd7af2ef75ec883a6872c17494ead65e38025151eb08a1d60e36d34377f403",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/AANobbMI/versions/Pb3OXVqC/sodium-neoforge-0.6.13%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "category": "mods",
+      "name": "ImmediatelyFast 1.6.15+1.21.1-neoforge",
+      "size": 368896,
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+      "category": "mods",
+      "name": "Entity Culling 1.12.2",
+      "size": 1524256,
+      "sha256": "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "category": "mods",
+      "name": "Dynamic FPS 3.11.4",
+      "size": 220193,
+      "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "category": "mods",
+      "name": "ModernFix 5.28.0+mc1.21.1",
+      "size": 643128,
+      "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
+      "category": "mods",
+      "name": "[EMF] Entity Model Features 3.3.15-neoforge-1.21",
+      "size": 667184,
+      "sha256": "ca2f7f8d4f0f3a7a7c375451ea94a64beca9132982ecaa0fde93567ef09da16f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/4I1XuqiY/versions/x3RJQhU6/entity_model_features-3.3.15-1.21-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
+      "category": "mods",
+      "name": "[ETF] Entity Texture Features 7.2.8-neoforge-1.21",
+      "size": 818036,
+      "sha256": "58992c1165c78bc611e1e1d4d2a38e8f54dd628d2c4dcdedbdab98668476568d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/BVzZfTc1/versions/POS2TzMU/entity_texture_features-7.2.8-1.21-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+      "category": "mods",
+      "name": "3D Skin Layers 1.11.4",
+      "size": 1905514,
+      "sha256": "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/zV5r3pPn/versions/GJTnQGfe/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/leawind_third_person-2.3.0-mc1.21-1.21.1-neoforge.jar",
+      "category": "mods",
+      "name": "Leawind's Third Person 2.3.0",
+      "size": 444185,
+      "sha256": "9b931ba49a6fb9e89abd261494b4fd5521ac16369aa56fed72ca6eeda4409011",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/S3D3QF0M/versions/IyzCjsmN/leawind_third_person-2.3.0-mc1.21-1.21.1-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "category": "mods",
+      "name": "LambDynamicLights - Dynamic Lights 4.8.12+1.21.1",
+      "size": 2023379,
+      "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+      "category": "mods",
+      "name": "Jade 🔍 15.10.6+neoforge",
+      "size": 726853,
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar"
+      ]
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "category": "mods",
+      "name": "Just Enough Items (JEI) 19.76.1.484",
+      "size": 7104181,
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar"
+      ]
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+      "category": "mods",
+      "name": "MezzConfig 0.7.1",
+      "size": 347249,
+      "sha256": "c42510938584eda0aae134003e367d745fd32ceac1836221cecac4cbc7bfa3a1",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar"
+      ]
+    },
+    {
+      "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "category": "mods",
+      "name": "Xaero's Minimap neoforge-1.21.1-26.6.0",
+      "size": 2186351,
+      "sha256": "d3398221b2262abfe2d394b588122e5b3fd2e4d8c4bf66a5fd357352fcf51b2e",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar"
+      ]
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "category": "mods",
+      "name": "Xaero's World Map neoforge-1.21.1-1.47.0",
+      "size": 1427078,
+      "sha256": "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
+      ]
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+      "category": "mods",
+      "name": "Emotecraft 2.4.12+1.21.1-forge",
+      "size": 861829,
+      "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+      "category": "mods",
+      "name": "AmbientSounds 6.3.11",
+      "size": 84815086,
+      "sha256": "72f57a9ba621f18994a17c5882f2d7fa34d27fa3614c1073d49bd3deda61b8d8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fM515JnW/versions/WGalCQAo/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
+      "category": "mods",
+      "name": "CreativeCore 2.13.57",
+      "size": 1240330,
+      "sha256": "a7ca317e1ab47584c53e2071d24deece79ef0886b1ffb820d58d1e104508dd11",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/OsZiaDHq/versions/LjSfJJpW/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/continuity-3.0.0+1.21.neoforge.jar",
+      "category": "mods",
+      "name": "Continuity 3.0.0+1.21.neoforge",
+      "size": 1014626,
+      "sha256": "4cc0a4a09ae09c64bb567e42381652b700f9cade5067a75e83115662cc475f0a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1IjD5062/versions/eXGUs5sy/continuity-3.0.0%2B1.21.neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/connector-2.0.0-beta.17+1.21.1-full.jar",
+      "category": "mods",
+      "name": "Sinytra Connector 2.0.0-beta.17+1.21.1",
+      "size": 4573244,
+      "sha256": "ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/u58R1TMW/versions/IITF0PRC/connector-2.0.0-beta.17%2B1.21.1-full.jar"
+      ]
+    },
+    {
+      "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "category": "mods",
+      "name": "Forgified Fabric API 0.116.15+2.3.6+1.21.1",
+      "size": 5612888,
+      "sha256": "bcbb5d8479032690d53debfcf61c0477080ff6d1d4dae9a9a85122b47377646a",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+      "category": "mods",
+      "name": "Inventory Profiles Next neoforge-1.21.1-2.2.5",
+      "size": 1295466,
+      "sha256": "05f1b8660f74f543fba61d4ce7cf8632d4c69a95b7c15b1a6fd442be2e397ca6",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar"
+      ]
+    },
+    {
+      "path": "mods/libIPN-neoforge-1.21.1-6.6.3.jar",
+      "category": "mods",
+      "name": "libIPN neoforge-1.21.1-6.6.3",
+      "size": 626146,
+      "sha256": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/onSQdWhM/versions/BGe4KMlE/libIPN-neoforge-1.21.1-6.6.3.jar"
+      ]
+    },
+    {
+      "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "category": "mods",
+      "name": "AppleSkin 3.0.9+mc1.21",
+      "size": 75804,
+      "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar"
+      ]
+    },
+    {
+      "path": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
+      "category": "mods",
+      "name": "Controlling 19.0.7",
+      "size": 77540,
+      "sha256": "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar"
+      ]
+    },
+    {
+      "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
+      "category": "mods",
+      "name": "Searchables 1.0.2",
+      "size": 77326,
+      "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "category": "mods",
+      "name": "Mouse Tweaks 1.21-2.26.1-neoforge",
+      "size": 73938,
+      "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+      ]
+    },
+    {
+      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+      "category": "mods",
+      "name": "Distant Horizons 3.4.0-1.21.1",
+      "size": 31246038,
+      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
+      "preserve": true,
+      "urls": [
+        "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
+      ],
+      "optional": true
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "category": "mods",
+      "name": "CustomSkinLoader 15.1-Universal",
+      "size": 222917,
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ftb-quests-neoforge-2101.1.39.jar",
+      "category": "mods",
+      "name": "ftb-quests-neoforge 2101.1.39",
+      "size": 1670999,
+      "sha256": "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e",
+      "preserve": false,
+      "urls": [
+        "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-neoforge/2101.1.39/ftb-quests-neoforge-2101.1.39.jar"
+      ]
+    },
+    {
+      "path": "mods/ftb-library-neoforge-2101.1.40.jar",
+      "category": "mods",
+      "name": "ftb-library-neoforge 2101.1.40",
+      "size": 1643436,
+      "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50",
+      "preserve": false,
+      "urls": [
+        "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-neoforge/2101.1.40/ftb-library-neoforge-2101.1.40.jar"
+      ]
+    },
+    {
+      "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+      "category": "mods",
+      "name": "ftb-teams-neoforge 2101.1.12",
+      "size": 308430,
+      "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2",
+      "preserve": false,
+      "urls": [
+        "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-neoforge/2101.1.12/ftb-teams-neoforge-2101.1.12.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.4.1.jar",
+      "category": "mods",
+      "name": "星穹菜单 · NeoForge 1.4.1",
+      "preserve": false,
+      "size": 12982796,
+      "sha256": "eddd737947ccdc0ab0dd430e1090d5997584446b2e0d6ee786c2afe4db69d2ad",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/eddd737947cc-starcube-menu-client-neoforge-1.4.1.jar"
+      ]
+    },
+    {
+      "path": "config/freeterraforged/presets/xingqiong-large-world.json",
+      "category": "config",
+      "name": "方块闲境大世界自定义地形预设",
+      "size": 25320,
+      "sha256": "2257435385be82008c1e33cfe6a9af90d29815baa56257a7a542234f6769e230",
+      "preserve": false,
+      "urls": [
+        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-2257435385be.json"
+      ]
+    },
+    {
+      "path": "config/DistantHorizons.toml",
+      "category": "config",
+      "name": "Distant Horizons 默认关闭 · 保留个人设置",
+      "size": 146,
+      "sha256": "6f020eb58783356e4ee55e6a97d1ac52a2f4e1be8fbeb7a70b9ed086701cdc07",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml"
+      ]
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1p1.zip",
+      "category": "shaderpacks",
+      "name": "BSL v10.1p1",
+      "size": 1124713,
+      "sha256": "aca54360ec808b5c11e9a5bdaa5516ad9eaee494225c0199580103650bf74f59",
+      "preserve": true,
+      "urls": [
+        "https://cdn.modrinth.com/data/Q1vvjJYV/versions/llOjTDPW/BSL_v10.1p1.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/Bliss-Shader-Unstable.zip",
+      "category": "shaderpacks",
+      "name": "Bliss-Shader-Unstable.zip",
+      "size": 1934011,
+      "sha256": "a08723e5697c74e1c85a56f193a99981fb3353990de9155dda25913f18a746b6",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/Eclipse-Shader-Unstable.zip",
+      "category": "shaderpacks",
+      "name": "Eclipse-Shader-Unstable.zip",
+      "size": 47020925,
+      "sha256": "d0ebd28417746474b21fa6c494ede331927d771c9ffc789eed28027f22649b0b",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+      "category": "shaderpacks",
+      "name": "Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+      "size": 1386021,
+      "sha256": "dc3ff07ac630cc2d6c4dda7a5891531caa84698904dedd988dd1bfa021586560",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/Sundial-Lite-main.zip",
+      "category": "shaderpacks",
+      "name": "Sundial-Lite-main.zip",
+      "size": 1350481,
+      "sha256": "fed5e5d7be6b59e742c0f16dcd26fb43c60f2e29b8fb6e6352fdf9766def1f4e",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/continuum-2.0-redux.zip",
+      "category": "shaderpacks",
+      "name": "continuum-2.0-redux.zip",
+      "size": 11921373,
+      "sha256": "decc4d983aa0ea35ef86e9d2832aeaf5b88fd9114e623d366ab077fecd096742",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/iterationRP Alpha 0.8.26 hotfix.zip",
+      "category": "shaderpacks",
+      "name": "iterationRP Alpha 0.8.26 hotfix.zip",
+      "size": 21879927,
+      "sha256": "b73e180401eca11bce696cf6e1697271ef332e6e7d6427a738efa446080693bc",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/photon-main.zip",
+      "category": "shaderpacks",
+      "name": "photon-main.zip",
+      "size": 8984644,
+      "sha256": "dd21b366ab0d2c2fc05118e7c83a16b8e769695fe659cd85862eca6ab6d4a1fa",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/photon-voxy-support.zip",
+      "category": "shaderpacks",
+      "name": "photon-voxy-support.zip",
+      "size": 8991162,
+      "sha256": "223bd02b82b09b168764d51ace71af1421e2de62831013426f8dffdfcca2c6ba",
+      "preserve": true,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "resourcepacks/StarCube-Menu-Fabric-1.0.zip",
+      "name": "星穹菜单与中文牌面 · Fabric 1.21.1",
+      "category": "resourcepacks",
+      "preserve": true,
+      "sha256": "75de57c08bd1a697f0993ece50a27b8957361a2c51341ec914890717eff13fc4",
+      "sha1": "334ae27a15a668857656dbed6de8d3fb721efe0d",
+      "size": 2618623,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "options.txt",
+      "name": "中文与键位默认设置",
+      "category": "config",
+      "preserve": true,
+      "sha256": "2f581708967acaf40fa80a88cd1bbb5628724b1a38294fade2d34a09441e5f4c",
+      "sha1": "450980a2a5290f6e53c7522b06c323785e420268",
+      "size": 6997,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
+        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
+      ]
+    }
+  ],
+  "forgeRuntime": {
+    "size": 48202266,
+    "sha256": "4db4ddffef4045e175db57c2df7ed4e6055cfb449469c9452fa21c94cc00f7d8",
+    "urls": [
+      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4db4ddffef40-neoforge-runtime-1.21.1.zip"
+    ]
+  },
+  "retiredFiles": [
+    {
+      "path": "mods/starcube-menu-client-1.2.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 猎场六款枪械涂装与六款刀外观",
+      "size": 10805765,
+      "sha256": "df9b98972e6a41e90f0b2bb412962a45742d22230731da749dea54ed26ab562c",
+      "preserve": false
+    },
+    {
+      "path": "mods/starcube-menu-client-1.1.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 紧凑猎场信息 / 自选材质 / 换弹键修复",
+      "size": 10803137,
+      "sha256": "590a50d28251287f4b87f4752bd926609b2a60da288fcdd14eab39b8a99bf68d",
+      "preserve": false
+    },
+    {
+      "path": "mods/starcube-menu-client-1.0.0.jar",
+      "category": "mods",
+      "name": "星穹卡片菜单 / 猎场信息 / 方块小镇资源修复",
+      "size": 10789481,
+      "sha256": "a584587348e66bf1bd584a71117262625bf350f6f8b0fd373f726bf10e045e79",
+      "preserve": false
+    },
     {
       "path": "mods/superbwarfare-1.21.1-0.8.9.2.jar",
       "category": "mods",
@@ -829,28 +1909,6 @@
       ]
     },
     {
-      "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
-      "category": "mods",
-      "name": "Distant Horizons 3.4.0-1.21.1",
-      "size": 31246038,
-      "sha256": "f7fb18da888cd0cdb7130f7e654a6544ef35f788ccf2279f2cbc280d82596730",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
-      "category": "mods",
-      "name": "CustomSkinLoader 15.1-Universal",
-      "size": 222917,
-      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar"
-      ]
-    },
-    {
       "path": "mods/ftb-quests-fabric-2101.1.39.jar",
       "category": "mods",
       "name": "FTB Quests 2101.1.39",
@@ -897,173 +1955,6 @@
       ]
     },
     {
-      "path": "config/freeterraforged/presets/xingqiong-large-world.json",
-      "category": "config",
-      "name": "方块闲境大世界自定义地形预设",
-      "size": 25320,
-      "sha256": "2257435385be82008c1e33cfe6a9af90d29815baa56257a7a542234f6769e230",
-      "preserve": false,
-      "urls": [
-        "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/fabric-presets/xingqiong-large-world-2257435385be.json"
-      ]
-    },
-    {
-      "path": "config/DistantHorizons.toml",
-      "category": "config",
-      "name": "Distant Horizons 默认关闭 · 保留个人设置",
-      "size": 146,
-      "sha256": "6f020eb58783356e4ee55e6a97d1ac52a2f4e1be8fbeb7a70b9ed086701cdc07",
-      "preserve": true,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6f020eb58783-DistantHorizons.toml"
-      ]
-    },
-    {
-      "path": "shaderpacks/BSL_v10.1p1.zip",
-      "category": "shaderpacks",
-      "name": "BSL v10.1p1",
-      "size": 1124713,
-      "sha256": "aca54360ec808b5c11e9a5bdaa5516ad9eaee494225c0199580103650bf74f59",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/Q1vvjJYV/versions/llOjTDPW/BSL_v10.1p1.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/Bliss-Shader-Unstable.zip",
-      "category": "shaderpacks",
-      "name": "Bliss-Shader-Unstable.zip",
-      "size": 1934011,
-      "sha256": "a08723e5697c74e1c85a56f193a99981fb3353990de9155dda25913f18a746b6",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a08723e5-Bliss-Shader-Unstable.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/Eclipse-Shader-Unstable.zip",
-      "category": "shaderpacks",
-      "name": "Eclipse-Shader-Unstable.zip",
-      "size": 47020925,
-      "sha256": "d0ebd28417746474b21fa6c494ede331927d771c9ffc789eed28027f22649b0b",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d0ebd284-Eclipse-Shader-Unstable.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
-      "category": "shaderpacks",
-      "name": "Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
-      "size": 1386021,
-      "sha256": "dc3ff07ac630cc2d6c4dda7a5891531caa84698904dedd988dd1bfa021586560",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dc3ff07a-Helian-MMCO_v0.4.6c_Sundial-lite_edit.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/Sundial-Lite-main.zip",
-      "category": "shaderpacks",
-      "name": "Sundial-Lite-main.zip",
-      "size": 1350481,
-      "sha256": "fed5e5d7be6b59e742c0f16dcd26fb43c60f2e29b8fb6e6352fdf9766def1f4e",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fed5e5d7-Sundial-Lite-main.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/continuum-2.0-redux.zip",
-      "category": "shaderpacks",
-      "name": "continuum-2.0-redux.zip",
-      "size": 11921373,
-      "sha256": "decc4d983aa0ea35ef86e9d2832aeaf5b88fd9114e623d366ab077fecd096742",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/decc4d98-continuum-2.0-redux.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/iterationRP Alpha 0.8.26 hotfix.zip",
-      "category": "shaderpacks",
-      "name": "iterationRP Alpha 0.8.26 hotfix.zip",
-      "size": 21879927,
-      "sha256": "b73e180401eca11bce696cf6e1697271ef332e6e7d6427a738efa446080693bc",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b73e1804-iterationRP_Alpha_0.8.26_hotfix.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/photon-main.zip",
-      "category": "shaderpacks",
-      "name": "photon-main.zip",
-      "size": 8984644,
-      "sha256": "dd21b366ab0d2c2fc05118e7c83a16b8e769695fe659cd85862eca6ab6d4a1fa",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/dd21b366-photon-main.zip"
-      ]
-    },
-    {
-      "path": "shaderpacks/photon-voxy-support.zip",
-      "category": "shaderpacks",
-      "name": "photon-voxy-support.zip",
-      "size": 8991162,
-      "sha256": "223bd02b82b09b168764d51ace71af1421e2de62831013426f8dffdfcca2c6ba",
-      "preserve": false,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/223bd02b-photon-voxy-support.zip"
-      ]
-    },
-    {
-      "path": "resourcepacks/StarCube-Menu-Fabric-1.0.zip",
-      "name": "星穹菜单与中文牌面 · Fabric 1.21.1",
-      "category": "resourcepacks",
-      "preserve": false,
-      "sha256": "75de57c08bd1a697f0993ece50a27b8957361a2c51341ec914890717eff13fc4",
-      "sha1": "334ae27a15a668857656dbed6de8d3fb721efe0d",
-      "size": 2618623,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/75de57c0-StarCube-Menu-Fabric-1.0.zip"
-      ]
-    },
-    {
-      "path": "options.txt",
-      "name": "中文与键位默认设置",
-      "category": "config",
-      "preserve": true,
-      "sha256": "2f581708967acaf40fa80a88cd1bbb5628724b1a38294fade2d34a09441e5f4c",
-      "sha1": "450980a2a5290f6e53c7522b06c323785e420268",
-      "size": 6997,
-      "urls": [
-        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
-        "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2f581708-options.txt"
-      ]
-    },
-    {
       "path": "mods/tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
       "category": "mods",
       "name": "TaCZ: Refabricated · 猎场扩展枪械",
@@ -1073,42 +1964,6 @@
       "urls": [
         "https://cdn.modrinth.com/data/1j76DVHU/versions/PFmhVjJo/tacz-refabricated-1.0.1-neo1.2.0-hotfix%2Bmc1.21.1.jar"
       ]
-    }
-  ],
-  "forgeRuntime": {
-    "sha256": "7b66195f47f4e50b5e7b08394b4792ff427bb9b8603d3aff9258b60272dbd288",
-    "sha1": "0f5681419df2c72a24515d14c1021511a7b65b4f",
-    "size": 4231569,
-    "urls": [
-      "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip",
-      "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip",
-      "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b66195f-fabric-runtime-1.21.1.zip"
-    ]
-  },
-  "retiredFiles": [
-    {
-      "path": "mods/starcube-menu-client-1.2.0.jar",
-      "category": "mods",
-      "name": "星穹卡片菜单 / 猎场六款枪械涂装与六款刀外观",
-      "size": 10805765,
-      "sha256": "df9b98972e6a41e90f0b2bb412962a45742d22230731da749dea54ed26ab562c",
-      "preserve": false
-    },
-    {
-      "path": "mods/starcube-menu-client-1.1.0.jar",
-      "category": "mods",
-      "name": "星穹卡片菜单 / 紧凑猎场信息 / 自选材质 / 换弹键修复",
-      "size": 10803137,
-      "sha256": "590a50d28251287f4b87f4752bd926609b2a60da288fcdd14eab39b8a99bf68d",
-      "preserve": false
-    },
-    {
-      "path": "mods/starcube-menu-client-1.0.0.jar",
-      "category": "mods",
-      "name": "星穹卡片菜单 / 猎场信息 / 方块小镇资源修复",
-      "size": 10789481,
-      "sha256": "a584587348e66bf1bd584a71117262625bf350f6f8b0fd373f726bf10e045e79",
-      "preserve": false
     }
   ]
 }
