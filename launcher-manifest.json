@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-5",
+  "packVersion": "2026-12-08-neoforge-stable-6",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "菜单与牌局操作优化、立体网球、军械资源修复；Voxy默认关闭，可在视频设置开启。模组更新需退出游戏同步一次，之后服务器日常配置更新仍无需重开客户端。",
+  "announcement": "新增Broville黄昏雨战：五份解药、港口接应、金字塔守点2分钟；地面与自动炮艇/自驾直升机配合，有限弹药和标定空投。新增任务HUD、路线光柱与兼容配件库，移除方块小镇及专用建模附属。客户端模组需更新，启动器仍用1.8.3。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -136,17 +136,6 @@
       ]
     },
     {
-      "path": "mods/yuushya-1.21.0-neoforge-2.2.3.jar",
-      "category": "mods",
-      "name": "Yuushya Townscape 2.2.3",
-      "size": 23381639,
-      "sha256": "193c1469ece0bd281364e817cd099aae1e0929c2bbd34f835358a2e5b194125f",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/lfVtagkm/versions/tP3bW7cj/yuushya-1.21.0-neoforge-2.2.3.jar"
-      ]
-    },
-    {
       "path": "mods/architectury-13.0.12-neoforge.jar",
       "category": "mods",
       "name": "Architectury API 13.0.12+neoforge",
@@ -155,17 +144,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/yuushya_modelling-1.21.1-2.4.1.jar",
-      "category": "mods",
-      "name": "Yuushya Modelling 2.4.1",
-      "size": 693143,
-      "sha256": "eede4bd24a1b20aeb007c03761903aed8061b9b826dc68349a8ca146c9944ae5",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/RxVV6ldg/versions/BEzfp616/yuushya_modelling-1.21.1-2.4.1.jar"
       ]
     },
     {
@@ -1039,17 +1017,6 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.7.0.jar",
-      "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.7.0.jar",
-      "preserve": false,
-      "sha256": "2b6ac7fbbf7c3ac40d6dc67524e47c87234ba81d378459a60d0a273afb5fb528",
-      "size": 23103411,
-      "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2b6ac7fbbf7c-starcube-menu-client-neoforge-1.7.0.jar"
-      ]
-    },
-    {
       "path": "mods/starcube-hunt-content-neoforge-1.2.0.jar",
       "category": "mods",
       "name": "starcube-hunt-content-neoforge-1.2.0.jar",
@@ -1124,6 +1091,17 @@
       "size": 134,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5df655bd561a-voxy-config.json"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.8.2.jar",
+      "category": "mods",
+      "name": "StarCube Menu 1.8.2 · Broville evacuation and compatible attachments",
+      "preserve": false,
+      "size": 19507568,
+      "sha256": "289a8551493b4ae63ca218da7f23c8b094eaa9221a72999a33cdd68d04bba357",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/289a8551493b-starcube-menu-client-neoforge-1.8.2.jar"
       ]
     }
   ],
@@ -2122,6 +2100,39 @@
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/10fc42e92c0c-starcube-hunt-content-neoforge-1.1.0.jar"
       ],
       "optional": false
+    },
+    {
+      "path": "mods/yuushya-1.21.0-neoforge-2.2.3.jar",
+      "category": "mods",
+      "name": "Yuushya Townscape 2.2.3",
+      "size": 23381639,
+      "sha256": "193c1469ece0bd281364e817cd099aae1e0929c2bbd34f835358a2e5b194125f",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/lfVtagkm/versions/tP3bW7cj/yuushya-1.21.0-neoforge-2.2.3.jar"
+      ]
+    },
+    {
+      "path": "mods/yuushya_modelling-1.21.1-2.4.1.jar",
+      "category": "mods",
+      "name": "Yuushya Modelling 2.4.1",
+      "size": 693143,
+      "sha256": "eede4bd24a1b20aeb007c03761903aed8061b9b826dc68349a8ca146c9944ae5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/RxVV6ldg/versions/BEzfp616/yuushya_modelling-1.21.1-2.4.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.7.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.7.0.jar",
+      "preserve": false,
+      "sha256": "2b6ac7fbbf7c3ac40d6dc67524e47c87234ba81d378459a60d0a273afb5fb528",
+      "size": 23103411,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2b6ac7fbbf7c-starcube-menu-client-neoforge-1.7.0.jar"
+      ]
     }
   ]
 }
