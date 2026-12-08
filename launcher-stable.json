@@ -1,12 +1,12 @@
 {
-  "version": "1.7.4",
-  "notes": "修复旧启动器没有安装记录时残留旧版官方菜单组件的问题：仅按发布清单中的路径与哈希清理旧官方文件，保留玩家自加和修改的资源。保留资源重置备份功能。",
-  "sha256": "227a6f4cd4296ec515783496bee4f551f6acbfde86b50b6c0775fd0b960cdca1",
-  "size": 10640896,
+  "version": "1.8.1",
+  "notes": "新增 ZIP 资源导入、本地资源启动，以及 Mods/材质/光影三件套导出。GitHub 直连与两条代理同时选择可用线路，下载停滞时切换线路，保留哈希校验和个人资源。",
+  "sha256": "9468b9831f8eef54f06e31fa1eae65b5038c1fcdbe1b03c6905247e0e4793eb0",
+  "size": 10778624,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.4-227a6f4cd429.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.4-227a6f4cd429.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.7.4-227a6f4cd429.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.1-9468b9831f8e.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.1-9468b9831f8e.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.8.1-9468b9831f8e.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "GitHub"
