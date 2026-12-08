@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "建筑生活 × 生物探索 × 飞机枪械 × 插件棋牌",
-  "packVersion": "2026-12-08-neoforge-stable-3",
+  "packVersion": "2026-12-08-neoforge-stable-4",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "猎场战备室：先配装试射，全员准备后由队长出发；8个自由武器位，结算返回战备；敌方范围与冲锋预警、电弧表现更新。个人材质、光影和画面设置继续保留。",
+  "announcement": "猎场进化更新：灾变先驱者、两把固定进度毕业枪、32种成长卡和猎场感知AI。个人材质、光影和画面设置保留。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -896,14 +896,14 @@
       ]
     },
     {
-      "path": "mods/starcube-hunt-content-neoforge-1.0.2.jar",
+      "path": "mods/starcube-hunt-content-neoforge-1.1.0.jar",
       "category": "mods",
-      "name": "星穹猎场军械内容 1.0.2",
+      "name": "猎场军械 · 毕业武器 1.1.0",
       "preserve": false,
-      "size": 56460218,
-      "sha256": "1140b2e111c145524e7a9d760f0630ae7749d9901324e6907c2a65b34247f0c3",
+      "size": 56543478,
+      "sha256": "10fc42e92c0c1d6a89d207a61d204fa5e9946245501fe265b0f20e1e666933df",
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1140b2e111c1-starcube-hunt-content-neoforge-1.0.2.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/10fc42e92c0c-starcube-hunt-content-neoforge-1.1.0.jar"
       ]
     },
     {
@@ -2018,6 +2018,17 @@
       "sha256": "9431dadef43590249287fc43f17e59249929f423a6598668a594e3e63a718577",
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9431dadef435-starcube-menu-client-neoforge-1.5.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.0.2.jar",
+      "category": "mods",
+      "name": "星穹猎场军械内容 1.0.2",
+      "preserve": false,
+      "size": 56460218,
+      "sha256": "1140b2e111c145524e7a9d760f0630ae7749d9901324e6907c2a65b34247f0c3",
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1140b2e111c1-starcube-hunt-content-neoforge-1.0.2.jar"
       ]
     }
   ]
