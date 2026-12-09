@@ -1,12 +1,14 @@
 {
-  "version": "1.9.2",
-  "notes": "重点修复下载卡住与面板进度假死：改用错峰竞速+线路健康度记忆避免代理限流，全局字节进度+心跳防卡死，支持断线自动同步与一键中止续传。",
-  "sha256": "0324e43baa170b5c84d5bf11eef71c3617a6d68aca07151c04da92e6e4c42394",
-  "size": 11621888,
+  "version": "1.9.3",
+  "notes": "紧急修复 1.9.2 点击更新时双锁死锁卡在 0% 的问题；清单拉取新增 jsDelivr 国内免代理 CDN，文件下载扩展至 4 路实测存活加速镜像。",
+  "sha256": "c3ec5421007887648038ddd55d3a8d357ee905777c3c33f911b6c99b32ec2cd8",
+  "size": 11643392,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.2-0324e43baa17.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.2-0324e43baa17.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.2-0324e43baa17.exe"
+    "https://gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
+    "https://hk.gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "GitHub 稳定版"
