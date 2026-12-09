@@ -1,15 +1,16 @@
 {
-  "version": "1.9.3",
-  "notes": "紧急修复 1.9.2 点击更新时双锁死锁卡在 0% 的问题；清单拉取新增 jsDelivr 国内免代理 CDN，文件下载扩展至 4 路实测存活加速镜像。",
-  "sha256": "c3ec5421007887648038ddd55d3a8d357ee905777c3c33f911b6c99b32ec2cd8",
-  "size": 11643392,
+  "version": "1.9.4",
+  "notes": "接入 Gitee 国内高速直连源，同时完整保留 jsDelivr + 4 路 GitHub 加速镜像与官方直连，全链路 8 路自动容灾，任意路线失败秒切换！",
+  "sha256": "673238d07eec5f7802e3dd06d65c27d2ef1977f761fd65966616fe42c8344132",
+  "size": 11644928,
   "urls": [
-    "https://gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
-    "https://hk.gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.3-c3ec54210078.exe"
+    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.4-673238d07eec.exe",
+    "https://gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.4-673238d07eec.exe",
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.4-673238d07eec.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.4-673238d07eec.exe",
+    "https://hk.gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.4-673238d07eec.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.4-673238d07eec.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
-  "resourceSource": "GitHub 稳定版"
+  "resourceSource": "星穹方块 NeoForge 1.21.1 终极封板"
 }
