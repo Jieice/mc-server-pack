@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-22",
+  "packVersion": "2026-12-09-neoforge-stable-23",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【stable-22 材质一次加载】公共菜单与感染者材质随游戏启动加载，取消进服重复推送和猎场/炮艇自动切包。请退出游戏更新客户端，服务端重启后生效。保留自选资源包与光影，启动器仍为 2.1.2。",
+  "announcement": "【stable-23 炮艇体验修复】修正远景 95989 / 96748 误报；观战按 F 选队友即传送，之后自由移动；出生岛南岸部署16艘满油摩托艇；团队解药仅显示共享信息，普通杂物可丢弃；开放普通地形拆除与爆炸破坏，保护任务设施并在本局结束恢复。请退出游戏更新客户端，服务端需重启一次。启动器保持2.1.2。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -972,11 +972,11 @@
       "path": "resourcepacks/starcube-broville-terrain-v1.zip",
       "category": "resourcepacks",
       "name": "Broville 全图远景",
-      "size": 373029429,
-      "sha256": "0d45615182c86ae4f6adef20c849cad1239151085826e16175326007372aae6a",
+      "size": 353694425,
+      "sha256": "f1dc77f33d9b7580058c3c2ae57507de052e1f4cea6dabeee66995a6c74f1a3f",
       "preserve": false,
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0d45615182c8-starcube-broville-terrain-v1.zip"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f1dc77f33d9b-starcube-broville-terrain-v1.zip"
       ]
     },
     {
@@ -991,15 +991,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.11.3.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.11.4.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.10.2.jar",
-      "size": 21948910,
-      "sha256": "4dd922ddf01a8af5785a6fa3ba85a15c37bb7faa2bee1ba5ff068d3a6262e784",
+      "name": "starcube-menu-client-neoforge-1.11.4.jar",
+      "size": 21949280,
+      "sha256": "4354d416cb47e8cd088cdf5f0fd84de6eab69d59b0a315ecdacf75f8670bdcf4",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/4dd922ddf01a-starcube-menu-client-neoforge-1.11.3.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4dd922ddf01a-starcube-menu-client-neoforge-1.11.3.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/4354d416cb47-starcube-menu-client-neoforge-1.11.4.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4354d416cb47-starcube-menu-client-neoforge-1.11.4.jar"
       ]
     },
     {
@@ -3107,6 +3107,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/8e8c306350f0-starcube-menu-client-neoforge-1.11.2.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8e8c306350f0-starcube-menu-client-neoforge-1.11.2.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.11.3.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.10.2.jar",
+      "size": 21948910,
+      "sha256": "4dd922ddf01a8af5785a6fa3ba85a15c37bb7faa2bee1ba5ff068d3a6262e784",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/4dd922ddf01a-starcube-menu-client-neoforge-1.11.3.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4dd922ddf01a-starcube-menu-client-neoforge-1.11.3.jar"
       ]
     }
   ]
