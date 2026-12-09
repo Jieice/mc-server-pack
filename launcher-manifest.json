@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-18",
+  "packVersion": "2026-12-09-neoforge-stable-19",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【stable-18 兼容修复】修复 AshVehicle / HaloVecs 与卓越前线 0.8.9.2 的静态方法调用冲突，移除 JEI；启动器 2.1.1 新增「导出报错到桌面」按钮，一键保存崩溃报告。",
+  "announcement": "【stable-19 体验修复】Q/E探身关闭；统一键位与内置图更新，小地图右上、YSM小人隐藏。炮艇备弹减负、职责防全空中队、HUD收紧、改枪台与信标修复；补齐AshVehicle/HaloVecs兼容调用。客户端和服务器均需重启更新。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -991,15 +991,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.10.2.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.11.0.jar",
       "category": "mods",
       "name": "starcube-menu-client-neoforge-1.10.2.jar",
-      "size": 21964869,
-      "sha256": "17a254dc6df306fc1ad11baa9f211c72bc371338c19b509bd73013406abdca51",
+      "size": 21976510,
+      "sha256": "0b91bca229495f4d3bde77d4a10b338b1589a1170a9b349998a65f33d75d1c52",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/17a254dc6df3-starcube-menu-client-neoforge-1.10.2.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/17a254dc6df3-starcube-menu-client-neoforge-1.10.2.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/0b91bca22949-starcube-menu-client-neoforge-1.11.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0b91bca22949-starcube-menu-client-neoforge-1.11.0.jar"
       ]
     },
     {
@@ -1348,15 +1348,15 @@
       ]
     },
     {
-      "path": "mods/ashvehicle-1.21.1-4.6-8.9-starcube1.jar",
+      "path": "mods/ashvehicle-1.21.1-4.6-8.9-starcube2.jar",
       "category": "mods",
       "name": "AshVehicle · 卓越前线 0.8.9.2 兼容修复",
-      "size": 18735016,
-      "sha256": "33e20536a6fab362dbe4a5263c5b7e7b3f62f809fa6e4e1e3b8ac97d2b04d4d8",
+      "size": 18734126,
+      "sha256": "5b9fb6be2986cdb35c480624395d96a3d617eb9bed015dbcb05a97a15ff959cb",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/33e20536a6fa-ashvehicle-1.21.1-4.6-8.9-starcube1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/33e20536a6fa-ashvehicle-1.21.1-4.6-8.9-starcube1.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/5b9fb6be2986-ashvehicle-1.21.1-4.6-8.9-starcube2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5b9fb6be2986-ashvehicle-1.21.1-4.6-8.9-starcube2.jar"
       ]
     },
     {
@@ -1386,15 +1386,15 @@
       ]
     },
     {
-      "path": "mods/halovecs-1.21.1-5.1.0-starcube1.jar",
+      "path": "mods/halovecs-1.21.1-5.1.0-starcube2.jar",
       "category": "mods",
       "name": "HaloVecs · 卓越前线 0.8.9.2 兼容修复",
-      "size": 1328243,
-      "sha256": "8b357101a226ad2c049a9db7e4f24c0eb9604862b4443ab3e1ed33f8d0e4bae9",
+      "size": 1328533,
+      "sha256": "417cb29938aa52d88a38ef4a03964856fe47228558bc5fccd31e58d6b2d47a75",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/8b357101a226-halovecs-1.21.1-5.1.0-starcube1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8b357101a226-halovecs-1.21.1-5.1.0-starcube1.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/417cb29938aa-halovecs-1.21.1-5.1.0-starcube2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/417cb29938aa-halovecs-1.21.1-5.1.0-starcube2.jar"
       ]
     },
     {
@@ -1577,6 +1577,42 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ebc60eebfe30-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube2.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ebc60eebfe30-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube2.jar"
+      ]
+    },
+    {
+      "path": "config/yes_steve_model-client.toml",
+      "category": "config",
+      "name": "界面默认设置 · yes_steve_model-client.toml",
+      "preserve": true,
+      "size": 1751,
+      "sha256": "81a5f7eab6c8c1fca956ea3e9c904445b86daf92adabdb9212c1d9b4dd06624e",
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/81a5f7eab6c8-yes_steve_model-client.toml",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/81a5f7eab6c8-yes_steve_model-client.toml"
+      ]
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "category": "config",
+      "name": "界面默认设置 · xaerohud.txt",
+      "preserve": true,
+      "size": 122,
+      "sha256": "6de57f88c55043cfafb952219205e2080da514284c822a277cd9f1ef804f0def",
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/6de57f88c550-xaerohud.txt",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6de57f88c550-xaerohud.txt"
+      ]
+    },
+    {
+      "path": "config/soundattract/awareness.toml",
+      "category": "config",
+      "name": "界面默认设置 · soundattract/awareness.toml",
+      "preserve": true,
+      "size": 1173,
+      "sha256": "d3cf96121d5188a9e48642592b9c32d3b4a53f1b3f0f5cab26eeb0f78c45b16c",
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/d3cf96121d51-awareness.toml",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d3cf96121d51-awareness.toml"
       ]
     }
   ],
@@ -2999,6 +3035,42 @@
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/53c0d90a83de-halovecs-1.21.1-5.1.0.jar",
         "https://cdn.modrinth.com/data/wnsOjcv5/versions/anX6xSAe/halovecs-1.21.1-5.1.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/53c0d90a83de-halovecs-1.21.1-5.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/ashvehicle-1.21.1-4.6-8.9-starcube1.jar",
+      "category": "mods",
+      "name": "AshVehicle · 卓越前线 0.8.9.2 兼容修复",
+      "size": 18735016,
+      "sha256": "33e20536a6fab362dbe4a5263c5b7e7b3f62f809fa6e4e1e3b8ac97d2b04d4d8",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/33e20536a6fa-ashvehicle-1.21.1-4.6-8.9-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/33e20536a6fa-ashvehicle-1.21.1-4.6-8.9-starcube1.jar"
+      ]
+    },
+    {
+      "path": "mods/halovecs-1.21.1-5.1.0-starcube1.jar",
+      "category": "mods",
+      "name": "HaloVecs · 卓越前线 0.8.9.2 兼容修复",
+      "size": 1328243,
+      "sha256": "8b357101a226ad2c049a9db7e4f24c0eb9604862b4443ab3e1ed33f8d0e4bae9",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/8b357101a226-halovecs-1.21.1-5.1.0-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8b357101a226-halovecs-1.21.1-5.1.0-starcube1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.10.2.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.10.2.jar",
+      "size": 21964869,
+      "sha256": "17a254dc6df306fc1ad11baa9f211c72bc371338c19b509bd73013406abdca51",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/17a254dc6df3-starcube-menu-client-neoforge-1.10.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/17a254dc6df3-starcube-menu-client-neoforge-1.10.2.jar"
       ]
     }
   ]

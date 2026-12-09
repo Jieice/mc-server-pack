@@ -1,13 +1,13 @@
 {
-  "version": "2.1.1",
-  "notes": "报错弹窗和日志窗口新增「导出报错到桌面」按钮，一键生成桌面报错 TXT 文件。",
-  "sha256": "e2f7d41db3713dd6f892cab85516662198c84c34bc53edca0d3981d33736bd93",
-  "size": 11668992,
+  "version": "2.1.2",
+  "notes": "更新统一键位与内置中文键位图：关闭探身，避开跑酷、护甲、载具与枪械快捷键冲突。",
+  "sha256": "dd3a9e5c6478af8d7e82a3fcafe29af1e8cde446feb48a5f07466ffdfdec9154",
+  "size": 11672576,
   "urls": [
-    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.1-e2f7d41db371.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.1-e2f7d41db371.exe"
+    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.2-dd3a9e5c6478.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.2-dd3a9e5c6478.exe"
   ],
-  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-42b725cf6c78ca69.json",
-  "resourceManifestSha256": "42b725cf6c78ca69faf2f15b0a64210f57c6c4778d376ae3d87d893d64b285b2",
+  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-cf460e62fd2bf936.json",
+  "resourceManifestSha256": "cf460e62fd2bf93624db4c47ca1962ce42e5e9305ec371e385612c4a116e3f96",
   "resourceSource": "星穹方块 NeoForge 1.21.1"
 }
