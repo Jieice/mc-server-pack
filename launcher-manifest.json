@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-19",
+  "packVersion": "2026-12-09-neoforge-stable-20",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【stable-19 体验修复】Q/E探身关闭；统一键位与内置图更新，小地图右上、YSM小人隐藏。炮艇备弹减负、职责防全空中队、HUD收紧、改枪台与信标修复；补齐AshVehicle/HaloVecs兼容调用。客户端和服务器均需重启更新。",
+  "announcement": "【stable-20 模组精简】移除 AshVehicle、MTS/Immersive Vehicles 与官方载具包、YSM；撤下对应炮艇载具和皮肤祈愿入口。原石余额与历史保留。请退出游戏更新客户端，等待服务端同步重启后进入。启动器仍为 2.1.2。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -991,15 +991,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.11.0.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.11.1.jar",
       "category": "mods",
       "name": "starcube-menu-client-neoforge-1.10.2.jar",
-      "size": 21976510,
-      "sha256": "0b91bca229495f4d3bde77d4a10b338b1589a1170a9b349998a65f33d75d1c52",
+      "size": 21975987,
+      "sha256": "637ae6c1565dfec63b8064099135ea64f154464d850c77bf1101f3f7bb1c957f",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/0b91bca22949-starcube-menu-client-neoforge-1.11.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0b91bca22949-starcube-menu-client-neoforge-1.11.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/637ae6c1565d-starcube-menu-client-neoforge-1.11.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/637ae6c1565d-starcube-menu-client-neoforge-1.11.1.jar"
       ]
     },
     {
@@ -1012,18 +1012,6 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/96b2483879a3-starcube-hunt-content-neoforge-1.3.1.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/96b2483879a3-starcube-hunt-content-neoforge-1.3.1.jar"
-      ]
-    },
-    {
-      "path": "mods/ysm-2.6.5-neoforge+mc1.21.1-release.jar",
-      "category": "mods",
-      "name": "Yes Steve Model 3D外观",
-      "size": 63463229,
-      "sha256": "b285c73d4ec010d9a9be3c53c1bee890cf269645be5f1bcf1c27a2e8e82807cb",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/86xjpqqS/versions/HZWaR0LY/ysm-2.6.5-neoforge%2Bmc1.21.1-release.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b285c73d4ec0-ysm-2.6.5-neoforge-mc1.21.1-release.jar"
       ]
     },
     {
@@ -1207,32 +1195,6 @@
       ]
     },
     {
-      "path": "mods/Immersive Vehicles-1.21.1-24.0.0.jar",
-      "category": "mods",
-      "name": "沉浸载具",
-      "size": 6131756,
-      "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/1d2f75126046-Immersive-Vehicles-1.21.1-24.0.0.jar",
-        "https://cdn.modrinth.com/data/BCzBuhJ5/versions/B9xnlDrC/Immersive%20Vehicles-1.21.1-24.0.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1d2f75126046-Immersive-Vehicles-1.21.1-24.0.0.jar"
-      ]
-    },
-    {
-      "path": "mods/MTS Official Pack-1.21.1-V29.jar",
-      "category": "mods",
-      "name": "沉浸载具官方飞行包",
-      "size": 70999728,
-      "sha256": "f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/f82e67f6c0cf-MTS-Official-Pack-1.21.1-V29.jar",
-        "https://cdn.modrinth.com/data/C7TiPPJz/versions/f4rn8RAt/MTS%20Official%20Pack-1.21.1-V29.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f82e67f6c0cf-MTS-Official-Pack-1.21.1-V29.jar"
-      ]
-    },
-    {
       "path": "mods/MutantsZombies-1.3.1-NeoForge-mc1.21.jar",
       "category": "mods",
       "name": "变异僵尸 MutantsZombies",
@@ -1345,18 +1307,6 @@
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/647e8a81afbe-spark-1.10.124-neoforge.jar",
         "https://cdn.modrinth.com/data/l6YH9Als/versions/v5qtqRQi/spark-1.10.124-neoforge.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/647e8a81afbe-spark-1.10.124-neoforge.jar"
-      ]
-    },
-    {
-      "path": "mods/ashvehicle-1.21.1-4.6-8.9-starcube2.jar",
-      "category": "mods",
-      "name": "AshVehicle · 卓越前线 0.8.9.2 兼容修复",
-      "size": 18734126,
-      "sha256": "5b9fb6be2986cdb35c480624395d96a3d617eb9bed015dbcb05a97a15ff959cb",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/5b9fb6be2986-ashvehicle-1.21.1-4.6-8.9-starcube2.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5b9fb6be2986-ashvehicle-1.21.1-4.6-8.9-starcube2.jar"
       ]
     },
     {
@@ -1577,18 +1527,6 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ebc60eebfe30-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube2.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ebc60eebfe30-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube2.jar"
-      ]
-    },
-    {
-      "path": "config/yes_steve_model-client.toml",
-      "category": "config",
-      "name": "界面默认设置 · yes_steve_model-client.toml",
-      "preserve": true,
-      "size": 1751,
-      "sha256": "81a5f7eab6c8c1fca956ea3e9c904445b86daf92adabdb9212c1d9b4dd06624e",
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/81a5f7eab6c8-yes_steve_model-client.toml",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/81a5f7eab6c8-yes_steve_model-client.toml"
       ]
     },
     {
@@ -3071,6 +3009,80 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/17a254dc6df3-starcube-menu-client-neoforge-1.10.2.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/17a254dc6df3-starcube-menu-client-neoforge-1.10.2.jar"
+      ]
+    },
+    {
+      "path": "mods/ysm-2.6.5-neoforge+mc1.21.1-release.jar",
+      "category": "mods",
+      "name": "Yes Steve Model 3D外观",
+      "size": 63463229,
+      "sha256": "b285c73d4ec010d9a9be3c53c1bee890cf269645be5f1bcf1c27a2e8e82807cb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/86xjpqqS/versions/HZWaR0LY/ysm-2.6.5-neoforge%2Bmc1.21.1-release.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b285c73d4ec0-ysm-2.6.5-neoforge-mc1.21.1-release.jar"
+      ]
+    },
+    {
+      "path": "mods/Immersive Vehicles-1.21.1-24.0.0.jar",
+      "category": "mods",
+      "name": "沉浸载具",
+      "size": 6131756,
+      "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/1d2f75126046-Immersive-Vehicles-1.21.1-24.0.0.jar",
+        "https://cdn.modrinth.com/data/BCzBuhJ5/versions/B9xnlDrC/Immersive%20Vehicles-1.21.1-24.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1d2f75126046-Immersive-Vehicles-1.21.1-24.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/MTS Official Pack-1.21.1-V29.jar",
+      "category": "mods",
+      "name": "沉浸载具官方飞行包",
+      "size": 70999728,
+      "sha256": "f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/f82e67f6c0cf-MTS-Official-Pack-1.21.1-V29.jar",
+        "https://cdn.modrinth.com/data/C7TiPPJz/versions/f4rn8RAt/MTS%20Official%20Pack-1.21.1-V29.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f82e67f6c0cf-MTS-Official-Pack-1.21.1-V29.jar"
+      ]
+    },
+    {
+      "path": "mods/ashvehicle-1.21.1-4.6-8.9-starcube2.jar",
+      "category": "mods",
+      "name": "AshVehicle · 卓越前线 0.8.9.2 兼容修复",
+      "size": 18734126,
+      "sha256": "5b9fb6be2986cdb35c480624395d96a3d617eb9bed015dbcb05a97a15ff959cb",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/5b9fb6be2986-ashvehicle-1.21.1-4.6-8.9-starcube2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5b9fb6be2986-ashvehicle-1.21.1-4.6-8.9-starcube2.jar"
+      ]
+    },
+    {
+      "path": "config/yes_steve_model-client.toml",
+      "category": "config",
+      "name": "界面默认设置 · yes_steve_model-client.toml",
+      "preserve": true,
+      "size": 1751,
+      "sha256": "81a5f7eab6c8c1fca956ea3e9c904445b86daf92adabdb9212c1d9b4dd06624e",
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/81a5f7eab6c8-yes_steve_model-client.toml",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/81a5f7eab6c8-yes_steve_model-client.toml"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.11.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.10.2.jar",
+      "size": 21976510,
+      "sha256": "0b91bca229495f4d3bde77d4a10b338b1589a1170a9b349998a65f33d75d1c52",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/0b91bca22949-starcube-menu-client-neoforge-1.11.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0b91bca22949-starcube-menu-client-neoforge-1.11.0.jar"
       ]
     }
   ]
