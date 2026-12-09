@@ -1,16 +1,13 @@
 {
-  "version": "2.0.0",
-  "notes": "重构更新状态机与双仓直连：固定 Gitee 国内实时首选 + 4路实时代理与 GitHub 兜底，更新动作直接复用已检出清单不再二次错乱，出错自动清理进度条。",
-  "sha256": "d9cf920320c571770586d2838b5acebc55eb5c84e4de67d66287fb15d176782a",
-  "size": 11663872,
+  "version": "2.1.0",
+  "notes": "统一资源任务状态、固定清单哈希、防止版本回退；按序换线、保留续传，下载完成直接进入可启动状态。",
+  "sha256": "55180a7acfc7bee4594762acabed6377afecf12eb13417112cf3d46b8ad5b04c",
+  "size": 11661824,
   "urls": [
-    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
-    "https://gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
-    "https://hk.gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe"
+    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.0-55180a7acfc7.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.0-55180a7acfc7.exe"
   ],
-  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
-  "resourceSource": "星穹方块 NeoForge 1.21.1 终极封板"
+  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-49077dba44de9883.json",
+  "resourceManifestSha256": "49077dba44de9883c7ea14814574560d54af0b8f45901d682ba112e10645b4c6",
+  "resourceSource": "星穹方块 NeoForge 1.21.1"
 }

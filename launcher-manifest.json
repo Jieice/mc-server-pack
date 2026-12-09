@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-15",
+  "packVersion": "2026-12-09-neoforge-stable-16",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【星穹终极封板 stable-15】Mod 列表永久定型，后续只需加 YSM 皮肤与服务端玩法更新！① 新增 6 大卓越前线载具/无人机附属：AshVehicle(44款现代海陆空)、Drone Warfare、电子战、Halo光环载具、便携机枪塔、无人机蜂群雷达；② 新增 6 大 TaCZ 枪械/体验附属：Elite X 高精枪包(47款)、辐射废土枪包(8款)、TaCZ Addon 配件管理、枪背带、弹匣检视、Mesh 3D渲染，284款枪械全进僵尸猎场；③ 删除模组世界，主城全面畅玩载具与爆炸物：全服统一「不破坏地形但 100% 满伤害」；④ 棋牌/九球/网球全部升级为 3D 实体桌与零毁地形 3D 球场，管理员 /qm place 一键统一摆放！",
+  "announcement": "【stable-16 兼容修复】修复 FracturePoint 护甲弹药 HUD 与 TaCZ 1.2.0-hotfix2 的启动冲突，保留现有装备。启动器 2.1.0 统一下载任务、按哈希固定清单、支持断点续传；更新完成后直接开始游戏。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1218,19 +1218,6 @@
       ]
     },
     {
-      "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
-      "category": "mods",
-      "name": "Fracture Point",
-      "size": 2222689,
-      "sha256": "93b638c6201ff06e12ef09e8f879308b82edf942aa164aa34e6439ae9a9031b3",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/93b638c6201f-fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
-        "https://cdn.modrinth.com/data/N4vy2cag/versions/7pJnGOUF/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/93b638c6201f-fracturepoint-1.21.1-3.0.0-PT1-fix.jar"
-      ]
-    },
-    {
       "path": "mods/Immersive Vehicles-1.21.1-24.0.0.jar",
       "category": "mods",
       "name": "沉浸载具",
@@ -1592,6 +1579,18 @@
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0f077d8c9618-Derivative-26.4_pre2.zip"
       ],
       "optional": true
+    },
+    {
+      "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar",
+      "category": "mods",
+      "name": "Fracture Point · TaCZ HUD兼容修复",
+      "size": 2240715,
+      "sha256": "94df37027a05b80bceaf1bab574f4c69a5147002d7cc027effbdae951063518f",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar"
+      ]
     }
   ],
   "forgeRuntime": {
@@ -2951,6 +2950,19 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/05dfd2e71569-starcube-menu-client-neoforge-1.10.1.jar"
+      ]
+    },
+    {
+      "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
+      "category": "mods",
+      "name": "Fracture Point",
+      "size": 2222689,
+      "sha256": "93b638c6201ff06e12ef09e8f879308b82edf942aa164aa34e6439ae9a9031b3",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/93b638c6201f-fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
+        "https://cdn.modrinth.com/data/N4vy2cag/versions/7pJnGOUF/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/93b638c6201f-fracturepoint-1.21.1-3.0.0-PT1-fix.jar"
       ]
     }
   ]
