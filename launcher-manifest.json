@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-23",
+  "packVersion": "2026-12-10-neoforge-stable-24",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【stable-23 炮艇体验修复】修正远景 95989 / 96748 误报；观战按 F 选队友即传送，之后自由移动；出生岛南岸部署16艘满油摩托艇；团队解药仅显示共享信息，普通杂物可丢弃；开放普通地形拆除与爆炸破坏，保护任务设施并在本局结束恢复。请退出游戏更新客户端，服务端需重启一次。启动器保持2.1.2。",
+  "announcement": "【stable-24 炮艇减负】移除导致小巴交互崩溃的Vehicle模组；出生岛与港口提供人数+1艘满能源迷你快艇，城市使用轮椅、摩托和M274小越野。炮艇Z补甲/X绷带/C急救，步行专用、独立冷却、不占背包；移除实体指南针、缩小标点、降低枪械与毒伤、保护爆炸中的掉落物。新增创世神WorldEdit、投影Forgematica及前置。退出游戏更新，服务器重启后生效。启动器保持2.1.2。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -922,18 +922,6 @@
       ]
     },
     {
-      "path": "mods/Vehicle-Unofficial-1.21.1.20260709.jar",
-      "category": "mods",
-      "name": "Vehicle-Unofficial-1.21.1.20260709",
-      "size": 4608217,
-      "sha256": "57b5d6afab15ad5a0d4aa1f4fae2a9e7f2f69749e5674751498b08896fcca979",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/cIL71c6X/versions/t8STkNzh/Vehicle-Unofficial-1.21.1.20260709.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar"
-      ]
-    },
-    {
       "path": "mods/weather2-neoforge-1.21.0-2.8.7.jar",
       "category": "mods",
       "name": "weather2-neoforge-1.21.0-2.8.7",
@@ -991,15 +979,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.11.4.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.12.0.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.11.4.jar",
-      "size": 21949280,
-      "sha256": "4354d416cb47e8cd088cdf5f0fd84de6eab69d59b0a315ecdacf75f8670bdcf4",
+      "name": "starcube-menu-client-neoforge-1.12.0.jar",
+      "size": 21953049,
+      "sha256": "306b8076e352bdc948c7391f29cf934407811c62209cee79e36cc4dccfb1e6da",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/4354d416cb47-starcube-menu-client-neoforge-1.11.4.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4354d416cb47-starcube-menu-client-neoforge-1.11.4.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar"
       ]
     },
     {
@@ -1551,6 +1539,39 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/d3cf96121d51-awareness.toml",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d3cf96121d51-awareness.toml"
+      ]
+    },
+    {
+      "path": "mods/worldedit-mod-7.3.8.jar",
+      "category": "mods",
+      "name": "worldedit-mod-7.3.8.jar",
+      "size": 6222854,
+      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar"
+      ]
+    },
+    {
+      "path": "mods/forgematica-0.4.3+mc1.21.1.jar",
+      "category": "mods",
+      "name": "forgematica-0.4.3+mc1.21.1.jar",
+      "size": 1646167,
+      "sha256": "98b00c73cd349a1143e106cd8bd1706f1b01dc579669e8c82ab5ec01f1b258e0",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/dCKRaeBC/versions/PFUOWUDF/forgematica-0.4.3%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mafglib-0.4.3+mc1.21.1.jar",
+      "category": "mods",
+      "name": "mafglib-0.4.3+mc1.21.1.jar",
+      "size": 1314767,
+      "sha256": "d40789ad40e5643ae232a07b4535135fe56585c12538bc30158076f956aab081",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/SKI34J7B/versions/CgDQ0u0Q/mafglib-0.4.3%2Bmc1.21.1.jar"
       ]
     }
   ],
@@ -3119,6 +3140,30 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/4dd922ddf01a-starcube-menu-client-neoforge-1.11.3.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4dd922ddf01a-starcube-menu-client-neoforge-1.11.3.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.11.4.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.11.4.jar",
+      "size": 21949280,
+      "sha256": "4354d416cb47e8cd088cdf5f0fd84de6eab69d59b0a315ecdacf75f8670bdcf4",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/4354d416cb47-starcube-menu-client-neoforge-1.11.4.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4354d416cb47-starcube-menu-client-neoforge-1.11.4.jar"
+      ]
+    },
+    {
+      "path": "mods/Vehicle-Unofficial-1.21.1.20260709.jar",
+      "category": "mods",
+      "name": "Vehicle-Unofficial-1.21.1.20260709",
+      "size": 4608217,
+      "sha256": "57b5d6afab15ad5a0d4aa1f4fae2a9e7f2f69749e5674751498b08896fcca979",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/cIL71c6X/versions/t8STkNzh/Vehicle-Unofficial-1.21.1.20260709.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar"
       ]
     }
   ]
