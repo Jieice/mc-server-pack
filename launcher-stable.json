@@ -1,15 +1,15 @@
 {
-  "version": "1.9.5",
-  "notes": "彻底修复 jsDelivr 缓存旧清单导致 1.9.4 在 stable-14 与 stable-15 之间来回循环更新的问题；实时清单改走 Gitee 国内优先直连 + 4路实时代理与 GitHub 直连无缓存容灾！",
-  "sha256": "e605b4eeb023d38ce3fe039cbb000ddca6d93845105713906a403c955cc909bb",
-  "size": 11643392,
+  "version": "2.0.0",
+  "notes": "重构更新状态机与双仓直连：固定 Gitee 国内实时首选 + 4路实时代理与 GitHub 兜底，更新动作直接复用已检出清单不再二次错乱，出错自动清理进度条。",
+  "sha256": "d9cf920320c571770586d2838b5acebc55eb5c84e4de67d66287fb15d176782a",
+  "size": 11663872,
   "urls": [
-    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.5-e605b4eeb023.exe",
-    "https://gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.5-e605b4eeb023.exe",
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.5-e605b4eeb023.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.5-e605b4eeb023.exe",
-    "https://hk.gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.5-e605b4eeb023.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.5-e605b4eeb023.exe"
+    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
+    "https://gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
+    "https://hk.gh-proxy.com/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.0.0-d9cf920320c5.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "星穹方块 NeoForge 1.21.1 终极封板"
