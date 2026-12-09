@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-12",
+  "packVersion": "2026-12-09-neoforge-stable-13",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "菜单减负与搜索选枪、战地底部居中击杀提示、42Labs修复；猎场与炮艇放开至16人并支持中途观战候补（下波/下站自动空降参战）；取消跨世界自动重载材质包（秒切世界不卡红屏）；新增Ray/Derivative光影及17个军事/Boss/宇宙扩展模组。启动器1.9.2重点修复下载卡住与面板假死。需退出游戏更新并重启服务端。",
+  "announcement": "【星穹大更新 stable-13】全小游戏统一货币「星穹原石」+ 原神风全屏皮肤祈愿（含流星动画、保底与 YSM 3D 衣柜）；新增 Yes Steve Model 2.6.5（支持把 .ysm 放服务器自动入池抽卡）；猎场与炮艇实装类铁魔法/秘法涡流 3D 华丽法阵与雷冰圣光特效、新增 10 把 Point Blank 现代武器、炮艇新增 AH-64 阿帕奇/UH-1 休伊武直与 LAV-25/BMP-3/BTR-82 装甲车及金字塔 Boss、猎场高波与彩蛋新增暮色/守护者等 Mod Boss；服务端同步写盘已优化关闭。（启动器保持 1.9.2 无需重装，退出游戏点更新并重启服务端即可生效）",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1002,14 +1002,14 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.9.2.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.10.0.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.9.2.jar",
-      "size": 21938714,
-      "sha256": "f69752a97da8f47dc4ddff9481a79dd1132470226d285b84738d43e70b5311d0",
+      "name": "starcube-menu-client-neoforge-1.10.0.jar",
+      "size": 21964399,
+      "sha256": "f790a8ce2a42589599fa1ad88ca2bdda2fa7e8cabf1901fcba559580b7f7d85e",
       "preserve": false,
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f69752a97da8-starcube-menu-client-neoforge-1.9.2.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f790a8ce2a42-starcube-menu-client-neoforge-1.10.0.jar"
       ]
     },
     {
@@ -1021,6 +1021,18 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/96b2483879a3-starcube-hunt-content-neoforge-1.3.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ysm-2.6.5-neoforge+mc1.21.1-release.jar",
+      "category": "mods",
+      "name": "Yes Steve Model 3D外观",
+      "size": 63463229,
+      "sha256": "b285c73d4ec010d9a9be3c53c1bee890cf269645be5f1bcf1c27a2e8e82807cb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/86xjpqqS/versions/HZWaR0LY/ysm-2.6.5-neoforge%2Bmc1.21.1-release.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b285c73d4ec0-ysm-2.6.5-neoforge-mc1.21.1-release.jar"
       ]
     },
     {
@@ -1222,7 +1234,8 @@
       "sha256": "f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8",
       "preserve": false,
       "urls": [
-        "https://cdn.modrinth.com/data/C7TiPPJz/versions/f4rn8RAt/MTS%20Official%20Pack-1.21.1-V29.jar"
+        "https://cdn.modrinth.com/data/C7TiPPJz/versions/f4rn8RAt/MTS%20Official%20Pack-1.21.1-V29.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f82e67f6c0cf-MTS-Official-Pack-1.21.1-V29.jar"
       ]
     },
     {
@@ -2599,6 +2612,17 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/302c59f5a2a4-starcube-menu-client-neoforge-1.9.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.9.2.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.9.2.jar",
+      "size": 21938714,
+      "sha256": "f69752a97da8f47dc4ddff9481a79dd1132470226d285b84738d43e70b5311d0",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f69752a97da8-starcube-menu-client-neoforge-1.9.2.jar"
       ]
     }
   ]
