@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-17",
+  "packVersion": "2026-12-09-neoforge-stable-18",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【stable-16 兼容修复】修复 FracturePoint 护甲弹药 HUD 与 TaCZ 1.2.0-hotfix2 的启动冲突，保留现有装备。启动器 2.1.0 统一下载任务、按哈希固定清单、支持断点续传；更新完成后直接开始游戏。",
+  "announcement": "【stable-18 兼容修复】修复 AshVehicle / HaloVecs 与卓越前线 0.8.9.2 的静态方法调用冲突，移除 JEI；启动器 2.1.1 新增「导出报错到桌面」按钮，一键保存崩溃报告。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -397,17 +397,6 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar"
-      ]
-    },
-    {
-      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
-      "category": "mods",
-      "name": "Just Enough Items (JEI) 19.76.1.484",
-      "size": 7104181,
-      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar"
       ]
     },
     {
@@ -1359,16 +1348,15 @@
       ]
     },
     {
-      "path": "mods/ashvehicle-1.21.1-4.6-8.9.jar",
+      "path": "mods/ashvehicle-1.21.1-4.6-8.9-starcube1.jar",
       "category": "mods",
-      "name": "SBW AshVehicle 现代海陆空载具",
-      "size": 18725273,
-      "sha256": "e64d59f0014667c8d5e93c5d49b29a7224e028e632255af338f1b2fa64eedb82",
+      "name": "AshVehicle · 卓越前线 0.8.9.2 兼容修复",
+      "size": 18735016,
+      "sha256": "33e20536a6fab362dbe4a5263c5b7e7b3f62f809fa6e4e1e3b8ac97d2b04d4d8",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/e64d59f00146-ashvehicle-1.21.1-4.6-8.9.jar",
-        "https://cdn.modrinth.com/data/j7CRHkQ6/versions/SIPuXN84/ashvehicle-1.21.1-4.6-8.9.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e64d59f00146-ashvehicle-1.21.1-4.6-8.9.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/33e20536a6fa-ashvehicle-1.21.1-4.6-8.9-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/33e20536a6fa-ashvehicle-1.21.1-4.6-8.9-starcube1.jar"
       ]
     },
     {
@@ -1398,16 +1386,15 @@
       ]
     },
     {
-      "path": "mods/halovecs-1.21.1-5.1.0.jar",
+      "path": "mods/halovecs-1.21.1-5.1.0-starcube1.jar",
       "category": "mods",
-      "name": "SBW Halo 光环载具",
-      "size": 1325349,
-      "sha256": "53c0d90a83deb7006aa7cf4c02f647e4c4eaa46063c008d6b63f11ce52bbd1a4",
+      "name": "HaloVecs · 卓越前线 0.8.9.2 兼容修复",
+      "size": 1328243,
+      "sha256": "8b357101a226ad2c049a9db7e4f24c0eb9604862b4443ab3e1ed33f8d0e4bae9",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/53c0d90a83de-halovecs-1.21.1-5.1.0.jar",
-        "https://cdn.modrinth.com/data/wnsOjcv5/versions/anX6xSAe/halovecs-1.21.1-5.1.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/53c0d90a83de-halovecs-1.21.1-5.1.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/8b357101a226-halovecs-1.21.1-5.1.0-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8b357101a226-halovecs-1.21.1-5.1.0-starcube1.jar"
       ]
     },
     {
@@ -2975,6 +2962,43 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar"
+      ]
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "category": "mods",
+      "name": "Just Enough Items (JEI) 19.76.1.484",
+      "size": 7104181,
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar"
+      ]
+    },
+    {
+      "path": "mods/ashvehicle-1.21.1-4.6-8.9.jar",
+      "category": "mods",
+      "name": "SBW AshVehicle 现代海陆空载具",
+      "size": 18725273,
+      "sha256": "e64d59f0014667c8d5e93c5d49b29a7224e028e632255af338f1b2fa64eedb82",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/e64d59f00146-ashvehicle-1.21.1-4.6-8.9.jar",
+        "https://cdn.modrinth.com/data/j7CRHkQ6/versions/SIPuXN84/ashvehicle-1.21.1-4.6-8.9.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e64d59f00146-ashvehicle-1.21.1-4.6-8.9.jar"
+      ]
+    },
+    {
+      "path": "mods/halovecs-1.21.1-5.1.0.jar",
+      "category": "mods",
+      "name": "SBW Halo 光环载具",
+      "size": 1325349,
+      "sha256": "53c0d90a83deb7006aa7cf4c02f647e4c4eaa46063c008d6b63f11ce52bbd1a4",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/53c0d90a83de-halovecs-1.21.1-5.1.0.jar",
+        "https://cdn.modrinth.com/data/wnsOjcv5/versions/anX6xSAe/halovecs-1.21.1-5.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/53c0d90a83de-halovecs-1.21.1-5.1.0.jar"
       ]
     }
   ]
