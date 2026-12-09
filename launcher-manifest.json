@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-10",
+  "packVersion": "2026-12-09-neoforge-stable-11",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "炮艇城市远景预加载、尸潮赶路节奏、车辆与感染者、倒地救援、枪刀配件及乐器点歌；棋牌实体操作、统一菜单和退出入口。需退出游戏更新客户端，服务器需完成配套重启。启动器1.9.0新增统一键位设置，可自行应用推荐。",
+  "announcement": "菜单减负与搜索选枪（猎场/炮艇分栏、场景大图、不可用按钮去高亮）、地面职责隐藏飞机选项、战地风格底部居中击杀提示、42Labs工作台修复；新增Ray/Derivative光影（保留个人设置）及SBW附属、永无止境载具、沉浸载具、Point Blank、Unbound宇宙、朋友的酒与Boss扩展。启动器1.9.1修复离线导入覆盖个人设置并升级全键盘连线中文键位图。需退出游戏更新并重启服务端。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -874,28 +874,6 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.9.0.jar",
-      "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.9.0.jar",
-      "size": 19798500,
-      "sha256": "4581ae728ad94db22b1798b7c0f5b2bdaf1d004f026658a38a30e8a6611e4700",
-      "preserve": false,
-      "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4581ae728ad9-starcube-menu-client-neoforge-1.9.0.jar"
-      ]
-    },
-    {
-      "path": "mods/starcube-hunt-content-neoforge-1.3.0.jar",
-      "category": "mods",
-      "name": "starcube-hunt-content-neoforge-1.3.0.jar",
-      "size": 66484689,
-      "sha256": "ec78cfaaeb72c6d5f6a9d66106033da82ae7410faebcdb9fd6752b45495f7ebd",
-      "preserve": false,
-      "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ec78cfaaeb72-starcube-hunt-content-neoforge-1.3.0.jar"
-      ]
-    },
-    {
       "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
       "category": "mods",
       "name": "coroutil-neoforge-1.21.0-1.3.8",
@@ -1022,6 +1000,279 @@
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7c099431efbe-StarCube-Menu-NeoForge-1.9.0.zip"
       ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.9.1.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.9.1.jar",
+      "size": 21938177,
+      "sha256": "302c59f5a2a47959ff351b9d288d1e5e142e374f27c89d5b90db89b48d53c394",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/302c59f5a2a4-starcube-menu-client-neoforge-1.9.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.3.1.jar",
+      "category": "mods",
+      "name": "starcube-hunt-content-neoforge-1.3.1.jar",
+      "size": 66485782,
+      "sha256": "96b2483879a31979a98e024b705f885afe9ded57017bdc17b8392c92d836b1df",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/96b2483879a3-starcube-hunt-content-neoforge-1.3.1.jar"
+      ]
+    },
+    {
+      "path": "mods/friendswine-0.2.1-NeoForge-1.21.1.jar",
+      "category": "mods",
+      "name": "朋友的酒",
+      "size": 6002779,
+      "sha256": "7d96a7df0ffed39d2d0c59444ae775e3aa89346eca681ece0fccc918d36494e4",
+      "preserve": false,
+      "urls": [
+        "https://github.com/jiaotan798/friendswine/releases/download/v0.2.1/friendswine-0.2.1-NeoForge-1.21.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7d96a7df0ffe-friendswine-0.2.1-NeoForge-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/unbound-neoforge-1.21.1-0.17.0.jar",
+      "category": "mods",
+      "name": "Unbound 宇宙探索",
+      "size": 33303350,
+      "sha256": "c285fd476adb42d4dd7f7486c2bbd2f54ec14f576c745405941b5ea1a8cdde8d",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/9842/703/unbound-neoforge-1.21.1-0.17.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c285fd476adb-unbound-neoforge-1.21.1-0.17.0.jar"
+      ]
+    },
+    {
+      "path": "mods/witherreincarnated-1.21.1-1.0.5.jar",
+      "category": "mods",
+      "name": "凋灵王者浴火重生",
+      "size": 12616597,
+      "sha256": "624ab24f75054b609407d4c70bfb0c5df85fb01ab80316e3da44346ae5c29d7b",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/YDc8cRWF/versions/6d4I4VPO/witherreincarnated-1.21.1-1.0.5.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/624ab24f7505-witherreincarnated-1.21.1-1.0.5.jar"
+      ]
+    },
+    {
+      "path": "mods/dog-1.2.0-1.21.1-neoforge-hotfix2.jar",
+      "category": "mods",
+      "name": "神明吞噬者",
+      "size": 20503416,
+      "sha256": "cb254f8a6a2d7481e8612bcaf23097657648b9dadeedac452fb96f3944ceaac9",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/xbaJsoWt/versions/7i4NHXUu/dog-1.2.0-1.21.1-neoforge-hotfix2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/cb254f8a6a2d-dog-1.2.0-1.21.1-neoforge-hotfix2.jar"
+      ]
+    },
+    {
+      "path": "mods/wardenplus-1.21.1-neoforge-0.3.2.jar",
+      "category": "mods",
+      "name": "More Warden Plus",
+      "size": 296988,
+      "sha256": "499eb0158be590ec28d228139f66c2a726164b96550a05a3e5d465a193a6b629",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10109/416/wardenplus-1.21.1-neoforge-0.3.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/499eb0158be5-wardenplus-1.21.1-neoforge-0.3.2.jar"
+      ]
+    },
+    {
+      "path": "mods/hpslib-1.21.1-neoforge-1.6.0.jar",
+      "category": "mods",
+      "name": "HPSlib",
+      "size": 228368,
+      "sha256": "9c1209a69322eaa46d81598c91328f4db27601b4b83795471883f6b4223c3b47",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10106/343/hpslib-1.21.1-neoforge-1.6.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c1209a69322-hpslib-1.21.1-neoforge-1.6.0.jar"
+      ]
+    },
+    {
+      "path": "mods/twilightforest-1.21.1-4.8.3345-universal.jar",
+      "category": "mods",
+      "name": "暮色森林",
+      "size": 27154121,
+      "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/493da16d1021-twilightforest-1.21.1-4.8.3345-universal.jar"
+      ]
+    },
+    {
+      "path": "mods/TwilightEndgame-1.0.0-1.21.1.jar",
+      "category": "mods",
+      "name": "暮色终局",
+      "size": 118305,
+      "sha256": "248bd03c40a9f8d09ec7a202c745afe9e2885e79d85f21581e08fdda8f1a8bbe",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/CpdnjymJ/versions/gxuRUdW3/TwilightEndgame-1.0.0-1.21.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/248bd03c40a9-TwilightEndgame-1.0.0-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/doggiesnewvehicle-neoforge-1.21.1-sbw0.8.9.2-1.20hotfix3.jar",
+      "category": "mods",
+      "name": "SBW Doggie新载具",
+      "size": 38801964,
+      "sha256": "cc80d3551f6013822c666650ae35045a747686feffe6e441f7800d4aaf95bbba",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/9843/12/doggiesnewvehicle-neoforge-1.21.1-sbw0.8.9.2-1.20hotfix3.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/cc80d3551f60-doggiesnewvehicle-neoforge-1.21.1-sbw0.8.9.2-1.20hotfix3.jar"
+      ]
+    },
+    {
+      "path": "mods/dragonrise_reforge-1.5.1-release.jar",
+      "category": "mods",
+      "name": "SBW 龙之崛起重铸",
+      "size": 42645288,
+      "sha256": "80ef4546d78bd7e0d5733ace4aa32448dc3c899905aaedfa2cf0c706538397f9",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/9208/25/dragonrise_reforge-1.5.1-release.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/80ef4546d78b-dragonrise_reforge-1.5.1-release.jar"
+      ]
+    },
+    {
+      "path": "mods/ultimaratio-0.9.0-1.21.1.jar",
+      "category": "mods",
+      "name": "SBW Ultima Ratio",
+      "size": 4490984,
+      "sha256": "94a891699e2d51dd37b0018f6c796dbb79b263d3fff27b73085dd01c4b4b015b",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/9837/182/ultimaratio-0.9.0-1.21.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/94a891699e2d-ultimaratio-0.9.0-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/fcp-2.0.0-neoforge.jar",
+      "category": "mods",
+      "name": "SBW 前线作战包",
+      "size": 180767323,
+      "sha256": "26604f55cb559b6e8a40e2796b5796894e88743af16d61f07d9643ff507b0f81",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/TnzHcrvV/versions/adeBOGl0/fcp-2.0.0-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/ywzj_vehicle-1.21.1-0.6.3.jar",
+      "category": "mods",
+      "name": "永无止境载具",
+      "size": 16470252,
+      "sha256": "0494ea7c0da8d55c46024d161a0de7cc2865ccbd60df98a8d0c77e3894e3f25d",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/iNLY53RY/versions/WQ8dlgiC/ywzj_vehicle-1.21.1-0.6.3.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0494ea7c0da8-ywzj_vehicle-1.21.1-0.6.3.jar"
+      ]
+    },
+    {
+      "path": "mods/pointblank-neoforge-1.21-2.2.0.jar",
+      "category": "mods",
+      "name": "Vic's Point Blank",
+      "size": 21542134,
+      "sha256": "203131e58706c623477bd6ccab91ff75e7b5389d33efa1339243cee26e7fe170",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/og4KPYmA/versions/7jPye7PA/pointblank-neoforge-1.21-2.2.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/203131e58706-pointblank-neoforge-1.21-2.2.0.jar"
+      ]
+    },
+    {
+      "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
+      "category": "mods",
+      "name": "Fracture Point",
+      "size": 2222689,
+      "sha256": "93b638c6201ff06e12ef09e8f879308b82edf942aa164aa34e6439ae9a9031b3",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/N4vy2cag/versions/7pJnGOUF/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/93b638c6201f-fracturepoint-1.21.1-3.0.0-PT1-fix.jar"
+      ]
+    },
+    {
+      "path": "mods/Immersive Vehicles-1.21.1-24.0.0.jar",
+      "category": "mods",
+      "name": "沉浸载具",
+      "size": 6131756,
+      "sha256": "1d2f7512604636265703b29fdf13d7f8ef2323694b6435f4392973da6e78d251",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/BCzBuhJ5/versions/B9xnlDrC/Immersive%20Vehicles-1.21.1-24.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1d2f75126046-Immersive-Vehicles-1.21.1-24.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/MTS Official Pack-1.21.1-V29.jar",
+      "category": "mods",
+      "name": "沉浸载具官方飞行包",
+      "size": 70999728,
+      "sha256": "f82e67f6c0cf85f79c6b295ef874890e0dc4460204d7768a4a46354d87a0b5d8",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/C7TiPPJz/versions/f4rn8RAt/MTS%20Official%20Pack-1.21.1-V29.jar"
+      ]
+    },
+    {
+      "path": "limitless_vehicle/dragonrise_reforge_ywzj_0.4.0_0.6.2+.zip",
+      "category": "limitless_vehicle",
+      "name": "永无止境·龙之崛起载具包",
+      "size": 40428101,
+      "sha256": "3398b2a1cb23450179ae7263e00b4b107d490271741135ad87525530731487a8",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/9349/240/dragonrise_reforge_ywzj_0.4.0_0.6.2%2B.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/3398b2a1cb23-dragonrise_reforge_ywzj_0.4.0_0.6.2-.zip"
+      ]
+    },
+    {
+      "path": "limitless_vehicle/tank_assault_1207_hotfix3.zip",
+      "category": "limitless_vehicle",
+      "name": "永无止境·坦克突击载具包",
+      "size": 10252798,
+      "sha256": "1c316c5e4fc71c6e30b000c0b499079f753860b6da629bf37d6976a61ae5d470",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/10131/5/tank_assault_1207_hotfix3.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1c316c5e4fc7-tank_assault_1207_hotfix3.zip"
+      ]
+    },
+    {
+      "path": "shaderpacks/Ray-0.1.0a0-32fd0a4-nightly.zip",
+      "category": "shaderpacks",
+      "name": "Ray 光影",
+      "size": 13658916,
+      "sha256": "f8b5155c3fa4e120b9a422a31c99f2dee2ca71af3414e818f2b4b1dae2575872",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f8b5155c3fa4-Ray-0.1.0a0-32fd0a4-nightly.zip"
+      ],
+      "optional": true
+    },
+    {
+      "path": "shaderpacks/Derivative-26.4_pre2.zip",
+      "category": "shaderpacks",
+      "name": "Derivative 光影",
+      "size": 18370641,
+      "sha256": "0f077d8c96186bc9591ac91c6e70b48da74c68416f2a9c9fbc51c21abedda457",
+      "preserve": false,
+      "urls": [
+        "https://mediafilez.forgecdn.net/files/9822/0/Derivative-26.4_pre2.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0f077d8c9618-Derivative-26.4_pre2.zip"
+      ],
+      "optional": true
     }
   ],
   "forgeRuntime": {
@@ -2315,6 +2566,28 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0312b9c030c2-starcube-menu-client-neoforge-1.8.5.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.9.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.9.0.jar",
+      "size": 19798500,
+      "sha256": "4581ae728ad94db22b1798b7c0f5b2bdaf1d004f026658a38a30e8a6611e4700",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4581ae728ad9-starcube-menu-client-neoforge-1.9.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-hunt-content-neoforge-1.3.0.jar",
+      "category": "mods",
+      "name": "starcube-hunt-content-neoforge-1.3.0.jar",
+      "size": 66484689,
+      "sha256": "ec78cfaaeb72c6d5f6a9d66106033da82ae7410faebcdb9fd6752b45495f7ebd",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ec78cfaaeb72-starcube-hunt-content-neoforge-1.3.0.jar"
       ]
     }
   ]

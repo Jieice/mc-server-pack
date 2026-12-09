@@ -1,12 +1,12 @@
 {
-  "version": "1.9.0",
-  "notes": "新增统一游戏键位设置：读取当前键位、中文搜索、同键占用提示、自定义键盘/鼠标组合键，以及推荐布局图。应用推荐后点击保存才生效；保存前备份原设置，保留个人画质、光影和视距。下载仍支持自动换线、断点续传及哈希校验。",
-  "sha256": "b74c2357f7ba25172e69a1a8a7eb3e0c10d08a0dff25931170b5c77230f795cd",
-  "size": 11539968,
+  "version": "1.9.1",
+  "notes": "修复离线 ZIP 导入覆盖个人光影/画质设置的问题，支持永无止境载具包导入；升级全键盘实图连线中文键位指引图。统一键位设置与多线路断点续传保持可用。",
+  "sha256": "ad76ba309f1909091c7d87ec265587aed9464d4f22e3290d0265f072151b36c3",
+  "size": 11609088,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.0-b74c2357f7ba.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.0-b74c2357f7ba.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.0-b74c2357f7ba.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.1-ad76ba309f19.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.1-ad76ba309f19.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.1-ad76ba309f19.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
   "resourceSource": "GitHub"
