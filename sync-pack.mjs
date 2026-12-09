@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
 import crypto from 'crypto';
 import { execFileSync } from 'child_process';
 
@@ -15,9 +16,9 @@ import { execFileSync } from 'child_process';
  * 默认扫描：D:/Game/MC/.minecraft/versions/服务器
  */
 
-const REPO_DIR = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+const REPO_DIR = path.dirname(fileURLToPath(import.meta.url));
 const DEFAULT_VER_DIR = 'D:/Game/MC/.minecraft/versions/服务器';
-const FORGE_RT_ZIP = 'C:/Users/Jieic/WorkBuddy/2026-12-06-19-52-20/forge-1.20.1-47.4.28-runtime.zip';
+const FORGE_RT_ZIP = path.resolve(REPO_DIR, '../forge-1.20.1-47.4.28-runtime.zip');
 const JAVA_RT_ZIP = path.resolve(REPO_DIR, '../mc-instance-sync/deploy/StarCubeSync/runtime/java17-windows-x64.zip');
 const GH_EXE = 'C:/Program Files/GitHub CLI/gh.exe';
 const GH_REPO = 'Jieice/mc-server-pack';
