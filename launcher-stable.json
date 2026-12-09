@@ -1,13 +1,13 @@
 {
-  "version": "1.9.1",
-  "notes": "修复离线 ZIP 导入覆盖个人光影/画质设置的问题，支持永无止境载具包导入；升级全键盘实图连线中文键位指引图。统一键位设置与多线路断点续传保持可用。",
-  "sha256": "ad76ba309f1909091c7d87ec265587aed9464d4f22e3290d0265f072151b36c3",
-  "size": 11609088,
+  "version": "1.9.2",
+  "notes": "重点修复下载卡住与面板进度假死：改用错峰竞速+线路健康度记忆避免代理限流，全局字节进度+心跳防卡死，支持断线自动同步与一键中止续传。",
+  "sha256": "0324e43baa170b5c84d5bf11eef71c3617a6d68aca07151c04da92e6e4c42394",
+  "size": 11621888,
   "urls": [
-    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.1-ad76ba309f19.exe",
-    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.1-ad76ba309f19.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.1-ad76ba309f19.exe"
+    "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.2-0324e43baa17.exe",
+    "https://ghfast.top/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.2-0324e43baa17.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-1.9.2-0324e43baa17.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/launcher-manifest.json",
-  "resourceSource": "GitHub"
+  "resourceSource": "GitHub 稳定版"
 }
