@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-09-neoforge-stable-16",
+  "packVersion": "2026-12-09-neoforge-stable-17",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -1581,15 +1581,15 @@
       "optional": true
     },
     {
-      "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar",
+      "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix-starcube2.jar",
       "category": "mods",
-      "name": "Fracture Point · TaCZ HUD兼容修复",
-      "size": 2240715,
-      "sha256": "94df37027a05b80bceaf1bab574f4c69a5147002d7cc027effbdae951063518f",
+      "name": "Fracture Point · TaCZ/JEI 兼容修复",
+      "size": 2240694,
+      "sha256": "ebc60eebfe30e86aa008481af1ee39ba3e891e74d5a3f803886f70430e4268a3",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ebc60eebfe30-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ebc60eebfe30-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube2.jar"
       ]
     }
   ],
@@ -2963,6 +2963,18 @@
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/93b638c6201f-fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
         "https://cdn.modrinth.com/data/N4vy2cag/versions/7pJnGOUF/fracturepoint-1.21.1-3.0.0-PT1-fix.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/93b638c6201f-fracturepoint-1.21.1-3.0.0-PT1-fix.jar"
+      ]
+    },
+    {
+      "path": "mods/fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar",
+      "category": "mods",
+      "name": "Fracture Point · TaCZ HUD兼容修复",
+      "size": 2240715,
+      "sha256": "94df37027a05b80bceaf1bab574f4c69a5147002d7cc027effbdae951063518f",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/94df37027a05-fracturepoint-1.21.1-3.0.0-PT1-fix-starcube1.jar"
       ]
     }
   ]
