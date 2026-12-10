@@ -7,7 +7,7 @@
     "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.2-dd3a9e5c6478.exe",
     "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.2-dd3a9e5c6478.exe"
   ],
-  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-997180e092da068e.json",
-  "resourceManifestSha256": "997180e092da068e819298d69378a273d46bb7bb1b2145b62e0ac0bb40726dbc",
+  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-c4afc5d8ab6eef90.json",
+  "resourceManifestSha256": "c4afc5d8ab6eef904ae51d8e3ab5082895f537bb1043817e88f924992730fc46",
   "resourceSource": "星穹方块 NeoForge 1.21.1"
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-10-neoforge-stable-24",
+  "packVersion": "2026-12-10-neoforge-stable-25",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【stable-24 炮艇减负】移除导致小巴交互崩溃的Vehicle模组；出生岛与港口提供人数+1艘满能源迷你快艇，城市使用轮椅、摩托和M274小越野。炮艇Z补甲/X绷带/C急救，步行专用、独立冷却、不占背包；移除实体指南针、缩小标点、降低枪械与毒伤、保护爆炸中的掉落物。新增创世神WorldEdit、投影Forgematica及前置。退出游戏更新，服务器重启后生效。启动器保持2.1.2。",
+  "announcement": "【stable-25 创世神改为服务端插件】玩家客户端移除 WorldEdit 模组，服务器安装 WorldEdit Bukkit 7.3.8；投影 Forgematica 保留。插件能力及模组方块编辑需重启后从服务端日志确认。启动器保持2.1.2。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1539,17 +1539,6 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/d3cf96121d51-awareness.toml",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/d3cf96121d51-awareness.toml"
-      ]
-    },
-    {
-      "path": "mods/worldedit-mod-7.3.8.jar",
-      "category": "mods",
-      "name": "worldedit-mod-7.3.8.jar",
-      "size": 6222854,
-      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar"
       ]
     },
     {
@@ -3164,6 +3153,17 @@
       "urls": [
         "https://cdn.modrinth.com/data/cIL71c6X/versions/t8STkNzh/Vehicle-Unofficial-1.21.1.20260709.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar"
+      ]
+    },
+    {
+      "path": "mods/worldedit-mod-7.3.8.jar",
+      "category": "mods",
+      "name": "worldedit-mod-7.3.8.jar",
+      "size": 6222854,
+      "sha256": "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar"
       ]
     }
   ]
