@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-27",
+  "packVersion": "2026-12-12-neoforge-stable-28",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -863,18 +863,6 @@
       ]
     },
     {
-      "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
-      "category": "mods",
-      "name": "coroutil-neoforge-1.21.0-1.3.8",
-      "size": 63981,
-      "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9b32bcf2c793-coroutil-neoforge-1.21.0-1.3.8.jar"
-      ]
-    },
-    {
       "path": "mods/framework-neoforge-1.21.1-0.13.11.jar",
       "category": "mods",
       "name": "framework-neoforge-1.21.1-0.13.11",
@@ -919,18 +907,6 @@
       "urls": [
         "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b3c3e6b55b07-sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
-      ]
-    },
-    {
-      "path": "mods/weather2-neoforge-1.21.0-2.8.7.jar",
-      "category": "mods",
-      "name": "weather2-neoforge-1.21.0-2.8.7",
-      "size": 6837067,
-      "sha256": "a9eefd33a8966767e9eee62aacfcb001466460c5adcce9d71540007e97824e45",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/dv5SFk5T/versions/yjf2exnB/weather2-neoforge-1.21.0-2.8.7.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a9eefd33a896-weather2-neoforge-1.21.0-2.8.7.jar"
       ]
     },
     {
@@ -979,15 +955,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.12.1.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.12.2.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.12.1.jar",
-      "size": 30063409,
-      "sha256": "fcb940cdce78e3aa54bf17197bb12d1ea69a691bb0a3715a149c803a58232af7",
+      "name": "starcube-menu-client-neoforge-1.12.2.jar",
+      "size": 30073807,
+      "sha256": "df71b89f2a5ad689ecde59eab527d7f962f5bef1ce71c2469e6ba93cdbaa2668",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/fcb940cdce78-starcube-menu-client-neoforge-1.12.1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fcb940cdce78-starcube-menu-client-neoforge-1.12.1.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar"
       ]
     },
     {
@@ -1217,19 +1193,6 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/f4d81d99cd1b-doxlean-2.2.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f4d81d99cd1b-doxlean-2.2.0.jar"
-      ]
-    },
-    {
-      "path": "mods/ParCool-1.21.1-3.4.3.1-NF.jar",
-      "category": "mods",
-      "name": "跑酷滑铲 ParCool",
-      "size": 1133660,
-      "sha256": "bfb7d41aea3f3fb94a4956e2a98a99eb352e01ca9af027d21683d639ff389110",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bfb7d41aea3f-ParCool-1.21.1-3.4.3.1-NF.jar",
-        "https://cdn.modrinth.com/data/Fsvx2bdR/versions/48F54T6r/ParCool-1.21.1-3.4.3.1-NF.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bfb7d41aea3f-ParCool-1.21.1-3.4.3.1-NF.jar"
       ]
     },
     {
@@ -3176,6 +3139,55 @@
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/c0aa3aa7fe46-soundattract-7.0.2.jar",
         "https://cdn.modrinth.com/data/zZluixcp/versions/eMWawxAD/soundattract-7.0.2.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c0aa3aa7fe46-soundattract-7.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "category": "mods",
+      "name": "coroutil-neoforge-1.21.0-1.3.8",
+      "size": 63981,
+      "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9b32bcf2c793-coroutil-neoforge-1.21.0-1.3.8.jar"
+      ]
+    },
+    {
+      "path": "mods/weather2-neoforge-1.21.0-2.8.7.jar",
+      "category": "mods",
+      "name": "weather2-neoforge-1.21.0-2.8.7",
+      "size": 6837067,
+      "sha256": "a9eefd33a8966767e9eee62aacfcb001466460c5adcce9d71540007e97824e45",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/dv5SFk5T/versions/yjf2exnB/weather2-neoforge-1.21.0-2.8.7.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a9eefd33a896-weather2-neoforge-1.21.0-2.8.7.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.12.1.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.12.1.jar",
+      "size": 30063409,
+      "sha256": "fcb940cdce78e3aa54bf17197bb12d1ea69a691bb0a3715a149c803a58232af7",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/fcb940cdce78-starcube-menu-client-neoforge-1.12.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fcb940cdce78-starcube-menu-client-neoforge-1.12.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ParCool-1.21.1-3.4.3.1-NF.jar",
+      "category": "mods",
+      "name": "跑酷滑铲 ParCool",
+      "size": 1133660,
+      "sha256": "bfb7d41aea3f3fb94a4956e2a98a99eb352e01ca9af027d21683d639ff389110",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bfb7d41aea3f-ParCool-1.21.1-3.4.3.1-NF.jar",
+        "https://cdn.modrinth.com/data/Fsvx2bdR/versions/48F54T6r/ParCool-1.21.1-3.4.3.1-NF.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bfb7d41aea3f-ParCool-1.21.1-3.4.3.1-NF.jar"
       ]
     }
   ]
