@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-26",
+  "packVersion": "2026-12-12-neoforge-stable-27",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -1193,32 +1193,6 @@
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/e0631256277d-MutantsZombies-1.3.1-NeoForge-mc1.21.jar",
         "https://cdn.modrinth.com/data/W0C544GP/versions/h1OOHldk/MutantsZombies-1.3.1-NeoForge-mc1.21.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e0631256277d-MutantsZombies-1.3.1-NeoForge-mc1.21.jar"
-      ]
-    },
-    {
-      "path": "mods/Contagion-2.1.1-NeoForge-mc1.21.jar",
-      "category": "mods",
-      "name": "传染机制 Contagion",
-      "size": 139370,
-      "sha256": "90bb1f482d59bb5e33fb7558329570026d1f5a5663326e4bf45a954810bea37b",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/90bb1f482d59-Contagion-2.1.1-NeoForge-mc1.21.jar",
-        "https://cdn.modrinth.com/data/c3Ja659P/versions/qFSWDBoO/Contagion-2.1.1-NeoForge-mc1.21.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/90bb1f482d59-Contagion-2.1.1-NeoForge-mc1.21.jar"
-      ]
-    },
-    {
-      "path": "mods/soundattract-7.0.2.jar",
-      "category": "mods",
-      "name": "枪声吸引僵尸 SoundAttract",
-      "size": 2815968,
-      "sha256": "c0aa3aa7fe4692e2b81879795c96f9f0ae7ea2703cd973b5af63fe03c9113f65",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/c0aa3aa7fe46-soundattract-7.0.2.jar",
-        "https://cdn.modrinth.com/data/zZluixcp/versions/eMWawxAD/soundattract-7.0.2.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c0aa3aa7fe46-soundattract-7.0.2.jar"
       ]
     },
     {
@@ -3176,6 +3150,32 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar"
+      ]
+    },
+    {
+      "path": "mods/Contagion-2.1.1-NeoForge-mc1.21.jar",
+      "category": "mods",
+      "name": "传染机制 Contagion",
+      "size": 139370,
+      "sha256": "90bb1f482d59bb5e33fb7558329570026d1f5a5663326e4bf45a954810bea37b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/90bb1f482d59-Contagion-2.1.1-NeoForge-mc1.21.jar",
+        "https://cdn.modrinth.com/data/c3Ja659P/versions/qFSWDBoO/Contagion-2.1.1-NeoForge-mc1.21.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/90bb1f482d59-Contagion-2.1.1-NeoForge-mc1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/soundattract-7.0.2.jar",
+      "category": "mods",
+      "name": "枪声吸引僵尸 SoundAttract",
+      "size": 2815968,
+      "sha256": "c0aa3aa7fe4692e2b81879795c96f9f0ae7ea2703cd973b5af63fe03c9113f65",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/c0aa3aa7fe46-soundattract-7.0.2.jar",
+        "https://cdn.modrinth.com/data/zZluixcp/versions/eMWawxAD/soundattract-7.0.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c0aa3aa7fe46-soundattract-7.0.2.jar"
       ]
     }
   ]
