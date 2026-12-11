@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-10-neoforge-stable-25",
+  "packVersion": "2026-12-12-neoforge-stable-26",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -979,15 +979,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.12.0.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.12.1.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.12.0.jar",
-      "size": 21953049,
-      "sha256": "306b8076e352bdc948c7391f29cf934407811c62209cee79e36cc4dccfb1e6da",
+      "name": "starcube-menu-client-neoforge-1.12.1.jar",
+      "size": 30063409,
+      "sha256": "fcb940cdce78e3aa54bf17197bb12d1ea69a691bb0a3715a149c803a58232af7",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/fcb940cdce78-starcube-menu-client-neoforge-1.12.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fcb940cdce78-starcube-menu-client-neoforge-1.12.1.jar"
       ]
     },
     {
@@ -3164,6 +3164,18 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/1u6JkXh5/versions/WTAFvuRx/worldedit-mod-7.3.8.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.12.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.12.0.jar",
+      "size": 21953049,
+      "sha256": "306b8076e352bdc948c7391f29cf934407811c62209cee79e36cc4dccfb1e6da",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/306b8076e352-starcube-menu-client-neoforge-1.12.0.jar"
       ]
     }
   ]
