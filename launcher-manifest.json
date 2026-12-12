@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-30",
+  "packVersion": "2026-12-12-neoforge-stable-31",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "stable-30：修复高达与暴雪载具能源界面冲突导致的客户端启动崩溃。炮艇新增 A-10A 单座攻击机，机炮、火箭、炸弹、导弹无限备弹，服务器完成本批重启后开放。请退出游戏使用启动器更新，启动器保持 2.1.2。",
+  "announcement": "stable-31 新增奥特曼 Ultraman Craft、假面骑士 Kamen Rider Craft 和动作库。移除与重铸载具界面冲突的高达模组，保留 DragonRise 重铸、战术装备、统一界面和 A-10。请完全退出游戏，用原启动器同步后再进服。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1512,14 +1512,36 @@
       ]
     },
     {
-      "path": "mods/myorderliness-5.0.1-gundam-starcube2.jar",
+      "path": "mods/ultracraft-1.21-1.1.2.jar",
       "category": "mods",
-      "name": "myorderliness-5.0.1-gundam-starcube2.jar",
-      "size": 103792837,
-      "sha256": "997d8ac2241d8c9d84ed76d30879704d42687dd5973169095eacf21aacedd6d0",
+      "name": "Ultraman Craft 1.1.2",
+      "size": 984975,
+      "sha256": "36495b2ba1f6897f7625bff475b509111c30295608636d167cde74bd36b24c68",
       "preserve": false,
       "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/997d8ac2241d-myorderliness-5.0.1-gundam-starcube2.jar"
+        "https://cdn.modrinth.com/data/er6k3E1m/versions/471rFktl/ultracraft-1.21-1.1.2.jar"
+      ]
+    },
+    {
+      "path": "mods/kamenridercraft-1.1.6.jar",
+      "category": "mods",
+      "name": "Kamen Rider Craft 1.1.6",
+      "size": 86618863,
+      "sha256": "c3eb7b0582a93d8decac12c587bf480a617658d56e3d3de9eaed6007065664cb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/kLNLtzWr/versions/z2M8XmUM/kamenridercraft-1.1.6.jar"
+      ]
+    },
+    {
+      "path": "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1.jar",
+      "category": "mods",
+      "name": "1.1.6+1.21.1-NeoForge",
+      "size": 1156673,
+      "sha256": "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar"
       ]
     }
   ],
@@ -3247,6 +3269,26 @@
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar"
       ]
+    },
+    {
+      "path": "mods/myorderliness-5.0.1-gundam-starcube2.jar",
+      "category": "mods",
+      "name": "myorderliness-5.0.1-gundam-starcube2.jar",
+      "size": 103792837,
+      "sha256": "997d8ac2241d8c9d84ed76d30879704d42687dd5973169095eacf21aacedd6d0",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/997d8ac2241d-myorderliness-5.0.1-gundam-starcube2.jar"
+      ]
+    },
+    {
+      "path": "mods/myorderliness-5.0.1-gundam.jar",
+      "category": "mods",
+      "name": "myorderliness-5.0.1-gundam.jar",
+      "size": 103742623,
+      "sha256": "5af817ee3e07181ef797d2e5a47412beb8c50643adb9abb5664410eac8a2e57f",
+      "preserve": false,
+      "urls": []
     }
   ]
 }
