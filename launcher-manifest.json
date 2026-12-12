@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-32",
+  "packVersion": "2026-12-12-neoforge-stable-33",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "stable-32 更新僵尸炮艇任务、候补与结算，降低重复刷新开销。重铸 F-15E 和 F/A-18E 新增飞行雷达，仅显示已同步的飞行载具。请完全退出游戏，用原启动器同步。",
+  "announcement": "stable-33 修复 Fieldframe 读取物品自定义数据时可能引起的客户端闪退。请完全退出游戏，使用原启动器检查更新。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1553,6 +1553,18 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c661915aaecb-starcube-flight-radar-neoforge-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-fieldframe-compat-1.0.0.jar",
+      "category": "mods",
+      "name": "starcube-fieldframe-compat-1.0.0.jar",
+      "size": 3088,
+      "sha256": "ded9c53960b9ccc9bc39edac324c381edde3546bdd36a7570cd18a6037f463e3",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ded9c53960b9-starcube-fieldframe-compat-1.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ded9c53960b9-starcube-fieldframe-compat-1.0.0.jar"
       ]
     }
   ],
