@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-28",
+  "packVersion": "2026-12-12-neoforge-stable-29",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "【stable-25 创世神改为服务端插件】玩家客户端移除 WorldEdit 模组，服务器安装 WorldEdit Bukkit 7.3.8；投影 Forgematica 保留。插件能力及模组方块编辑需重启后从服务端日志确认。启动器保持2.1.2。",
+  "announcement": "stable-29：炮艇与猎场统一战术装备和界面，新增 Fieldframe 护甲工坊、配装保存、顶部罗盘与左下战术栏，精简击杀提示和重复界面。服务器更新后，请退出游戏使用启动器同步。启动器仍为 2.1.2。 同步 YesSir 高达模组及 FCP 实体追踪兼容修复。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -955,18 +955,6 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.12.2.jar",
-      "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.12.2.jar",
-      "size": 30073807,
-      "sha256": "df71b89f2a5ad689ecde59eab527d7f962f5bef1ce71c2469e6ba93cdbaa2668",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar"
-      ]
-    },
-    {
       "path": "mods/starcube-hunt-content-neoforge-1.3.1.jar",
       "category": "mods",
       "name": "starcube-hunt-content-neoforge-1.3.1.jar",
@@ -1498,6 +1486,42 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/SKI34J7B/versions/CgDQ0u0Q/mafglib-0.4.3%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.13.1.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.13.1.jar",
+      "size": 30121396,
+      "sha256": "496a4b2b69bbd612a5253d76ed8bc3790ebc9fe765ea3e43609965f8c22bd173",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/496a4b2b69bb-starcube-menu-client-neoforge-1.13.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/496a4b2b69bb-starcube-menu-client-neoforge-1.13.1.jar"
+      ]
+    },
+    {
+      "path": "mods/Fieldframe-1.21.1-neoforge-0.2.6.jar",
+      "category": "mods",
+      "name": "Fieldframe-1.21.1-neoforge-0.2.6.jar",
+      "size": 3780075,
+      "sha256": "6ce48d21f6383497385ef761c22ba8c9930a417142025572b0384099689e9d0b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/6ce48d21f638-Fieldframe-1.21.1-neoforge-0.2.6.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6ce48d21f638-Fieldframe-1.21.1-neoforge-0.2.6.jar"
+      ]
+    },
+    {
+      "path": "mods/myorderliness-5.0.1-gundam-starcube1.jar",
+      "category": "mods",
+      "name": "myorderliness-5.0.1-gundam-starcube1.jar",
+      "size": 103792732,
+      "sha256": "aa7fc46c9a9795b72867d4e54b51d0de8cbf477c4ed1971247e0a19146f89e55",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar"
       ]
     }
   ],
@@ -3188,6 +3212,18 @@
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bfb7d41aea3f-ParCool-1.21.1-3.4.3.1-NF.jar",
         "https://cdn.modrinth.com/data/Fsvx2bdR/versions/48F54T6r/ParCool-1.21.1-3.4.3.1-NF.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bfb7d41aea3f-ParCool-1.21.1-3.4.3.1-NF.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.12.2.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.12.2.jar",
+      "size": 30073807,
+      "sha256": "df71b89f2a5ad689ecde59eab527d7f962f5bef1ce71c2469e6ba93cdbaa2668",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar"
       ]
     }
   ]
