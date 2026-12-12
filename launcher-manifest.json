@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-29",
+  "packVersion": "2026-12-12-neoforge-stable-30",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "stable-29：炮艇与猎场统一战术装备和界面，新增 Fieldframe 护甲工坊、配装保存、顶部罗盘与左下战术栏，精简击杀提示和重复界面。服务器更新后，请退出游戏使用启动器同步。启动器仍为 2.1.2。 同步 YesSir 高达模组及 FCP 实体追踪兼容修复。",
+  "announcement": "stable-30：修复高达与暴雪载具能源界面冲突导致的客户端启动崩溃。炮艇新增 A-10A 单座攻击机，机炮、火箭、炸弹、导弹无限备弹，服务器完成本批重启后开放。请退出游戏使用启动器更新，启动器保持 2.1.2。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1489,18 +1489,6 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.13.1.jar",
-      "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.13.1.jar",
-      "size": 30121396,
-      "sha256": "496a4b2b69bbd612a5253d76ed8bc3790ebc9fe765ea3e43609965f8c22bd173",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/496a4b2b69bb-starcube-menu-client-neoforge-1.13.1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/496a4b2b69bb-starcube-menu-client-neoforge-1.13.1.jar"
-      ]
-    },
-    {
       "path": "mods/Fieldframe-1.21.1-neoforge-0.2.6.jar",
       "category": "mods",
       "name": "Fieldframe-1.21.1-neoforge-0.2.6.jar",
@@ -1513,15 +1501,25 @@
       ]
     },
     {
-      "path": "mods/myorderliness-5.0.1-gundam-starcube1.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.13.2.jar",
       "category": "mods",
-      "name": "myorderliness-5.0.1-gundam-starcube1.jar",
-      "size": 103792732,
-      "sha256": "aa7fc46c9a9795b72867d4e54b51d0de8cbf477c4ed1971247e0a19146f89e55",
+      "name": "starcube-menu-client-neoforge-1.13.2.jar",
+      "size": 30121705,
+      "sha256": "233e5ca7ca20902ccd5b7a4cddc357eaa75e523da6217ed9f051d7de996d634d",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar"
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/233e5ca7ca20-starcube-menu-client-neoforge-1.13.2.jar"
+      ]
+    },
+    {
+      "path": "mods/myorderliness-5.0.1-gundam-starcube2.jar",
+      "category": "mods",
+      "name": "myorderliness-5.0.1-gundam-starcube2.jar",
+      "size": 103792837,
+      "sha256": "997d8ac2241d8c9d84ed76d30879704d42687dd5973169095eacf21aacedd6d0",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/997d8ac2241d-myorderliness-5.0.1-gundam-starcube2.jar"
       ]
     }
   ],
@@ -3224,6 +3222,30 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/df71b89f2a5a-starcube-menu-client-neoforge-1.12.2.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.13.1.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.13.1.jar",
+      "size": 30121396,
+      "sha256": "496a4b2b69bbd612a5253d76ed8bc3790ebc9fe765ea3e43609965f8c22bd173",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/496a4b2b69bb-starcube-menu-client-neoforge-1.13.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/496a4b2b69bb-starcube-menu-client-neoforge-1.13.1.jar"
+      ]
+    },
+    {
+      "path": "mods/myorderliness-5.0.1-gundam-starcube1.jar",
+      "category": "mods",
+      "name": "myorderliness-5.0.1-gundam-starcube1.jar",
+      "size": 103792732,
+      "sha256": "aa7fc46c9a9795b72867d4e54b51d0de8cbf477c4ed1971247e0a19146f89e55",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/aa7fc46c9a97-myorderliness-5.0.1-gundam-starcube1.jar"
       ]
     }
   ]
