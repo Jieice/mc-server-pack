@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-31",
+  "packVersion": "2026-12-12-neoforge-stable-32",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "stable-31 新增奥特曼 Ultraman Craft、假面骑士 Kamen Rider Craft 和动作库。移除与重铸载具界面冲突的高达模组，保留 DragonRise 重铸、战术装备、统一界面和 A-10。请完全退出游戏，用原启动器同步后再进服。",
+  "announcement": "stable-32 更新僵尸炮艇任务、候补与结算，降低重复刷新开销。重铸 F-15E 和 F/A-18E 新增飞行雷达，仅显示已同步的飞行载具。请完全退出游戏，用原启动器同步。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1501,17 +1501,6 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.13.2.jar",
-      "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.13.2.jar",
-      "size": 30121705,
-      "sha256": "233e5ca7ca20902ccd5b7a4cddc357eaa75e523da6217ed9f051d7de996d634d",
-      "preserve": false,
-      "urls": [
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/233e5ca7ca20-starcube-menu-client-neoforge-1.13.2.jar"
-      ]
-    },
-    {
       "path": "mods/ultracraft-1.21-1.1.2.jar",
       "category": "mods",
       "name": "Ultraman Craft 1.1.2",
@@ -1542,6 +1531,28 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/ha1mEyJS/versions/yjxtkvnD/PlayerAnimationLibNeoforge-1.1.6%2Bmc.1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.13.4.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.13.4.jar",
+      "size": 30123927,
+      "sha256": "9a2760b1bc1473e94abd47b48c382ccfb728a25060ec6753c498026bb44f6d90",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9a2760b1bc14-starcube-menu-client-neoforge-1.13.4.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-flight-radar-neoforge-1.0.0.jar",
+      "category": "mods",
+      "name": "starcube-flight-radar-neoforge-1.0.0.jar",
+      "size": 5878,
+      "sha256": "c661915aaecb769a834a1ae0090a07e6493902585fcd8237d985b7b8a2399543",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c661915aaecb-starcube-flight-radar-neoforge-1.0.0.jar"
       ]
     }
   ],
@@ -3289,6 +3300,17 @@
       "sha256": "5af817ee3e07181ef797d2e5a47412beb8c50643adb9abb5664410eac8a2e57f",
       "preserve": false,
       "urls": []
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.13.2.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.13.2.jar",
+      "size": 30121705,
+      "sha256": "233e5ca7ca20902ccd5b7a4cddc357eaa75e523da6217ed9f051d7de996d634d",
+      "preserve": false,
+      "urls": [
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/233e5ca7ca20-starcube-menu-client-neoforge-1.13.2.jar"
+      ]
     }
   ]
 }
