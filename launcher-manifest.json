@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-12-neoforge-stable-33",
+  "packVersion": "2026-12-13-neoforge-stable-34",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "stable-33 修复 Fieldframe 读取物品自定义数据时可能引起的客户端闪退。请完全退出游戏，使用原启动器检查更新。",
+  "announcement": "正式服现已开放潜行者灰潮电站、RPG 三岛与僵尸猎场，保留僵尸炮艇和休闲玩法。奥特宇宙替换旧版，移除 TaCZ NPC。请退出游戏后检查更新。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1184,19 +1184,6 @@
       ]
     },
     {
-      "path": "mods/tacznpcs-2.1.0-1.21.1.jar",
-      "category": "mods",
-      "name": "TaCZ AI 战术士兵",
-      "size": 81764,
-      "sha256": "c66a1a01ccbef39637be6e038de169ddeb0e41f3b0086f53cf12d2a08ae4e962",
-      "preserve": false,
-      "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/c66a1a01ccbe-tacznpcs-2.1.0-1.21.1.jar",
-        "https://cdn.modrinth.com/data/A3oZ8vhW/versions/J6Bjfwku/tacznpcs-2.1.0-1.21.1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c66a1a01ccbe-tacznpcs-2.1.0-1.21.1.jar"
-      ]
-    },
-    {
       "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
       "category": "mods",
       "name": "经验球合并 Clumps",
@@ -1501,17 +1488,6 @@
       ]
     },
     {
-      "path": "mods/ultracraft-1.21-1.1.2.jar",
-      "category": "mods",
-      "name": "Ultraman Craft 1.1.2",
-      "size": 984975,
-      "sha256": "36495b2ba1f6897f7625bff475b509111c30295608636d167cde74bd36b24c68",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/er6k3E1m/versions/471rFktl/ultracraft-1.21-1.1.2.jar"
-      ]
-    },
-    {
       "path": "mods/kamenridercraft-1.1.6.jar",
       "category": "mods",
       "name": "Kamen Rider Craft 1.1.6",
@@ -1565,6 +1541,78 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ded9c53960b9-starcube-fieldframe-compat-1.0.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ded9c53960b9-starcube-fieldframe-compat-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/aotesw-1.0.0.jar",
+      "category": "mods",
+      "name": "aotesw-1.0.0.jar",
+      "size": 16661231,
+      "sha256": "3971adfb94b95c4388d4d22e9c89cf7624ff6cb5639ca06eea0fcba745628fac",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/3971adfb94b9-aotesw-1.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/3971adfb94b9-aotesw-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/ldlib2-2.0.4.jar",
+      "category": "mods",
+      "name": "ldlib2-2.0.4.jar",
+      "size": 3036225,
+      "sha256": "9837ab8e8bba7dded3732313f38062fd194e853385c3d9030f368be3825bacde",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/9837ab8e8bba-ldlib2-2.0.4.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9837ab8e8bba-ldlib2-2.0.4.jar"
+      ]
+    },
+    {
+      "path": "mods/pehkui-3.8.3+1.21-neoforge.jar",
+      "category": "mods",
+      "name": "pehkui-3.8.3+1.21-neoforge.jar",
+      "size": 507568,
+      "sha256": "50aab835b0f98dedf33383483b021789c2991786f02b00e6d1b7152dc43570ec",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/50aab835b0f9-pehkui-3.8.3+1.21-neoforge.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/50aab835b0f9-pehkui-3.8.3+1.21-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/photon-2.0.6.jar",
+      "category": "mods",
+      "name": "photon-2.0.6.jar",
+      "size": 1717942,
+      "sha256": "3db7398cad2ad6d000e7fbf7ee79da8ad409ad49e9d39a2d37bb766af0c5f849",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/3db7398cad2a-photon-2.0.6.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/3db7398cad2a-photon-2.0.6.jar"
+      ]
+    },
+    {
+      "path": "mods/playeranimator-2.0.1+1.21.1.jar",
+      "category": "mods",
+      "name": "playeranimator-2.0.1+1.21.1.jar",
+      "size": 203160,
+      "sha256": "15ef231ca57ad2a237a3760dd9aa17b34926fc6e8bf07564434969534c70aa3e",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/15ef231ca57a-playeranimator-2.0.1+1.21.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/15ef231ca57a-playeranimator-2.0.1+1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ultraman_mod-1.0.0-starcube1.jar",
+      "category": "mods",
+      "name": "ultraman_mod-1.0.0-starcube1.jar",
+      "size": 64737310,
+      "sha256": "3a34965ede105c5e429805413b5435c580a7adaf152e90dec00dcaaee1f22e55",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/3a34965ede10-ultraman_mod-1.0.0-starcube1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/3a34965ede10-ultraman_mod-1.0.0-starcube1.jar"
       ]
     }
   ],
@@ -3322,6 +3370,30 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/233e5ca7ca20-starcube-menu-client-neoforge-1.13.2.jar"
+      ]
+    },
+    {
+      "path": "mods/tacznpcs-2.1.0-1.21.1.jar",
+      "category": "mods",
+      "name": "TaCZ AI 战术士兵",
+      "size": 81764,
+      "sha256": "c66a1a01ccbef39637be6e038de169ddeb0e41f3b0086f53cf12d2a08ae4e962",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/c66a1a01ccbe-tacznpcs-2.1.0-1.21.1.jar",
+        "https://cdn.modrinth.com/data/A3oZ8vhW/versions/J6Bjfwku/tacznpcs-2.1.0-1.21.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/c66a1a01ccbe-tacznpcs-2.1.0-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/ultracraft-1.21-1.1.2.jar",
+      "category": "mods",
+      "name": "Ultraman Craft 1.1.2",
+      "size": 984975,
+      "sha256": "36495b2ba1f6897f7625bff475b509111c30295608636d167cde74bd36b24c68",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/er6k3E1m/versions/471rFktl/ultracraft-1.21-1.1.2.jar"
       ]
     }
   ]
