@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-13-neoforge-stable-35",
+  "packVersion": "2026-12-14-neoforge-stable-37",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -14,7 +14,7 @@
     "mods",
     "shaderpacks"
   ],
-  "announcement": "菜单新增 F 按键图，RPG 共鸣随正式服同步开放。请退出游戏后检查更新，个人键位、画面和光影设置保留。",
+  "announcement": "菜单换上暖金像素风，新增 ProjecT MACH 和 Voxy 远景同步（VSS）。请退出游戏后检查更新，个人键位、画面和光影设置保留。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1510,15 +1510,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.14.0.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.15.0.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.14.0.jar",
-      "size": 30160415,
-      "sha256": "fa9bb58a5fd52726cd1ac6295de0b848cdd834d955fe228e6d0483a59167e573",
+      "name": "starcube-menu-client-neoforge-1.15.0.jar",
+      "size": 20600937,
+      "sha256": "53db852e278ec8d66a5ce018c5dac23e83dd3643a6ee5a493c9be87052f91c92",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/fa9bb58a5fd5-starcube-menu-client-neoforge-1.14.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fa9bb58a5fd5-starcube-menu-client-neoforge-1.14.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/53db852e278e-starcube-menu-client-neoforge-1.15.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/53db852e278e-starcube-menu-client-neoforge-1.15.0.jar"
       ]
     },
     {
@@ -1614,6 +1614,30 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/3a34965ede10-ultraman_mod-1.0.0-starcube1.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/3a34965ede10-ultraman_mod-1.0.0-starcube1.jar"
+      ]
+    },
+    {
+      "path": "mods/ProjecT-MACH-1.21.1-neoforge-1.1.10.jar",
+      "category": "mods",
+      "name": "ProjecT-MACH-1.21.1-neoforge-1.1.10.jar",
+      "size": 21761930,
+      "sha256": "669cce798f58835a381dc937ae1584587dfa5af83a21464328d1cb6d881506d7",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/669cce798f58-ProjecT-MACH-1.21.1-neoforge-1.1.10.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/669cce798f58-ProjecT-MACH-1.21.1-neoforge-1.1.10.jar"
+      ]
+    },
+    {
+      "path": "mods/voxy-server-side-neoforge.jar",
+      "category": "mods",
+      "name": "voxy-server-side-neoforge.jar",
+      "size": 14712314,
+      "sha256": "6d1b2822f8825df869f244b336a5a4b68f8aae5f0f6e6f006d1412405a71b197",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/6d1b2822f882-voxy-server-side-neoforge.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6d1b2822f882-voxy-server-side-neoforge.jar"
       ]
     }
   ],
@@ -3406,6 +3430,18 @@
       "preserve": false,
       "urls": [
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9a2760b1bc14-starcube-menu-client-neoforge-1.13.4.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.14.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.14.0.jar",
+      "size": 30160415,
+      "sha256": "fa9bb58a5fd52726cd1ac6295de0b848cdd834d955fe228e6d0483a59167e573",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/fa9bb58a5fd5-starcube-menu-client-neoforge-1.14.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/fa9bb58a5fd5-starcube-menu-client-neoforge-1.14.0.jar"
       ]
     }
   ]
