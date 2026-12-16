@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-16-neoforge-stable-44",
+  "packVersion": "2026-12-16-neoforge-stable-45",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "霓港夜班开放共享城区，车主就座后朋友可搭车。路口停稳一秒接送乘客。城区用原版背包，右键车钥匙回库，潜行右键回程票回主城。移除潜行者模式。退出游戏后更新资源，保留自加模组和个人设置。",
+  "announcement": "霓港夜市和渡轮码头新增市民、过街信号灯和公共车辆。步行靠近老祁和海叔可以打听接客地点。退出游戏后用启动器更新，保留自加模组和个人设置。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1649,6 +1649,18 @@
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e6d27304ce33-CozyUI-Plus-1.10-no-fonts.zip"
       ],
       "optional": true
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-0.1.0.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-0.1.0.jar",
+      "size": 47581,
+      "sha256": "442edc7c43703496201d7a039f7e874b318e8db29f56376ede3bcecb625afa0b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/442edc7c4370-starcube-neon-city-neoforge-0.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/442edc7c4370-starcube-neon-city-neoforge-0.1.0.jar"
+      ]
     }
   ],
   "forgeRuntime": {
