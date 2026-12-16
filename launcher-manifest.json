@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-15-neoforge-stable-43",
+  "packVersion": "2026-12-16-neoforge-stable-44",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "本次仅移除官方假面骑士模组，保留奥特曼和其他模组。请退出游戏后更新。启动器仍为 2.1.4，保留自加模组和个人设置。",
+  "announcement": "霓港夜班开放共享城区，车主就座后朋友可搭车。路口停稳一秒接送乘客。城区用原版背包，右键车钥匙回库，潜行右键回程票回主城。移除潜行者模式。退出游戏后更新资源，保留自加模组和个人设置。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1626,15 +1626,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.19.0.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.20.0.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.19.0.jar",
-      "size": 20667581,
-      "sha256": "bb09d2c199255cf4da5cdea6b9869380c1f50ff804ca50f0e7e866904351340a",
+      "name": "starcube-menu-client-neoforge-1.20.0.jar",
+      "size": 18327026,
+      "sha256": "62d284d3200b9e6e502ec34b7f488fa48584c7c1a87bed7bde51de5babe5d465",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bb09d2c19925-starcube-menu-client-neoforge-1.19.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bb09d2c19925-starcube-menu-client-neoforge-1.19.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/62d284d3200b-starcube-menu-client-neoforge-1.20.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/62d284d3200b-starcube-menu-client-neoforge-1.20.0.jar"
       ]
     },
     {
@@ -3523,6 +3523,18 @@
       "preserve": false,
       "urls": [
         "https://cdn.modrinth.com/data/kLNLtzWr/versions/z2M8XmUM/kamenridercraft-1.1.6.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.19.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.19.0.jar",
+      "size": 20667581,
+      "sha256": "bb09d2c199255cf4da5cdea6b9869380c1f50ff804ca50f0e7e866904351340a",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bb09d2c19925-starcube-menu-client-neoforge-1.19.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bb09d2c19925-starcube-menu-client-neoforge-1.19.0.jar"
       ]
     }
   ]
