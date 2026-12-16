@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-15-neoforge-stable-42",
+  "packVersion": "2026-12-15-neoforge-stable-43",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "菜单 1.19.0 可先更新，以下玩法在服务器重启加载 stable-42 后生效。RPG 首次进入发放装备，按 E 整理，离开恢复原世界背包。炮艇整备室支持原生 Z 界面和带图标的装备柜，潜行者可直接整理背包。请退出游戏后更新，保留自加模组和个人设置。",
+  "announcement": "本次仅移除官方假面骑士模组，保留奥特曼和其他模组。请退出游戏后更新。启动器仍为 2.1.4，保留自加模组和个人设置。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1493,17 +1493,6 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/6ce48d21f638-Fieldframe-1.21.1-neoforge-0.2.6.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6ce48d21f638-Fieldframe-1.21.1-neoforge-0.2.6.jar"
-      ]
-    },
-    {
-      "path": "mods/kamenridercraft-1.1.6.jar",
-      "category": "mods",
-      "name": "Kamen Rider Craft 1.1.6",
-      "size": 86618863,
-      "sha256": "c3eb7b0582a93d8decac12c587bf480a617658d56e3d3de9eaed6007065664cb",
-      "preserve": false,
-      "urls": [
-        "https://cdn.modrinth.com/data/kLNLtzWr/versions/z2M8XmUM/kamenridercraft-1.1.6.jar"
       ]
     },
     {
@@ -3523,6 +3512,17 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/2192c1e7df06-starcube-menu-client-neoforge-1.18.1.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/2192c1e7df06-starcube-menu-client-neoforge-1.18.1.jar"
+      ]
+    },
+    {
+      "path": "mods/kamenridercraft-1.1.6.jar",
+      "category": "mods",
+      "name": "Kamen Rider Craft 1.1.6",
+      "size": 86618863,
+      "sha256": "c3eb7b0582a93d8decac12c587bf480a617658d56e3d3de9eaed6007065664cb",
+      "preserve": false,
+      "urls": [
+        "https://cdn.modrinth.com/data/kLNLtzWr/versions/z2M8XmUM/kamenridercraft-1.1.6.jar"
       ]
     }
   ]
