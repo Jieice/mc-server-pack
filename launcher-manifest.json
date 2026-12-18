@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-18-neoforge-stable-59",
+  "packVersion": "2026-12-18-neoforge-stable-60",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "星穹霓港 4.1 体验打磨更新（stable-59）：1. 手机界面改为自适应屏幕分辨率缩放，彻底修复顶部截断问题；2. 线上买车增加二次点击确认防误触，购车后停放车位不再强行切视角；3. 修复新车型引擎与燃料配置，霓港内全部载具统一支持按 Shift 一键下车；4. 平衡安保与治安警伤害并加入连击保护，同步重绘精绘级警服、西装保安与特警皮肤。",
+  "announcement": "星穹霓港 4.2 写实 3D 超跑与全服体验大修复（stable-60）：1. 移除 3 个卡通画风车模组，换装写实 3D Immersive Vehicles (MTS) + 官方包 + OAmP 超跑包（野马69/科迈罗/奔驰E500/警车等）；2. 客户端新增 IMBlocker 输入法管理模组，走动自动切换英文，按 T 聊天自动恢复中文；3. 修复三大世界重生回主城问题，主城进服与默认重生点精准对齐我们的家；瘦身全部世界菜单；4. 霓港新增警车沿街追击、修复金库死亡区块卸载消失、修复隔墙射击并清理多余弹窗与左下蓝条。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,51 +1651,63 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-4.1.0.jar",
+      "path": "mods/starcube-neon-city-neoforge-4.2.0.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-4.1.0.jar",
-      "size": 243534,
-      "sha256": "e05fb2a7df6370ea3da627301503437544716109a03e7d0038aace4e689192b3",
+      "name": "starcube-neon-city-neoforge-4.2.0.jar",
+      "size": 244390,
+      "sha256": "5133127809aa03a46d063c3c7a08544266a2a6c01b9d445d9d56b5392b74114d",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/e05fb2a7df63-starcube-neon-city-neoforge-4.1.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e05fb2a7df63-starcube-neon-city-neoforge-4.1.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/5133127809aa-starcube-neon-city-neoforge-4.2.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5133127809aa-starcube-neon-city-neoforge-4.2.0.jar"
       ]
     },
     {
-      "path": "mods/car-neoforge-1.21.1-1.0.46.jar",
+      "path": "mods/IMBlocker-5.6.3-neoforge+1.20.6-1.21.8.jar",
       "category": "mods",
-      "name": "car-neoforge-1.21.1-1.0.46.jar",
-      "size": 2687652,
-      "sha256": "31fd3e6e3cfeeb21dd0b6cd94d2625893b3873dbc81b5460f98023b6611cade8",
+      "name": "IMBlocker-5.6.3-neoforge+1.20.6-1.21.8.jar",
+      "size": 230092,
+      "sha256": "21e293262149f7700b910db8278abd7ac98a1c3b71774ba0f421dbc04d0ab87f",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/31fd3e6e3cfe-car-neoforge-1.21.1-1.0.46.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/31fd3e6e3cfe-car-neoforge-1.21.1-1.0.46.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar"
       ]
     },
     {
-      "path": "mods/Vehicle-Unofficial-1.21.1.20260709.jar",
+      "path": "mods/Immersive-Vehicles-1.21.1-25.0.0.jar",
       "category": "mods",
-      "name": "Vehicle-Unofficial-1.21.1.20260709.jar",
-      "size": 4608217,
-      "sha256": "57b5d6afab15ad5a0d4aa1f4fae2a9e7f2f69749e5674751498b08896fcca979",
+      "name": "Immersive-Vehicles-1.21.1-25.0.0.jar",
+      "size": 6755072,
+      "sha256": "97066ed9a36947ba4cd123b43d8414888b6e0fb3a856b35cc627856ef6cda036",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/97066ed9a369-Immersive-Vehicles-1.21.1-25.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/97066ed9a369-Immersive-Vehicles-1.21.1-25.0.0.jar"
       ]
     },
     {
-      "path": "mods/automobility-0.5.0.h+1.21.1-neoforge.jar",
+      "path": "mods/MTS-Official-Pack-1.21.1-V30.jar",
       "category": "mods",
-      "name": "automobility-0.5.0.h+1.21.1-neoforge.jar",
-      "size": 1331432,
-      "sha256": "222d5d46d2bce2053def8af0859f9c5fe030a2c58d3fbaf6bd28af5442f12f05",
+      "name": "MTS-Official-Pack-1.21.1-V30.jar",
+      "size": 71296027,
+      "sha256": "34cb3413a541b35b7d40a02ef63be08b00fd9fd31dc625ca8912965dd9765052",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/222d5d46d2bc-automobility-0.5.0.h-1.21.1-neoforge.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/222d5d46d2bc-automobility-0.5.0.h-1.21.1-neoforge.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/34cb3413a541-MTS-Official-Pack-1.21.1-V30.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/34cb3413a541-MTS-Official-Pack-1.21.1-V30.jar"
+      ]
+    },
+    {
+      "path": "mods/OAmP-1.21.1-V4.jar",
+      "category": "mods",
+      "name": "OAmP-1.21.1-V4.jar",
+      "size": 35847743,
+      "sha256": "cdf2949e76662907604f30a5451f54113b7766e2cb816a1e0517956ecb1bb0e2",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/cdf2949e7666-OAmP-1.21.1-V4.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/cdf2949e7666-OAmP-1.21.1-V4.jar"
       ]
     }
   ],
@@ -3751,6 +3763,54 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/3d6994651c42-starcube-neon-city-neoforge-4.0.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/3d6994651c42-starcube-neon-city-neoforge-4.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-4.1.0.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-4.1.0.jar",
+      "size": 243534,
+      "sha256": "e05fb2a7df6370ea3da627301503437544716109a03e7d0038aace4e689192b3",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/e05fb2a7df63-starcube-neon-city-neoforge-4.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e05fb2a7df63-starcube-neon-city-neoforge-4.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/car-neoforge-1.21.1-1.0.46.jar",
+      "category": "mods",
+      "name": "car-neoforge-1.21.1-1.0.46.jar",
+      "size": 2687652,
+      "sha256": "31fd3e6e3cfeeb21dd0b6cd94d2625893b3873dbc81b5460f98023b6611cade8",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/31fd3e6e3cfe-car-neoforge-1.21.1-1.0.46.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/31fd3e6e3cfe-car-neoforge-1.21.1-1.0.46.jar"
+      ]
+    },
+    {
+      "path": "mods/Vehicle-Unofficial-1.21.1.20260709.jar",
+      "category": "mods",
+      "name": "Vehicle-Unofficial-1.21.1.20260709.jar",
+      "size": 4608217,
+      "sha256": "57b5d6afab15ad5a0d4aa1f4fae2a9e7f2f69749e5674751498b08896fcca979",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/57b5d6afab15-Vehicle-Unofficial-1.21.1.20260709.jar"
+      ]
+    },
+    {
+      "path": "mods/automobility-0.5.0.h+1.21.1-neoforge.jar",
+      "category": "mods",
+      "name": "automobility-0.5.0.h+1.21.1-neoforge.jar",
+      "size": 1331432,
+      "sha256": "222d5d46d2bce2053def8af0859f9c5fe030a2c58d3fbaf6bd28af5442f12f05",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/222d5d46d2bc-automobility-0.5.0.h-1.21.1-neoforge.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/222d5d46d2bc-automobility-0.5.0.h-1.21.1-neoforge.jar"
       ]
     }
   ]
