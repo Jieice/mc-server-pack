@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-18-neoforge-stable-60",
+  "packVersion": "2026-12-18-neoforge-stable-61",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "星穹霓港 4.2 写实 3D 超跑与全服体验大修复（stable-60）：1. 移除 3 个卡通画风车模组，换装写实 3D Immersive Vehicles (MTS) + 官方包 + OAmP 超跑包（野马69/科迈罗/奔驰E500/警车等）；2. 客户端新增 IMBlocker 输入法管理模组，走动自动切换英文，按 T 聊天自动恢复中文；3. 修复三大世界重生回主城问题，主城进服与默认重生点精准对齐我们的家；瘦身全部世界菜单；4. 霓港新增警车沿街追击、修复金库死亡区块卸载消失、修复隔墙射击并清理多余弹窗与左下蓝条。",
+  "announcement": "紧急热修（stable-61）：将 IMBlocker 切换为兼容 LDLib2 的 5.5.4 稳定版，修复客户端启动崩溃。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1663,15 +1663,15 @@
       ]
     },
     {
-      "path": "mods/IMBlocker-5.6.3-neoforge+1.20.6-1.21.8.jar",
+      "path": "mods/IMBlocker-5.5.4-neoforge+1.20.6-1.21.8.jar",
       "category": "mods",
-      "name": "IMBlocker-5.6.3-neoforge+1.20.6-1.21.8.jar",
-      "size": 230092,
-      "sha256": "21e293262149f7700b910db8278abd7ac98a1c3b71774ba0f421dbc04d0ab87f",
+      "name": "IMBlocker-5.5.4-neoforge+1.20.6-1.21.8.jar",
+      "size": 196761,
+      "sha256": "08c5581bda0ab0fbfdbb10c51102685b403f64b0e712517c4b2d918b2c83cea3",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/08c5581bda0a-IMBlocker-5.5.4-neoforge-1.20.6-1.21.8.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/08c5581bda0a-IMBlocker-5.5.4-neoforge-1.20.6-1.21.8.jar"
       ]
     },
     {
@@ -3811,6 +3811,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/222d5d46d2bc-automobility-0.5.0.h-1.21.1-neoforge.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/222d5d46d2bc-automobility-0.5.0.h-1.21.1-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/IMBlocker-5.6.3-neoforge+1.20.6-1.21.8.jar",
+      "category": "mods",
+      "name": "IMBlocker-5.6.3-neoforge+1.20.6-1.21.8.jar",
+      "size": 230092,
+      "sha256": "21e293262149f7700b910db8278abd7ac98a1c3b71774ba0f421dbc04d0ab87f",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar"
       ]
     }
   ]
