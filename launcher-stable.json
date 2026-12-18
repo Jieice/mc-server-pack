@@ -1,13 +1,13 @@
 {
-  "version": "2.1.4",
-  "notes": "取消查找其他游戏目录。修复只备份将变更的官方模组。新增配置文件夹入口和可选 CozyUI 下载。",
-  "sha256": "4404757244f95cebea58c44b566813b9a7dedd338d4094440a52f72df1b727fb",
-  "size": 11696640,
+  "version": "2.1.5",
+  "notes": "取消每分钟自动轮询，改为打开/退游/手动刷新及点「开始游戏」前 1KB 秒检；同步霓港 3.0 大更新。",
+  "sha256": "afced92a01c2122c926b586b9c30f1fc41eac4605037f7e69652ee97d8e85183",
+  "size": 11708416,
   "urls": [
-    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.4-4404757244f9.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.4-4404757244f9.exe"
+    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.5-afced92a01c2.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.5-afced92a01c2.exe"
   ],
-  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-552548ef20f4b9a7.json",
-  "resourceManifestSha256": "552548ef20f4b9a7c65f5779abc1cf5c63c3a00dfcb22d80df92e7d2e9cff03e",
+  "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-aa8c6906028fa1a6.json",
+  "resourceManifestSha256": "aa8c6906028fa1a645f288d8e7cae1f3495817012c3dfb7e53a35ea533d0302b",
   "resourceSource": "星穹方块 NeoForge 1.21.1"
 }
