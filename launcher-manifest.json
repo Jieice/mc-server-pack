@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-18-neoforge-stable-53",
+  "packVersion": "2026-12-18-neoforge-stable-54",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "体验修复与平衡更新（stable-53）：1. 僵尸炮艇导弹爆炸不再晃动地面玩家视角；2. TaCZ 枪械打空弹匣后自动换弹；3. 奥特曼模组技能不再破坏地图地形；4. 炮艇金字塔终局 Boss 改为塔顶实心地面生成并带血条与高亮；5. 补甲键默认改为 V（V/X/C），与按 Z 改枪彻底分离，进改枪自动展开配件，头盔/背心/插板/防毒面具真实属性全面生效；6. 驾驶载具时自动收起左下角医疗栏至顶部下方，不再遮挡载具 HUD。退出游戏后用启动器更新，仅替换菜单客户端模组，保留全部个人配置。",
+  "announcement": "星穹霓港 2.0（GTA 模式）大更新（stable-54）：1. 钻石抢劫全新 3D 金库实景、防弹钢门铝热剂爆破、8 座玻璃珠宝展柜与销赃接头人；2. 潜行模式新增真实巡逻警卫视野锥、蹲行降噪与无声放倒，强攻模式升级重装警卫；3. 五星动态通缉警察升级战术装备并在空旷街道安全生成，新增甩开消星倒计时；4. 12 款实车入驻旗舰展厅（含 14/15 座重卡）并开放重卡货运加成；5. GTA 旋转雷达与 M 键交互地图实时显示警察红蓝闪点与守卫光点，同步修复霓港聊天输入与乘客 HUD。退出游戏后用启动器更新，仅替换霓港客户端模组，保留全部个人配置。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-1.2.0.jar",
+      "path": "mods/starcube-neon-city-neoforge-2.0.0.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-1.2.0.jar",
-      "size": 149791,
-      "sha256": "b5852adb0f2cb02126c398291ebfe1afe68d38eed4a096a73beb7bd75e943c0c",
+      "name": "starcube-neon-city-neoforge-2.0.0.jar",
+      "size": 155785,
+      "sha256": "4c2e2076ceaf1e735c87c62ffb38cfec493e73e218b0018229ad5ff641610705",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/b5852adb0f2c-starcube-neon-city-neoforge-1.2.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b5852adb0f2c-starcube-neon-city-neoforge-1.2.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/4c2e2076ceaf-starcube-neon-city-neoforge-2.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/4c2e2076ceaf-starcube-neon-city-neoforge-2.0.0.jar"
       ]
     }
   ],
@@ -3643,6 +3643,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/62d284d3200b-starcube-menu-client-neoforge-1.20.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/62d284d3200b-starcube-menu-client-neoforge-1.20.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-1.2.0.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-1.2.0.jar",
+      "size": 149791,
+      "sha256": "b5852adb0f2cb02126c398291ebfe1afe68d38eed4a096a73beb7bd75e943c0c",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/b5852adb0f2c-starcube-neon-city-neoforge-1.2.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b5852adb0f2c-starcube-neon-city-neoforge-1.2.0.jar"
       ]
     }
   ]
