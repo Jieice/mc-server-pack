@@ -1,11 +1,11 @@
 {
-  "version": "2.1.6",
-  "notes": "修复启动器自更新退出卡死问题，取消每分钟轮询并保留点「开始游戏」前 1KB 秒检；同步霓港 3.5 完整版。",
-  "sha256": "44e661f22e56b95e071841a640bcfd286965e340477b924e598cc156e0251e61",
-  "size": 11709440,
+  "version": "2.1.7",
+  "notes": "支持自动同步卓越前线 pointblank 扩展枪包，完整保留全部个人配置；同步 528 件全服武器大更新。",
+  "sha256": "d411456f05535ade874c00d7c544f94070b03ac5f1b152a7ba61da6d40f4050e",
+  "size": 11720704,
   "urls": [
-    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.6-44e661f22e56.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.6-44e661f22e56.exe"
+    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.7-d411456f0553.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.1.7-d411456f0553.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-6f17b842b8bca106.json",
   "resourceManifestSha256": "6f17b842b8bca106d17f2f746d6966d483d1a93c5e234b1e93e508de0dc98b6f",
