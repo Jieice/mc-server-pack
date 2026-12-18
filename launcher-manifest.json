@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-18-neoforge-stable-61",
+  "packVersion": "2026-12-18-neoforge-stable-62",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "紧急热修（stable-61）：将 IMBlocker 切换为兼容 LDLib2 的 5.5.4 稳定版，修复客户端启动崩溃。",
+  "announcement": "全服 528 件武器大一统 + 战术 AI 与火光升级（stable-62）：1. 新增 7 大卓越前线官方与主题内容包（赛博2077、毁灭战士、蔚蓝档案、官方扩展、大口径、经典、黄金系列）；2. 新增 Better Tactical Enemies 2.1.2 中文战术敌人 AI 与 TaCZ 动态枪口火光附属；3. 僵尸炮艇、RPG 与霓港三大模式全面接入全部 528 件枪械与近战刀具，统一 7 大清爽分类并支持快捷搜索。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-4.2.0.jar",
+      "path": "mods/starcube-neon-city-neoforge-4.3.0.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-4.2.0.jar",
-      "size": 244390,
-      "sha256": "5133127809aa03a46d063c3c7a08544266a2a6c01b9d445d9d56b5392b74114d",
+      "name": "starcube-neon-city-neoforge-4.3.0.jar",
+      "size": 272101,
+      "sha256": "7cf2d0ba3d98ad6df211b86e6dee0effe6ebb5beadf50e3f05e2957b5a2b098a",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/5133127809aa-starcube-neon-city-neoforge-4.2.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5133127809aa-starcube-neon-city-neoforge-4.2.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/7cf2d0ba3d98-starcube-neon-city-neoforge-4.3.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7cf2d0ba3d98-starcube-neon-city-neoforge-4.3.0.jar"
       ]
     },
     {
@@ -1708,6 +1708,114 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/cdf2949e7666-OAmP-1.21.1-V4.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/cdf2949e7666-OAmP-1.21.1-V4.jar"
+      ]
+    },
+    {
+      "path": "mods/better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
+      "category": "mods",
+      "name": "better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
+      "size": 227696,
+      "sha256": "ae318d4d5429a73e0e11f327af609d0c0009101f49d8b667a23723d66d1be694",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ae318d4d5429-better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ae318d4d5429-better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar",
+      "category": "mods",
+      "name": "tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar",
+      "size": 93203,
+      "sha256": "0a5eb940c8fec3331552c2475158571a1e66bfc9b7ddc46a345c5edba4010f89",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/0a5eb940c8fe-tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0a5eb940c8fe-tacz_x_guns_lights_addon-neoforge-1.21.1-2.8.2.jar"
+      ]
+    },
+    {
+      "path": "pointblank/pb_cyberpunk2077.zip",
+      "category": "pointblank",
+      "name": "pb_cyberpunk2077.zip",
+      "size": 34328094,
+      "sha256": "337554273e288b3a878c287c8a47e97416b948df65a3ecd4ebd253ea36dd5f82",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/337554273e28-pb_cyberpunk2077.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/337554273e28-pb_cyberpunk2077.zip"
+      ]
+    },
+    {
+      "path": "pointblank/pb_doom.zip",
+      "category": "pointblank",
+      "name": "pb_doom.zip",
+      "size": 9985433,
+      "sha256": "3ac4ab8075c70a73a0bb713b46153cf2c24ad6dac63327a2e7249dcee1f1f62b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/3ac4ab8075c7-pb_doom.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/3ac4ab8075c7-pb_doom.zip"
+      ]
+    },
+    {
+      "path": "pointblank/pb_bluearchive.zip",
+      "category": "pointblank",
+      "name": "pb_bluearchive.zip",
+      "size": 4621186,
+      "sha256": "978d050f21c3cbb1ea924adec69f6b2b11cecfed3396bf8608ba6abac42f27eb",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/978d050f21c3-pb_bluearchive.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/978d050f21c3-pb_bluearchive.zip"
+      ]
+    },
+    {
+      "path": "pointblank/pb_bigbore.zip",
+      "category": "pointblank",
+      "name": "pb_bigbore.zip",
+      "size": 915084,
+      "sha256": "7d0b84b1570481e3a859419ef0f2242488ecdf626c346b04ce46535d213f70e9",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/7d0b84b15704-pb_bigbore.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7d0b84b15704-pb_bigbore.zip"
+      ]
+    },
+    {
+      "path": "pointblank/pb_ww2.zip",
+      "category": "pointblank",
+      "name": "pb_ww2.zip",
+      "size": 773856,
+      "sha256": "6485263fabcad5807bda54ec41b08477f98e9fad20cddfbc30a9a51b3578055b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/6485263fabca-pb_ww2.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/6485263fabca-pb_ww2.zip"
+      ]
+    },
+    {
+      "path": "pointblank/pb_extended.zip",
+      "category": "pointblank",
+      "name": "pb_extended.zip",
+      "size": 767977,
+      "sha256": "e8dd990f93ffb202f133b29078c773678d6531786a680d979b0be1258ff66d4e",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/e8dd990f93ff-pb_extended.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/e8dd990f93ff-pb_extended.zip"
+      ]
+    },
+    {
+      "path": "pointblank/pb_midas.zip",
+      "category": "pointblank",
+      "name": "pb_midas.zip",
+      "size": 66404,
+      "sha256": "1396d9c85978a4c0990049aab0e6c58084aa19742fa57a3ec23137776c478d1b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/1396d9c85978-pb_midas.zip",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/1396d9c85978-pb_midas.zip"
       ]
     }
   ],
@@ -3823,6 +3931,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/21e293262149-IMBlocker-5.6.3-neoforge-1.20.6-1.21.8.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-4.2.0.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-4.2.0.jar",
+      "size": 244390,
+      "sha256": "5133127809aa03a46d063c3c7a08544266a2a6c01b9d445d9d56b5392b74114d",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/5133127809aa-starcube-neon-city-neoforge-4.2.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/5133127809aa-starcube-neon-city-neoforge-4.2.0.jar"
       ]
     }
   ]
