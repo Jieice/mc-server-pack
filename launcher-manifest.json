@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-68",
+  "packVersion": "2026-12-19-neoforge-stable-69",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "TaCZ 按 Z 自由改枪修复 + 洛圣都改车厂 + 纯 TaCZ 武士刀/二刀流大扩充（stable-68）：1. 修复所有 TaCZ 枪械按 Z 改枪时配件栏为空/瞄具无响应问题，所有槽位均可直接自由切换；2. 沉浸式车辆全部自动拼装基础整车，新增 GTA 风格「洛圣都改车厂」（左侧透明改车菜单+3D 实车预览，改漆/轮毂/引擎/座椅/方向盘）；3. 纯 TaCZ 附属刀剑扩充至 129 把近战（全服 642 把统一武器）：新增暗影之刃 10 把动作武士刀与二刀流（含梦想一心/讨骸刀·无尾/高频村雨）+ 小雪工坊 37 把热能刀/绣春刀 + 末世战术武士刀。",
+  "announcement": "新增 TaCZ《杜豫的武器工坊：远征军》高精度 Mesh+PBR 枪包（stable-69）：1. 接入远征军 10 把高精度 Mesh+LabPBR 枪械（AK制定式/MCX美德/AR15卡通蓝调/L115a3/Kar98UN/MP5UN/P90UN/Benelli-M3/武士之刃/冬月卫士）与 5 款配件；2. 显存与包体深度优化：保留全部 Mesh 高模与 PBR 材质，4K 原贴图等比优化为 2K 漫反射+1K 法线高光（582MB→86MB）；3. 全服三模式（主城霓港/僵尸炮艇/RPG群岛）军火库同步收录并置顶，统一武器库扩充至 652 把。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.2.1.jar",
+      "path": "mods/starcube-neon-city-neoforge-5.2.2.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.2.1.jar",
-      "size": 380603,
-      "sha256": "7b54b2c1bccbb4ee1c2dd6116de98b9fe836da26052aff666470b41edaaf0783",
+      "name": "starcube-neon-city-neoforge-5.2.2.jar",
+      "size": 381095,
+      "sha256": "554109cdb02f46a57219ac68ea7e8830eb16d478a9faf2f058ba012f1d2e7d6a",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar"
       ]
     },
     {
@@ -1840,6 +1840,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/9c3115ddd9c9-gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c3115ddd9c9-gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-duyu-ef-neoforge-1.0.0.jar",
+      "category": "mods",
+      "name": "starcube-duyu-ef-neoforge-1.0.0.jar",
+      "size": 90227451,
+      "sha256": "24371183a93cf1a1f98fb2f3fe63ce5b3e9118613fdd9cceea7624f8049033a9",
+      "preserve": false,
+      "urls": [
+        "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/24371183a93c-starcube-duyu-ef-neoforge-1.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/24371183a93c-starcube-duyu-ef-neoforge-1.0.0.jar"
       ]
     }
   ],
@@ -4099,6 +4111,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.2.1.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.2.1.jar",
+      "size": 380603,
+      "sha256": "7b54b2c1bccbb4ee1c2dd6116de98b9fe836da26052aff666470b41edaaf0783",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar"
       ]
     }
   ]
