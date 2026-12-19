@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-78",
+  "packVersion": "2026-12-20-neoforge-stable-79",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "全服与整合包深度性能优化 + 隐身车/输入法/重召唤根修（stable-78）：1. 服务端补齐 5 大底层性能模组（ModernFix + ScalableLux 光照重构 + Noisium 地形加速 + AI-Improvements + SmoothBoot），客户端同步新增 ScalableLux 与 SmoothBoot；2. 客户端启动自动修补：EntityCulling 加 MTS 白名单彻底修复马斯汀等车第一人称隐身/只剩两块玻璃，IMBlocker 切 DISABLE_IM 根治开车 W 按不动/S 倒车冲突，关闭 MTS 动态车灯阴影限光 16 提升帧率，开启 ModernFix 内存去重；3. 修复重召唤车辆缺轮胎、幽灵座椅挡右键与旧存档怪胎引擎复活。",
+  "announcement": "威斯顿大都会完整版上线（stable-79）：1. 霓港全面升级为原生 1.21.1 大型真实都市 Weston City V0.3（全部 210 个区块无裁剪，7168×9728 格），含市中心摩天楼群、国家银行、FBI 总部、唐人街、邮轮码头、NFL 体育场、双集装箱巨港、黄金海滩与 4000 格国际机场双跑道；2. 客户端 M 键全屏地图与左下角 GTA 雷达实装真实威斯顿城卫星底图 + 22 个地标标点导航；3. 体育场南大广场内置 1F 玻璃超跑展厅、洛圣都改车厂、20 车位、B1 地下车库与 B2 160×68 地下赛道，市中心开放广场实装名钻赌场与地下金库。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.9.0.jar",
+      "path": "mods/starcube-neon-city-neoforge-6.0.0.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.9.0.jar",
-      "size": 984290,
-      "sha256": "0bd25a0147d1002a89c77321c67604510e2451718053bf03ef1c787aec10f02a",
+      "name": "starcube-neon-city-neoforge-6.0.0.jar",
+      "size": 1172563,
+      "sha256": "160f509f8e4d40fadbdc90537a33942af9af220189144d0d5164428bb90d647f",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/0bd25a0147d1-starcube-neon-city-neoforge-5.9.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0bd25a0147d1-starcube-neon-city-neoforge-5.9.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/160f509f8e4d-starcube-neon-city-neoforge-6.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/160f509f8e4d-starcube-neon-city-neoforge-6.0.0.jar"
       ]
     },
     {
@@ -4397,6 +4397,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/05243c9da0c8-starcube-neon-city-neoforge-5.8.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/05243c9da0c8-starcube-neon-city-neoforge-5.8.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.9.0.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.9.0.jar",
+      "size": 984290,
+      "sha256": "0bd25a0147d1002a89c77321c67604510e2451718053bf03ef1c787aec10f02a",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/0bd25a0147d1-starcube-neon-city-neoforge-5.9.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0bd25a0147d1-starcube-neon-city-neoforge-5.9.0.jar"
       ]
     }
   ]
