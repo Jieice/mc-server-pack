@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-69",
+  "packVersion": "2026-12-19-neoforge-stable-70",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "新增 TaCZ《杜豫的武器工坊：远征军》高精度 Mesh+PBR 枪包（stable-69）：1. 接入远征军 10 把高精度 Mesh+LabPBR 枪械（AK制定式/MCX美德/AR15卡通蓝调/L115a3/Kar98UN/MP5UN/P90UN/Benelli-M3/武士之刃/冬月卫士）与 5 款配件；2. 显存与包体深度优化：保留全部 Mesh 高模与 PBR 材质，4K 原贴图等比优化为 2K 漫反射+1K 法线高光（582MB→86MB）；3. 全服三模式（主城霓港/僵尸炮艇/RPG群岛）军火库同步收录并置顶，统一武器库扩充至 652 把。",
+  "announcement": "修复 GTA 霓港 MTS 超跑上车问题 & 霓港自动隐藏头顶 Jade 提示（stable-70）：1. 修复右键 MTS 写实超跑车门能开但坐不进驾驶位的问题，正常入座、驾驶与换座；2. 进入 GTA 霓港模式后自动隐藏头顶 Jade 悬浮提示，离开回到主城或其他模式自动恢复。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.2.2.jar",
+      "path": "mods/starcube-neon-city-neoforge-5.2.3.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.2.2.jar",
-      "size": 381095,
-      "sha256": "554109cdb02f46a57219ac68ea7e8830eb16d478a9faf2f058ba012f1d2e7d6a",
+      "name": "starcube-neon-city-neoforge-5.2.3.jar",
+      "size": 381664,
+      "sha256": "270e162d9a8e50b488756f5a020941dd19250646f7ab403a59e855e838600af9",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/270e162d9a8e-starcube-neon-city-neoforge-5.2.3.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/270e162d9a8e-starcube-neon-city-neoforge-5.2.3.jar"
       ]
     },
     {
@@ -4123,6 +4123,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.2.2.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.2.2.jar",
+      "size": 381095,
+      "sha256": "554109cdb02f46a57219ac68ea7e8830eb16d478a9faf2f058ba012f1d2e7d6a",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar"
       ]
     }
   ]
