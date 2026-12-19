@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-77",
+  "packVersion": "2026-12-19-neoforge-stable-78",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "GTA 霓港空间大重构 + 全服性能优化（stable-77）：1. 霓港新建 1F 豪华玻璃超跑车行 & 洛圣都改车展厅、B1 地下霓虹停车场（西侧双向行车坡道可直开下去）与 B2 160×68 超宽全封闭地下试驾赛道（90秒畅爽试驾绝不开上马路）；2. 名钻赌场清出 3 格防冲突外圈广场，平时靠近 48 格内大厅自动站岗 2 名和平安保/礼宾；3. 全服启用「40格外生物静止休眠 + 36格内秒唤醒」并深度优化联机视距/实体广播与霓港街区范围（完整保留僵尸炮艇高空远距视野）。",
+  "announcement": "全服与整合包深度性能优化 + 隐身车/输入法/重召唤根修（stable-78）：1. 服务端补齐 5 大底层性能模组（ModernFix + ScalableLux 光照重构 + Noisium 地形加速 + AI-Improvements + SmoothBoot），客户端同步新增 ScalableLux 与 SmoothBoot；2. 客户端启动自动修补：EntityCulling 加 MTS 白名单彻底修复马斯汀等车第一人称隐身/只剩两块玻璃，IMBlocker 切 DISABLE_IM 根治开车 W 按不动/S 倒车冲突，关闭 MTS 动态车灯阴影限光 16 提升帧率，开启 ModernFix 内存去重；3. 修复重召唤车辆缺轮胎、幽灵座椅挡右键与旧存档怪胎引擎复活。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.8.0.jar",
+      "path": "mods/starcube-neon-city-neoforge-5.9.0.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.8.0.jar",
-      "size": 979487,
-      "sha256": "05243c9da0c8542d3cded54c21749521a67bf0facdd9424adda395ef9df19398",
+      "name": "starcube-neon-city-neoforge-5.9.0.jar",
+      "size": 984290,
+      "sha256": "0bd25a0147d1002a89c77321c67604510e2451718053bf03ef1c787aec10f02a",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/05243c9da0c8-starcube-neon-city-neoforge-5.8.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/05243c9da0c8-starcube-neon-city-neoforge-5.8.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/0bd25a0147d1-starcube-neon-city-neoforge-5.9.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/0bd25a0147d1-starcube-neon-city-neoforge-5.9.0.jar"
       ]
     },
     {
@@ -2009,6 +2009,28 @@
       ],
       "category": "mods",
       "preserve": false
+    },
+    {
+      "path": "mods/ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar",
+      "name": "ScalableLux 0.3.0-alpha.0.8+1.21.1",
+      "category": "mods",
+      "size": 197423,
+      "sha256": "f2bbe8646a6b813e9af10a9a381550e71412c7df2ea9dbcdfd77bc66c669a92a",
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/f2bbe8646a6b-ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/f2bbe8646a6b-ScalableLux-neoforge-0.3.0-alpha.0.8-all.jar"
+      ]
+    },
+    {
+      "path": "mods/SmoothBoot-NeoForge+1.21-1.0.0.jar",
+      "name": "Smooth Boot 1.0.0",
+      "category": "mods",
+      "size": 33070,
+      "sha256": "b6bbfd82706bb8f1b91c85395850c95e73cfe2b3edd7a85a2119e87c5fedb208",
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/b6bbfd82706b-SmoothBoot-NeoForge-1.21-1.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/b6bbfd82706b-SmoothBoot-NeoForge-1.21-1.0.0.jar"
+      ]
     }
   ],
   "forgeRuntime": {
@@ -4363,6 +4385,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/86afc62ebea1-starcube-neon-city-neoforge-5.7.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/86afc62ebea1-starcube-neon-city-neoforge-5.7.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.8.0.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.8.0.jar",
+      "size": 979487,
+      "sha256": "05243c9da0c8542d3cded54c21749521a67bf0facdd9424adda395ef9df19398",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/05243c9da0c8-starcube-neon-city-neoforge-5.8.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/05243c9da0c8-starcube-neon-city-neoforge-5.8.0.jar"
       ]
     }
   ]
