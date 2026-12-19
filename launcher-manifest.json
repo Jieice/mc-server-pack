@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-67",
+  "packVersion": "2026-12-19-neoforge-stable-68",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "6 把真 3D 双持近战 + 26 把新刀剑 & GTA5 警星与战术枪战 AI 重做（stable-67）：1. 近战武器扩充至 74 把（全服 585 把统一武器），新增 6 把置顶 3D 双持武器（狂战双斧/霜怒双斧/鎏金双斧/暗影双匕及绯红、翡翠双刃）+ 无畏契约 6 刀 + 暗区突围 10 刀 + 3D 动作六大神剑；2. 重做 GTA5 双态警星与脱逃：被目击红蓝急闪、脱离视线灰白慢闪且警察只搜最后暴露点不隔墙透视，飙车远离 50 格 2x 加速消星，警车与直升机均可击毁赢赏金；3. 重做敌人枪战 AI：0.65s 反应抬枪 + 2~3 连点射 + 换弹空窗 + 左右横移走位 + 受击硬直打断，走位飙车可真实躲弹。",
+  "announcement": "TaCZ 按 Z 自由改枪修复 + 洛圣都改车厂 + 纯 TaCZ 武士刀/二刀流大扩充（stable-68）：1. 修复所有 TaCZ 枪械按 Z 改枪时配件栏为空/瞄具无响应问题，所有槽位均可直接自由切换；2. 沉浸式车辆全部自动拼装基础整车，新增 GTA 风格「洛圣都改车厂」（左侧透明改车菜单+3D 实车预览，改漆/轮毂/引擎/座椅/方向盘）；3. 纯 TaCZ 附属刀剑扩充至 129 把近战（全服 642 把统一武器）：新增暗影之刃 10 把动作武士刀与二刀流（含梦想一心/讨骸刀·无尾/高频村雨）+ 小雪工坊 37 把热能刀/绣春刀 + 末世战术武士刀。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1626,15 +1626,15 @@
       ]
     },
     {
-      "path": "mods/starcube-menu-client-neoforge-1.22.0.jar",
+      "path": "mods/starcube-menu-client-neoforge-1.22.1.jar",
       "category": "mods",
-      "name": "starcube-menu-client-neoforge-1.22.0.jar",
-      "size": 18335645,
-      "sha256": "53ac48850cfefacbface66c4a9fa8f29f8860cb62ef270285f7f2dd16a59665b",
+      "name": "starcube-menu-client-neoforge-1.22.1.jar",
+      "size": 18336873,
+      "sha256": "8ef547000e30caa78fdb2fac19f5a419511a717c3f29e293c22988911ddc544d",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/53ac48850cfe-starcube-menu-client-neoforge-1.22.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/53ac48850cfe-starcube-menu-client-neoforge-1.22.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/8ef547000e30-starcube-menu-client-neoforge-1.22.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/8ef547000e30-starcube-menu-client-neoforge-1.22.1.jar"
       ]
     },
     {
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.1.0.jar",
+      "path": "mods/starcube-neon-city-neoforge-5.2.1.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.1.0.jar",
-      "size": 367048,
-      "sha256": "a1e09a4ae2a5f66c34fb8bca34425a15595c159f5d15d1e2e1b6c195e9f5941e",
+      "name": "starcube-neon-city-neoforge-5.2.1.jar",
+      "size": 380603,
+      "sha256": "7b54b2c1bccbb4ee1c2dd6116de98b9fe836da26052aff666470b41edaaf0783",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/a1e09a4ae2a5-starcube-neon-city-neoforge-5.1.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a1e09a4ae2a5-starcube-neon-city-neoforge-5.1.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/7b54b2c1bccb-starcube-neon-city-neoforge-5.2.1.jar"
       ]
     },
     {
@@ -1819,15 +1819,27 @@
       ]
     },
     {
-      "path": "mods/starcube-extra-knives-neoforge-1.1.0.jar",
+      "path": "mods/starcube-extra-knives-neoforge-1.2.0.jar",
       "category": "mods",
-      "name": "starcube-extra-knives-neoforge-1.1.0.jar",
-      "size": 20692591,
-      "sha256": "ca60185d0043a5e73480828bc71db94367e607be62af9c6fc19fcaef76d24f5b",
+      "name": "starcube-extra-knives-neoforge-1.2.0.jar",
+      "size": 64084918,
+      "sha256": "ede05cf407bfee5d3c809e9ce0b5194e8df0dc64b1c613d64a0d216c5cc72a7b",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ede05cf407bf-starcube-extra-knives-neoforge-1.2.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ede05cf407bf-starcube-extra-knives-neoforge-1.2.0.jar"
+      ]
+    },
+    {
+      "path": "mods/gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar",
+      "category": "mods",
+      "name": "gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar",
+      "size": 1264486,
+      "sha256": "9c3115ddd9c95e904cba8887fd9d92f7c6a5fc3b8cbd72ffbaddf3eecf870c72",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/9c3115ddd9c9-gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/9c3115ddd9c9-gunsmithlib-neoforge-1.21.1-tacz1.2.0_hotfix-7.2.0.jar"
       ]
     }
   ],
@@ -4051,6 +4063,42 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/37d45dbf0821-starcube-extra-knives-neoforge-1.0.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/37d45dbf0821-starcube-extra-knives-neoforge-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.1.0.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.1.0.jar",
+      "size": 367048,
+      "sha256": "a1e09a4ae2a5f66c34fb8bca34425a15595c159f5d15d1e2e1b6c195e9f5941e",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/a1e09a4ae2a5-starcube-neon-city-neoforge-5.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a1e09a4ae2a5-starcube-neon-city-neoforge-5.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-menu-client-neoforge-1.22.0.jar",
+      "category": "mods",
+      "name": "starcube-menu-client-neoforge-1.22.0.jar",
+      "size": 18335645,
+      "sha256": "53ac48850cfefacbface66c4a9fa8f29f8860cb62ef270285f7f2dd16a59665b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/53ac48850cfe-starcube-menu-client-neoforge-1.22.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/53ac48850cfe-starcube-menu-client-neoforge-1.22.0.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-extra-knives-neoforge-1.1.0.jar",
+      "category": "mods",
+      "name": "starcube-extra-knives-neoforge-1.1.0.jar",
+      "size": 20692591,
+      "sha256": "ca60185d0043a5e73480828bc71db94367e607be62af9c6fc19fcaef76d24f5b",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar"
       ]
     }
   ]
