@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-66",
+  "packVersion": "2026-12-19-neoforge-stable-67",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "战术 AI 2.4.1 与星穹霓港 1~5 星警用直升机追击上线（stable-66）：1. Better Tactical Enemies 升级至 2.4.1，新增自动编队、换弹掩护、无地形破坏战术手雷与命中拔销脱手；2. 重做霓港 1~5 星分级通缉策略，4 星起派遣 AH-6 警用直升机（探照灯+机载点射），5 星升级 UH-60 黑鹰特警直升机并索降空投特警，支持建筑遮挡脱锁或用枪击落赢赏金；3. 左下角小雷达新增警用直升机红蓝闪烁十字旋翼标，超视野贴边指引方位。",
+  "announcement": "6 把真 3D 双持近战 + 26 把新刀剑 & GTA5 警星与战术枪战 AI 重做（stable-67）：1. 近战武器扩充至 74 把（全服 585 把统一武器），新增 6 把置顶 3D 双持武器（狂战双斧/霜怒双斧/鎏金双斧/暗影双匕及绯红、翡翠双刃）+ 无畏契约 6 刀 + 暗区突围 10 刀 + 3D 动作六大神剑；2. 重做 GTA5 双态警星与脱逃：被目击红蓝急闪、脱离视线灰白慢闪且警察只搜最后暴露点不隔墙透视，飙车远离 50 格 2x 加速消星，警车与直升机均可击毁赢赏金；3. 重做敌人枪战 AI：0.65s 反应抬枪 + 2~3 连点射 + 换弹空窗 + 左右横移走位 + 受击硬直打断，走位飙车可真实躲弹。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.0.2.jar",
+      "path": "mods/starcube-neon-city-neoforge-5.1.0.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.0.2.jar",
-      "size": 364088,
-      "sha256": "83a11ffbdc98556d9b92b09006f71d3f220bee4962afa8e5b495d982a5e6ee34",
+      "name": "starcube-neon-city-neoforge-5.1.0.jar",
+      "size": 367048,
+      "sha256": "a1e09a4ae2a5f66c34fb8bca34425a15595c159f5d15d1e2e1b6c195e9f5941e",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/83a11ffbdc98-starcube-neon-city-neoforge-5.0.2.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/83a11ffbdc98-starcube-neon-city-neoforge-5.0.2.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/a1e09a4ae2a5-starcube-neon-city-neoforge-5.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/a1e09a4ae2a5-starcube-neon-city-neoforge-5.1.0.jar"
       ]
     },
     {
@@ -1819,15 +1819,15 @@
       ]
     },
     {
-      "path": "mods/starcube-extra-knives-neoforge-1.0.0.jar",
+      "path": "mods/starcube-extra-knives-neoforge-1.1.0.jar",
       "category": "mods",
-      "name": "starcube-extra-knives-neoforge-1.0.0.jar",
-      "size": 11702463,
-      "sha256": "37d45dbf0821be99c7d10d5c6f7c92ea955b22710b14e9cf50feb3120023162f",
+      "name": "starcube-extra-knives-neoforge-1.1.0.jar",
+      "size": 20692591,
+      "sha256": "ca60185d0043a5e73480828bc71db94367e607be62af9c6fc19fcaef76d24f5b",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/37d45dbf0821-starcube-extra-knives-neoforge-1.0.0.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/37d45dbf0821-starcube-extra-knives-neoforge-1.0.0.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ca60185d0043-starcube-extra-knives-neoforge-1.1.0.jar"
       ]
     }
   ],
@@ -4027,6 +4027,30 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bec31e003035-starcube-neon-city-neoforge-5.0.1.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bec31e003035-starcube-neon-city-neoforge-5.0.1.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.0.2.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.0.2.jar",
+      "size": 364088,
+      "sha256": "83a11ffbdc98556d9b92b09006f71d3f220bee4962afa8e5b495d982a5e6ee34",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/83a11ffbdc98-starcube-neon-city-neoforge-5.0.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/83a11ffbdc98-starcube-neon-city-neoforge-5.0.2.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-extra-knives-neoforge-1.0.0.jar",
+      "category": "mods",
+      "name": "starcube-extra-knives-neoforge-1.0.0.jar",
+      "size": 11702463,
+      "sha256": "37d45dbf0821be99c7d10d5c6f7c92ea955b22710b14e9cf50feb3120023162f",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/37d45dbf0821-starcube-extra-knives-neoforge-1.0.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/37d45dbf0821-starcube-extra-knives-neoforge-1.0.0.jar"
       ]
     }
   ]
