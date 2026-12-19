@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-65",
+  "packVersion": "2026-12-19-neoforge-stable-66",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "星穹霓港 5.0.1 热修上线（stable-65）：1. 彻底修复购买并切换 MTS 写实超跑时因接口访问受限导致的退回主世界问题；2. 修复刚触发通缉时不派发首波警察与巡逻警车的问题；3. 左下角小雷达视野大幅拉宽，驾车自动切换 160+ 格超广角，巡逻警车以红蓝闪烁大点标示。",
+  "announcement": "战术 AI 2.4.1 与星穹霓港 1~5 星警用直升机追击上线（stable-66）：1. Better Tactical Enemies 升级至 2.4.1，新增自动编队、换弹掩护、无地形破坏战术手雷与命中拔销脱手；2. 重做霓港 1~5 星分级通缉策略，4 星起派遣 AH-6 警用直升机（探照灯+机载点射），5 星升级 UH-60 黑鹰特警直升机并索降空投特警，支持建筑遮挡脱锁或用枪击落赢赏金；3. 左下角小雷达新增警用直升机红蓝闪烁十字旋翼标，超视野贴边指引方位。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.0.1.jar",
+      "path": "mods/starcube-neon-city-neoforge-5.0.2.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.0.1.jar",
-      "size": 363765,
-      "sha256": "bec31e0030351f49c0071fc9b19ddebe10c5ce0eb4ae00089dffb5d22ad606ec",
+      "name": "starcube-neon-city-neoforge-5.0.2.jar",
+      "size": 364088,
+      "sha256": "83a11ffbdc98556d9b92b09006f71d3f220bee4962afa8e5b495d982a5e6ee34",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bec31e003035-starcube-neon-city-neoforge-5.0.1.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bec31e003035-starcube-neon-city-neoforge-5.0.1.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/83a11ffbdc98-starcube-neon-city-neoforge-5.0.2.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/83a11ffbdc98-starcube-neon-city-neoforge-5.0.2.jar"
       ]
     },
     {
@@ -1711,15 +1711,15 @@
       ]
     },
     {
-      "path": "mods/better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
+      "path": "mods/better-tactical-enemies-2.4.1-mc1.21.1-neoforge.jar",
       "category": "mods",
-      "name": "better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
-      "size": 227696,
-      "sha256": "ae318d4d5429a73e0e11f327af609d0c0009101f49d8b667a23723d66d1be694",
+      "name": "better-tactical-enemies-2.4.1-mc1.21.1-neoforge.jar",
+      "size": 314426,
+      "sha256": "ccce40a79eafd17930e113ff58d4909e26ecb8fec6b90090658b81162066083b",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ae318d4d5429-better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ae318d4d5429-better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ccce40a79eaf-better-tactical-enemies-2.4.1-mc1.21.1-neoforge.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ccce40a79eaf-better-tactical-enemies-2.4.1-mc1.21.1-neoforge.jar"
       ]
     },
     {
@@ -4003,6 +4003,30 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/44457349adbf-starcube-neon-city-neoforge-5.0.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/44457349adbf-starcube-neon-city-neoforge-5.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
+      "category": "mods",
+      "name": "better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
+      "size": 227696,
+      "sha256": "ae318d4d5429a73e0e11f327af609d0c0009101f49d8b667a23723d66d1be694",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/ae318d4d5429-better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/ae318d4d5429-better-tactical-enemies-2.1.2-mc1.21.1-neoforge.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.0.1.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.0.1.jar",
+      "size": 363765,
+      "sha256": "bec31e0030351f49c0071fc9b19ddebe10c5ce0eb4ae00089dffb5d22ad606ec",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/bec31e003035-starcube-neon-city-neoforge-5.0.1.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/bec31e003035-starcube-neon-city-neoforge-5.0.1.jar"
       ]
     }
   ]
