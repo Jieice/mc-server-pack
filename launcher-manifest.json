@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-74",
+  "packVersion": "2026-12-19-neoforge-stable-75",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "全服统一组队打通（stable-74）：1. 全局好友小队（/qm party）新增「霓港·钻石豪劫(攻方)」与「霓港·金库保卫战(守方)」一键直通，已在霓港内的队员无需退城直接出发；2. 发起豪劫攻方 / PvE 守方 / PvP 守方时自动把霓港内同队好友一并拉入阵营（最多 4 人），告别重复加队；3. 按 F 霓港手机底栏新增「★ 统一组队」快捷入口，小地图与 M 键大地图实时显示同队好友蓝点与名字。",
+  "announcement": "紧急热修（stable-75）：补齐 13 个 MTS 载具扩展包的清单分类字段，修复老客户端通过启动器更新时漏下 MTS 车辆包导致进服报「未知注册项 mts:*」的问题。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1862,7 +1862,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/U9grspy8/versions/8RnEiCxv/R.A.G.E%203.0_beta2_1.16.5-26.1.jar",
         "https://cdn.modrinth.com/data/U9grspy8/versions/8RnEiCxv/R.A.G.E%203.0_beta2_1.16.5-26.1.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-svmp-3.7.3.jar",
@@ -1872,7 +1874,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/JBfHPeZC/versions/LKA6xzYY/SVMP3.7.3%201.16%2B.jar",
         "https://cdn.modrinth.com/data/JBfHPeZC/versions/LKA6xzYY/SVMP3.7.3%201.16%2B.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-trin-parts-2.29.0.jar",
@@ -1882,7 +1886,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/eLeWELrE/versions/nhdHr4ff/Trin%20Parts%20Pack-1.20.1-2.29.0.jar",
         "https://cdn.modrinth.com/data/eLeWELrE/versions/nhdHr4ff/Trin%20Parts%20Pack-1.20.1-2.29.0.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-trin-civil-4.5.0.jar",
@@ -1892,7 +1898,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/mKIWBS44/versions/VIkviytB/Trin%20Civil%20Pack-1.20.1-4.5.0.jar",
         "https://cdn.modrinth.com/data/mKIWBS44/versions/VIkviytB/Trin%20Civil%20Pack-1.20.1-4.5.0.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-unu-parts-6.8.0.jar",
@@ -1902,7 +1910,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/qqbbPaeB/versions/5ikXrJTW/UNU%20Parts%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar",
         "https://cdn.modrinth.com/data/qqbbPaeB/versions/5ikXrJTW/UNU%20Parts%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-unu-civil-6.8.0.jar",
@@ -1912,7 +1922,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/POSZjYIb/versions/tWszcXdq/UNU%20Civilian%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar",
         "https://cdn.modrinth.com/data/POSZjYIb/versions/tWszcXdq/UNU%20Civilian%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-saltyfish-1.3.5.jar",
@@ -1922,7 +1934,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/BZQyVKg6/versions/rUUz9G1n/SaltyFishVehicle_mc121_Beta_V1.3.5_iconfix.jar",
         "https://cdn.modrinth.com/data/BZQyVKg6/versions/rUUz9G1n/SaltyFishVehicle_mc121_Beta_V1.3.5_iconfix.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-repair-evo8.jar",
@@ -1932,7 +1946,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/LNXUISCr/versions/QFvVmjuZ/Repair_LancerEvoVIII_Pack-1.21.1.jar",
         "https://cdn.modrinth.com/data/LNXUISCr/versions/QFvVmjuZ/Repair_LancerEvoVIII_Pack-1.21.1.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-truckpack-0.5.jar",
@@ -1942,7 +1958,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/dcYuN1Ua/versions/nfutpQ6P/TruckPack_0.5-1.21.1.jar",
         "https://cdn.modrinth.com/data/dcYuN1Ua/versions/nfutpQ6P/TruckPack_0.5-1.21.1.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-zero-2.3.jar",
@@ -1952,7 +1970,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/jRaaZxNz/versions/EQOZZXwo/Zero%20ordinary%20vehicles-V2.3_1.20.%2B.jar",
         "https://cdn.modrinth.com/data/jRaaZxNz/versions/EQOZZXwo/Zero%20ordinary%20vehicles-V2.3_1.20.%2B.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-moonspire-3.0.0.jar",
@@ -1962,7 +1982,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/oAF2nuN1/versions/KqZ6EcNh/Moonspire%20Metropolitan%20Motors-NeoForged-V3.0.0.jar",
         "https://cdn.modrinth.com/data/oAF2nuN1/versions/KqZ6EcNh/Moonspire%20Metropolitan%20Motors-NeoForged-V3.0.0.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-cma-transport-3.3.jar",
@@ -1972,7 +1994,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/sxgM8KDu/versions/Swixuz5M/C.M.A_Transport_Pack%20_v.3.3-1.21.1.jar",
         "https://cdn.modrinth.com/data/sxgM8KDu/versions/Swixuz5M/C.M.A_Transport_Pack%20_v.3.3-1.21.1.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     },
     {
       "path": "mods/mts-pack-qmp-0.0.4.9.jar",
@@ -1982,7 +2006,9 @@
       "urls": [
         "https://mod.mcimirror.top/data/ZEuuehCF/versions/i0bEpEwa/Q.M.P%20NeoForge%201.21.1%20Beta%200.0.4.9.jar",
         "https://cdn.modrinth.com/data/ZEuuehCF/versions/i0bEpEwa/Q.M.P%20NeoForge%201.21.1%20Beta%200.0.4.9.jar"
-      ]
+      ],
+      "category": "mods",
+      "preserve": false
     }
   ],
   "forgeRuntime": {
