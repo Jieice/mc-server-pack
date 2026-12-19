@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packName": "星穹方块 · NeoForge 1.21.1",
   "packSubtitle": "生存探索 × 飞机枪械 × 僵尸撤离 × 插件棋牌",
-  "packVersion": "2026-12-19-neoforge-stable-70",
+  "packVersion": "2026-12-19-neoforge-stable-71",
   "mcVersion": "1.21.1",
   "loader": "neoforge",
   "loaderVersion": "21.1.264",
@@ -13,7 +13,7 @@
   "managedDirs": [
     "mods"
   ],
-  "announcement": "修复 GTA 霓港 MTS 超跑上车问题 & 霓港自动隐藏头顶 Jade 提示（stable-70）：1. 修复右键 MTS 写实超跑车门能开但坐不进驾驶位的问题，正常入座、驾驶与换座；2. 进入 GTA 霓港模式后自动隐藏头顶 Jade 悬浮提示，离开回到主城或其他模式自动恢复。",
+  "announcement": "GTA 霓港第一阶段大升级（stable-71）：1. 新增 13 套 Immersive Vehicles (MTS) 车辆与配件拓展包（SVMP/Trin/UNU/R.A.G.E/Evo8/CMA/卡车/QMP 等），GTA 车库全面升级为 40 款 100% MTS 写实 3D 载具；2. 全面优化洛圣都改车厂（老陈旁自动驶入展位实时改漆/轮毂/引擎 + 展厅 4 台镇店 3D 超跑 + 改车台一键免费试驾），修复试驾赛道与射击靶场传送失效；3. 精简顶栏单行通知，缩小左下角小地图体积并拉大视野（按 N 放大/恢复），全地标升级小巧像素矢量图标。",
   "javaRuntime": {
     "sha256": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "size": 49108427,
@@ -1651,15 +1651,15 @@
       "optional": true
     },
     {
-      "path": "mods/starcube-neon-city-neoforge-5.2.3.jar",
+      "path": "mods/starcube-neon-city-neoforge-5.3.0.jar",
       "category": "mods",
-      "name": "starcube-neon-city-neoforge-5.2.3.jar",
-      "size": 381664,
-      "sha256": "270e162d9a8e50b488756f5a020941dd19250646f7ab403a59e855e838600af9",
+      "name": "starcube-neon-city-neoforge-5.3.0.jar",
+      "size": 384351,
+      "sha256": "920f62dee718ed3b5edcf469cce6b3c2859eea5b92b5d2a2272e91796d63b4dc",
       "preserve": false,
       "urls": [
-        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/270e162d9a8e-starcube-neon-city-neoforge-5.2.3.jar",
-        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/270e162d9a8e-starcube-neon-city-neoforge-5.2.3.jar"
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/920f62dee718-starcube-neon-city-neoforge-5.3.0.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/920f62dee718-starcube-neon-city-neoforge-5.3.0.jar"
       ]
     },
     {
@@ -1852,6 +1852,136 @@
       "urls": [
         "https://gh-proxy.org/https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/24371183a93c-starcube-duyu-ef-neoforge-1.0.0.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/24371183a93c-starcube-duyu-ef-neoforge-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-rage-3.0b2.jar",
+      "name": "mts-pack-rage-3.0b2.jar",
+      "size": 15129092,
+      "sha256": "91acc61e6642d43ed523d69ea25bf95fde378b95bbd0db895ca696e71740fd21",
+      "urls": [
+        "https://mod.mcimirror.top/data/U9grspy8/versions/8RnEiCxv/R.A.G.E%203.0_beta2_1.16.5-26.1.jar",
+        "https://cdn.modrinth.com/data/U9grspy8/versions/8RnEiCxv/R.A.G.E%203.0_beta2_1.16.5-26.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-svmp-3.7.3.jar",
+      "name": "mts-pack-svmp-3.7.3.jar",
+      "size": 33892649,
+      "sha256": "2839643cc5eff2c08e478b455ad549b018924b7681bce993eeed766ee8aaeb82",
+      "urls": [
+        "https://mod.mcimirror.top/data/JBfHPeZC/versions/LKA6xzYY/SVMP3.7.3%201.16%2B.jar",
+        "https://cdn.modrinth.com/data/JBfHPeZC/versions/LKA6xzYY/SVMP3.7.3%201.16%2B.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-trin-parts-2.29.0.jar",
+      "name": "mts-pack-trin-parts-2.29.0.jar",
+      "size": 9989131,
+      "sha256": "adfd5f9a822b1068bd8114aef8f9fc34cfd712fa4559e465f9d7f344fd8c0565",
+      "urls": [
+        "https://mod.mcimirror.top/data/eLeWELrE/versions/nhdHr4ff/Trin%20Parts%20Pack-1.20.1-2.29.0.jar",
+        "https://cdn.modrinth.com/data/eLeWELrE/versions/nhdHr4ff/Trin%20Parts%20Pack-1.20.1-2.29.0.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-trin-civil-4.5.0.jar",
+      "name": "mts-pack-trin-civil-4.5.0.jar",
+      "size": 60476429,
+      "sha256": "3b846c25f691c41ebd47dbfbf961f0b5fbe0d0680b26e9ef44272f48ca1b2898",
+      "urls": [
+        "https://mod.mcimirror.top/data/mKIWBS44/versions/VIkviytB/Trin%20Civil%20Pack-1.20.1-4.5.0.jar",
+        "https://cdn.modrinth.com/data/mKIWBS44/versions/VIkviytB/Trin%20Civil%20Pack-1.20.1-4.5.0.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-unu-parts-6.8.0.jar",
+      "name": "mts-pack-unu-parts-6.8.0.jar",
+      "size": 40627607,
+      "sha256": "208eb5efd1969b8c79ce25c9b590b4f869c6923d3984e3f8834718e86c593f80",
+      "urls": [
+        "https://mod.mcimirror.top/data/qqbbPaeB/versions/5ikXrJTW/UNU%20Parts%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar",
+        "https://cdn.modrinth.com/data/qqbbPaeB/versions/5ikXrJTW/UNU%20Parts%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-unu-civil-6.8.0.jar",
+      "name": "mts-pack-unu-civil-6.8.0.jar",
+      "size": 128655092,
+      "sha256": "ecff3c097950f12e80e362bb83e689e0c484f44941fc3b748ca1480c48810458",
+      "urls": [
+        "https://mod.mcimirror.top/data/POSZjYIb/versions/tWszcXdq/UNU%20Civilian%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar",
+        "https://cdn.modrinth.com/data/POSZjYIb/versions/tWszcXdq/UNU%20Civilian%20Pack%20%5BMTS%5D%201.21.1-24.0.0-6.8.0.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-saltyfish-1.3.5.jar",
+      "name": "mts-pack-saltyfish-1.3.5.jar",
+      "size": 54864057,
+      "sha256": "f0bc9f68780439f720060731d1caf5e029457d38e079b2cbeb3722914f02eb3e",
+      "urls": [
+        "https://mod.mcimirror.top/data/BZQyVKg6/versions/rUUz9G1n/SaltyFishVehicle_mc121_Beta_V1.3.5_iconfix.jar",
+        "https://cdn.modrinth.com/data/BZQyVKg6/versions/rUUz9G1n/SaltyFishVehicle_mc121_Beta_V1.3.5_iconfix.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-repair-evo8.jar",
+      "name": "mts-pack-repair-evo8.jar",
+      "size": 66582525,
+      "sha256": "f60ff82b61d8bd5172efed881cdcf9a16de948406497684dfb578ca846efd658",
+      "urls": [
+        "https://mod.mcimirror.top/data/LNXUISCr/versions/QFvVmjuZ/Repair_LancerEvoVIII_Pack-1.21.1.jar",
+        "https://cdn.modrinth.com/data/LNXUISCr/versions/QFvVmjuZ/Repair_LancerEvoVIII_Pack-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-truckpack-0.5.jar",
+      "name": "mts-pack-truckpack-0.5.jar",
+      "size": 46936329,
+      "sha256": "c630210c5ae9e74ee31087c5c4cec7bc38846a138a40e4f78b8d1523ea032162",
+      "urls": [
+        "https://mod.mcimirror.top/data/dcYuN1Ua/versions/nfutpQ6P/TruckPack_0.5-1.21.1.jar",
+        "https://cdn.modrinth.com/data/dcYuN1Ua/versions/nfutpQ6P/TruckPack_0.5-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-zero-2.3.jar",
+      "name": "mts-pack-zero-2.3.jar",
+      "size": 46176549,
+      "sha256": "575178731a0fc0e296094a3a49150cf8481bca4ce41ac579adb203dec7d36dcb",
+      "urls": [
+        "https://mod.mcimirror.top/data/jRaaZxNz/versions/EQOZZXwo/Zero%20ordinary%20vehicles-V2.3_1.20.%2B.jar",
+        "https://cdn.modrinth.com/data/jRaaZxNz/versions/EQOZZXwo/Zero%20ordinary%20vehicles-V2.3_1.20.%2B.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-moonspire-3.0.0.jar",
+      "name": "mts-pack-moonspire-3.0.0.jar",
+      "size": 158638,
+      "sha256": "f0ac2513f4dad1024b7c3bed50dec43c7937524ab064dfa3e6ca295a45a99347",
+      "urls": [
+        "https://mod.mcimirror.top/data/oAF2nuN1/versions/KqZ6EcNh/Moonspire%20Metropolitan%20Motors-NeoForged-V3.0.0.jar",
+        "https://cdn.modrinth.com/data/oAF2nuN1/versions/KqZ6EcNh/Moonspire%20Metropolitan%20Motors-NeoForged-V3.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-cma-transport-3.3.jar",
+      "name": "mts-pack-cma-transport-3.3.jar",
+      "size": 118554716,
+      "sha256": "1d47eff992fef6da28b83f139b2726645805a266ae793aa18b1ddafef2511326",
+      "urls": [
+        "https://mod.mcimirror.top/data/sxgM8KDu/versions/Swixuz5M/C.M.A_Transport_Pack%20_v.3.3-1.21.1.jar",
+        "https://cdn.modrinth.com/data/sxgM8KDu/versions/Swixuz5M/C.M.A_Transport_Pack%20_v.3.3-1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/mts-pack-qmp-0.0.4.9.jar",
+      "name": "mts-pack-qmp-0.0.4.9.jar",
+      "size": 92555712,
+      "sha256": "d1909c69113758aa4f540788d22e5fad016e61b6cda396f1c08a67813089d692",
+      "urls": [
+        "https://mod.mcimirror.top/data/ZEuuehCF/versions/i0bEpEwa/Q.M.P%20NeoForge%201.21.1%20Beta%200.0.4.9.jar",
+        "https://cdn.modrinth.com/data/ZEuuehCF/versions/i0bEpEwa/Q.M.P%20NeoForge%201.21.1%20Beta%200.0.4.9.jar"
       ]
     }
   ],
@@ -4135,6 +4265,18 @@
       "urls": [
         "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar",
         "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/554109cdb02f-starcube-neon-city-neoforge-5.2.2.jar"
+      ]
+    },
+    {
+      "path": "mods/starcube-neon-city-neoforge-5.2.3.jar",
+      "category": "mods",
+      "name": "starcube-neon-city-neoforge-5.2.3.jar",
+      "size": 381664,
+      "sha256": "270e162d9a8e50b488756f5a020941dd19250646f7ab403a59e855e838600af9",
+      "preserve": false,
+      "urls": [
+        "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/270e162d9a8e-starcube-neon-city-neoforge-5.2.3.jar",
+        "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/270e162d9a8e-starcube-neon-city-neoforge-5.2.3.jar"
       ]
     }
   ]
