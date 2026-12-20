@@ -1,11 +1,11 @@
 {
-  "version": "2.2.0",
-  "notes": "缩短点击启动时的重复校验，提供四档可恢复的画面设置，兼容旧版离线整包。",
-  "sha256": "6f4b68d40330818bc16e9f24cb06358624644db705e37e89c29ad9f0159a3e31",
-  "size": 11836928,
+  "version": "2.2.1",
+  "notes": "修复启动器下载完成后偶尔无法重开的问题。旧版若卡在 100%，请关闭旧启动器，直接使用新版程序，保留原游戏目录。",
+  "sha256": "884b370fdb979677ce1878029a0295ce44c35a2639f4a63f87f51e1c32cad127",
+  "size": 11849216,
   "urls": [
-    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.2.0-6f4b68d40330.exe",
-    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.2.0-6f4b68d40330.exe"
+    "https://gitee.com/jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.2.1-884b370fdb97.exe",
+    "https://github.com/Jieice/mc-server-pack/releases/download/pack-assets/StarCubeLauncher-2.2.1-884b370fdb97.exe"
   ],
   "resourceManifestUrl": "https://raw.githubusercontent.com/Jieice/mc-server-pack/main/resource-manifest-2420944b22158ce4.json",
   "resourceManifestSha256": "2420944b22158ce4cef76c931191cb4d37fb9719edce2a746e92299d8b69aa77",
